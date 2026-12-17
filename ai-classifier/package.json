@@ -1,0 +1,22 @@
+{
+  "name": "campusfix-ai-classifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated TensorFlow.js MobileNetV2 4-class transfer-learning image classifier for CampusFix.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "validate:dataset": "node training/validateDataset.js",
+    "train": "node training/train.js",
+    "status": "node -e \"require('./src').getStatus().then((s) => { console.log(JSON.stringify(s, null, 2)); process.exit(0); })\""
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "4.22.0",
+    "@tensorflow-models/mobilenet": "2.1.1",
+    "sharp": "0.35.6"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

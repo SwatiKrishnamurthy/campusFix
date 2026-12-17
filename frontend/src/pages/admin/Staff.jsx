@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react"
-import { Search, UsersRound, AlertCircle, Eye } from "lucide-react"
-import { getStaffList } from "@/services/adminService"
+import { Search, UsersRound, AlertCircle, Eye, UserPlus } from "lucide-react"
+import { getStaffList, createStaffMember, updateUserStatus } from "@/services/adminService"
 import { STAFF_DEPARTMENTS, STAFF_STATUSES } from "@/data/mockStaff"
 import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
@@ -39,6 +39,10 @@ export default function Staff() {
   const [departmentFilter, setDepartmentFilter] = useState(ALL)
   const [statusFilter, setStatusFilter] = useState(ALL)
   const [selectedStaff, setSelectedStaff] = useState(null)
+  const [isAddOpen, setIsAddOpen] = useState(false)
+  const [newStaff, setNewStaff] = useState({ name: "", email: "", password: "", staffId: "", department: "", specialization: "" })
+  const [actionError, setActionError] = useState("")
+  const [isSaving, setIsSaving] = useState(false)
 
   useEffect(() => {
     let cancelled = false
@@ -77,9 +81,15 @@ export default function Staff() {
 
   return (
     <div className="space-y-4">
-      <div>
-        <h2 className="text-lg font-semibold text-foreground">Staff</h2>
-        <p className="text-sm text-muted-foreground">Maintenance staff directory across all departments.</p>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 className="text-lg font-semibold text-foreground">Staff</h2>
+          <p className="text-sm text-muted-foreground">Maintenance staff directory across all departments.</p>
+        </div>
+        <Button size="sm" onClick={() => { setActionError(""); setIsAddOpen(true) }}>
+          <UserPlus className="h-4 w-4" />
+          Add Staff
+        </Button>
       </div>
 
       <div className="flex flex-col gap-3 rounded-lg border border-border bg-surface p-3 sm:flex-row sm:flex-wrap sm:items-center">
@@ -225,16 +235,129 @@ export default function Staff() {
                 <span className="font-medium text-foreground">Specialization: </span>
                 <span className="text-muted-foreground">{selectedStaff.specialization}</span>
               </p>
-              <p>
-                <span className="font-medium text-foreground">Status: </span>
-                <span className="text-muted-foreground">{selectedStaff.status}</span>
-              </p>
+              <div className="flex items-center justify-between gap-2 pt-1">
+                <span className="font-medium text-foreground">Status:</span>
+                <Select
+                  value={selectedStaff.status}
+                  onValueChange={async (nextStatus) => {
+                    setIsSaving(true)
+                    setActionError("")
+                    try {
+                      await updateUserStatus(selectedStaff.id, nextStatus)
+                      setStaff((prev) => prev.map((m) => (m.id === selectedStaff.id ? { ...m, status: nextStatus } : m)))
+                      setSelectedStaff((prev) => (prev ? { ...prev, status: nextStatus } : prev))
+                    } catch (err) {
+                      setActionError(err.message || "Could not update status.")
+                    } finally {
+                      setIsSaving(false)
+                    }
+                  }}
+                  disabled={isSaving}
+                >
+                  <SelectTrigger className="w-36">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {STAFF_STATUSES.map((s) => (
+                      <SelectItem key={s} value={s}>
+                        {s}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
               <p>
                 <span className="font-medium text-foreground">Assigned Issues: </span>
                 <span className="text-muted-foreground">{selectedStaff.assignedIssueCount}</span>
               </p>
+              {actionError && <p className="text-xs text-danger">{actionError}</p>}
             </div>
           )}
+        </DialogContent>
+      </Dialog>
+
+      <Dialog open={isAddOpen} onOpenChange={(open) => !isSaving && setIsAddOpen(open)}>
+        <DialogContent>
+          <DialogHeader>
+            <DialogTitle>Add Maintenance Staff</DialogTitle>
+            <DialogDescription>Create a new staff account in CampusFix.</DialogDescription>
+          </DialogHeader>
+          <form
+            className="space-y-3"
+            onSubmit={async (e) => {
+              e.preventDefault()
+              setActionError("")
+              setIsSaving(true)
+              try {
+                const created = await createStaffMember(newStaff)
+                setStaff((prev) => [created, ...prev])
+                setNewStaff({ name: "", email: "", password: "", staffId: "", department: "", specialization: "" })
+                setIsAddOpen(false)
+              } catch (err) {
+                setActionError(err.message || "Could not create staff account.")
+              } finally {
+                setIsSaving(false)
+              }
+            }}
+          >
+            <Input
+              placeholder="Full Name *"
+              value={newStaff.name}
+              onChange={(e) => setNewStaff((p) => ({ ...p, name: e.target.value }))}
+              required
+            />
+            <Input
+              type="email"
+              placeholder="Email *"
+              value={newStaff.email}
+              onChange={(e) => setNewStaff((p) => ({ ...p, email: e.target.value }))}
+              required
+            />
+            <Input
+              type="password"
+              placeholder="Temporary Password (min 6 chars) *"
+              value={newStaff.password}
+              onChange={(e) => setNewStaff((p) => ({ ...p, password: e.target.value }))}
+              minLength={6}
+              required
+            />
+            <div className="grid gap-2 sm:grid-cols-2">
+              <Input
+                placeholder="Staff ID (e.g. STF-2042)"
+                value={newStaff.staffId}
+                onChange={(e) => setNewStaff((p) => ({ ...p, staffId: e.target.value }))}
+              />
+              <Select
+                value={newStaff.department}
+                onValueChange={(val) => setNewStaff((p) => ({ ...p, department: val }))}
+              >
+                <SelectTrigger>
+                  <SelectValue placeholder="Department" />
+                </SelectTrigger>
+                <SelectContent>
+                  {STAFF_DEPARTMENTS.map((d) => (
+                    <SelectItem key={d} value={d}>
+                      {d}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            <Input
+              placeholder="Specialization (optional)"
+              value={newStaff.specialization}
+              onChange={(e) => setNewStaff((p) => ({ ...p, specialization: e.target.value }))}
+            />
+            {actionError && <p className="text-xs text-danger">{actionError}</p>}
+            <div className="flex justify-end gap-2 pt-1">
+              <Button type="button" variant="outline" onClick={() => setIsAddOpen(false)} disabled={isSaving}>
+                Cancel
+              </Button>
+              <Button type="submit" disabled={isSaving}>
+                {isSaving ? "Creating…" : "Create Staff"}
+              </Button>
+            </div>
+          </form>
         </DialogContent>
       </Dialog>
     </div>

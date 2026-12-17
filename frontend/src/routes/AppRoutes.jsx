@@ -16,9 +16,18 @@ import MyIssues from "@/pages/student/MyIssues"
 import IssueDetails from "@/pages/student/IssueDetails"
 import StudentNotifications from "@/pages/student/Notifications"
 import StudentProfile from "@/pages/student/Profile"
+import StudentIssueHistory from "@/pages/student/IssueHistory"
+import StudentFeedback from "@/pages/student/Feedback"
+import CampusMap from "@/pages/common/CampusMap"
+import Settings from "@/pages/common/Settings"
 import StaffDashboard from "@/pages/staff/Dashboard"
 import AssignedIssues from "@/pages/staff/AssignedIssues"
 import StaffIssueDetails from "@/pages/staff/IssueDetails"
+import StaffPriorityIssues from "@/pages/staff/PriorityIssues"
+import StaffWorkManagement from "@/pages/staff/WorkManagement"
+import StaffAttachments from "@/pages/staff/Attachments"
+import StaffComments from "@/pages/staff/Comments"
+import StaffPerformance from "@/pages/staff/Performance"
 import StaffNotifications from "@/pages/staff/Notifications"
 import StaffProfile from "@/pages/staff/Profile"
 import AdminDashboard from "@/pages/admin/Dashboard"
@@ -84,8 +93,12 @@ const router = createBrowserRouter([
           { path: "report", element: <ReportIssue />, handle: { title: "Report Issue" } },
           { path: "issues", element: <MyIssues />, handle: { title: "My Issues" } },
           { path: "issues/:issueId", element: <IssueDetails />, handle: { title: "Issue Details" } },
+          { path: "campus-map", element: <CampusMap scope="all" />, handle: { title: "Campus Map" } },
           { path: "notifications", element: <StudentNotifications />, handle: { title: "Notifications" } },
+          { path: "issue-history", element: <StudentIssueHistory />, handle: { title: "Issue History" } },
+          { path: "feedback", element: <StudentFeedback />, handle: { title: "Feedback" } },
           { path: "profile", element: <StudentProfile />, handle: { title: "My Profile" } },
+          { path: "settings", element: <Settings />, handle: { title: "Settings" } },
         ],
       },
     ],
@@ -101,8 +114,15 @@ const router = createBrowserRouter([
           { index: true, element: <StaffDashboard />, handle: { title: "Dashboard" } },
           { path: "assigned-issues", element: <AssignedIssues />, handle: { title: "Assigned Issues" } },
           { path: "assigned-issues/:issueId", element: <StaffIssueDetails />, handle: { title: "Issue Details" } },
+          { path: "priority-issues", element: <StaffPriorityIssues />, handle: { title: "Priority Issues" } },
+          { path: "campus-map", element: <CampusMap scope="assigned" />, handle: { title: "Campus Map" } },
+          { path: "work-management", element: <StaffWorkManagement />, handle: { title: "Work Management" } },
+          { path: "attachments", element: <StaffAttachments />, handle: { title: "Attachments" } },
+          { path: "comments", element: <StaffComments />, handle: { title: "Comments" } },
+          { path: "performance", element: <StaffPerformance />, handle: { title: "Performance" } },
           { path: "notifications", element: <StaffNotifications />, handle: { title: "Notifications" } },
           { path: "profile", element: <StaffProfile />, handle: { title: "Profile" } },
+          { path: "settings", element: <Settings />, handle: { title: "Settings" } },
         ],
       },
     ],
@@ -126,6 +146,7 @@ const router = createBrowserRouter([
           { path: "reports", element: <AdminReports />, handle: { title: "Reports" } },
           { path: "notifications", element: <AdminNotifications />, handle: { title: "Notifications" } },
           { path: "profile", element: <AdminProfile />, handle: { title: "Profile" } },
+          { path: "settings", element: <Settings />, handle: { title: "Settings" } },
         ],
       },
     ],

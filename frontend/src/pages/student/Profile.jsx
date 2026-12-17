@@ -51,7 +51,8 @@ export default function Profile() {
 
   return (
     <div className="mx-auto max-w-lg space-y-4">
-      <Card>
+      <Card className="overflow-hidden rounded-xl border-slate-200/80 bg-white shadow-xs">
+        <div className="h-2 bg-gradient-to-r from-[#1E3A8A] to-[#2563EB]" />
         <CardHeader>
           <CardTitle>My Profile</CardTitle>
           <CardDescription>Your CampusFix account details.</CardDescription>
@@ -65,9 +66,9 @@ export default function Profile() {
           )}
 
           <div className="flex items-center gap-4">
-            <Avatar className="h-16 w-16">
+            <Avatar className="h-16 w-16 ring-2 ring-blue-100">
               {user.avatar && <AvatarImage src={user.avatar} alt={user.name} />}
-              <AvatarFallback className="text-lg">{getInitials(user.name)}</AvatarFallback>
+              <AvatarFallback className="bg-blue-50 text-lg font-semibold text-[#1E3A8A]">{getInitials(user.name)}</AvatarFallback>
             </Avatar>
             <div>
               <p className="text-base font-semibold text-foreground">{user.name}</p>

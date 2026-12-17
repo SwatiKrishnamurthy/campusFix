@@ -13,6 +13,7 @@ const {
 const { voteOnIssue, getUserVote } = require("../controllers/voteController")
 const { addComment, getComments } = require("../controllers/commentController")
 const { getIssueActivity } = require("../controllers/activityController")
+const { classifyIssueImage } = require("../controllers/aiController")
 const { protect } = require("../middleware/authMiddleware")
 const { authorize } = require("../middleware/authorizeMiddleware")
 
@@ -28,6 +29,7 @@ router.get("/assigned", authorize("staff"), getAssignedIssues)
 
 router.get("/", getIssues)
 router.post("/", authorize("student"), createIssue)
+router.post("/classify-image", authorize("student"), classifyIssueImage)
 router.get("/:id", getIssueById)
 
 router.patch("/:id/status", authorize("staff", "admin"), updateIssueStatus)

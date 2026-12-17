@@ -46,22 +46,22 @@ export default function ImageUpload({ value, onChange, disabled }) {
 
   if (value) {
     return (
-      <div className="flex items-center gap-3 rounded-md border border-border bg-surface p-3">
+      <div className="flex items-center gap-3.5 rounded-xl border border-blue-200/80 bg-blue-50/30 p-3.5 shadow-2xs">
         <img
           src={value.previewUrl}
           alt="Selected attachment preview"
-          className="h-16 w-16 shrink-0 rounded-md border border-border object-cover"
+          className="h-16 w-16 shrink-0 rounded-lg border border-slate-200 object-cover shadow-2xs"
         />
         <div className="min-w-0 flex-1">
-          <p className="truncate text-sm font-medium text-foreground">{value.name}</p>
-          <p className="text-xs text-muted-foreground">{value.sizeKB} KB</p>
+          <p className="truncate text-sm font-semibold text-slate-900">{value.name}</p>
+          <p className="text-xs text-slate-500">{value.sizeKB} KB · Ready for AI inspection</p>
         </div>
         <button
           type="button"
           onClick={handleRemove}
           disabled={disabled}
           aria-label="Remove attached image"
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-danger disabled:opacity-50"
+          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-red-50 hover:text-danger disabled:opacity-50"
         >
           <X className="h-4 w-4" />
         </button>
@@ -76,13 +76,15 @@ export default function ImageUpload({ value, onChange, disabled }) {
         onClick={() => inputRef.current?.click()}
         disabled={disabled}
         className={cn(
-          "flex w-full flex-col items-center justify-center gap-1.5 rounded-md border border-dashed border-border bg-surface px-4 py-6 text-center transition-colors",
-          "hover:border-primary hover:bg-muted disabled:cursor-not-allowed disabled:opacity-50"
+          "flex w-full flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-slate-200 bg-slate-50/70 px-4 py-7 text-center transition-all",
+          "hover:border-[#2563EB]/60 hover:bg-blue-50/40 disabled:cursor-not-allowed disabled:opacity-50"
         )}
       >
-        <ImagePlus className="h-5 w-5 text-muted-foreground" />
-        <span className="text-sm font-medium text-foreground">Click to attach an image</span>
-        <span className="text-xs text-muted-foreground">JPG, PNG, or WEBP — up to {MAX_FILE_SIZE_MB}MB</span>
+        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-[#1E3A8A]">
+          <ImagePlus className="h-5 w-5" />
+        </div>
+        <span className="text-sm font-semibold text-slate-900">Click to attach an image</span>
+        <span className="text-xs text-slate-500">JPG, PNG, or WEBP — up to {MAX_FILE_SIZE_MB}MB</span>
       </button>
       <input
         ref={inputRef}

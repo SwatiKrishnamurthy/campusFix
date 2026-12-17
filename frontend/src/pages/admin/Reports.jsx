@@ -94,6 +94,24 @@ export default function Reports() {
     }, {})
   )
 
+  function handleExportCsv() {
+    const headers = ["ID", "Title", "Category", "Priority", "Status", "Location", "Reported By", "Assigned To", "Created At"]
+    const escape = (val) => `"${String(val ?? "").replace(/"/g, '""')}"`
+    const rows = filteredIssues.map((i) =>
+      [i.id, i.title, i.category, i.priority, i.status, i.location, i.reportedByName, i.assignedToName || "Unassigned", i.createdAt]
+        .map(escape)
+        .join(",")
+    )
+    const csv = [headers.join(","), ...rows].join("\n")
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" })
+    const url = URL.createObjectURL(blob)
+    const link = document.createElement("a")
+    link.href = url
+    link.download = `campusfix-report-${new Date().toISOString().slice(0, 10)}.csv`
+    link.click()
+    URL.revokeObjectURL(url)
+  }
+
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -101,9 +119,9 @@ export default function Reports() {
           <h2 className="text-lg font-semibold text-foreground">Reports</h2>
           <p className="text-sm text-muted-foreground">Report-style summaries, filtered on the fly.</p>
         </div>
-        <Button variant="outline" size="sm" disabled title="Export is a future capability — not implemented in this phase">
+        <Button variant="outline" size="sm" onClick={handleExportCsv} disabled={isLoading || filteredIssues.length === 0}>
           <Download className="h-4 w-4" />
-          Export (Coming Soon)
+          Export CSV
         </Button>
       </div>
 

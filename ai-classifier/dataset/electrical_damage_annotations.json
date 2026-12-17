@@ -1,0 +1,7293 @@
+{
+  "source": "https://universe.roboflow.com/damagewire/electrical-hazard",
+  "version": "v2 (2024-04-24 8:29pm, exported 2024-07-24)",
+  "license": "CC BY 4.0",
+  "total_imported": 250,
+  "label_counts": {
+    "burned socket": 45,
+    "damage wire": 102,
+    "overloaded socket": 103
+  },
+  "items": [
+    {
+      "imported_file": "eh_0001_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_43_jpg.rf.6b6b405dbe51e8d4a23010e9c4774e32.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            227,
+            265,
+            69,
+            124
+          ],
+          "area": 8556
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0002_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_33_jpg.rf.72315bbd5387467a9cc802fd40289dc3.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            177,
+            120,
+            162,
+            71
+          ],
+          "area": 11502
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0003_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_36_jpg.rf.1dd4c3e64f9ed48ad9d509f213be7c89.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            301,
+            333,
+            259,
+            243
+          ],
+          "area": 62937
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0004_test.jpg",
+      "original_split": "test",
+      "original_file_name": "burned_socket_1_3_jpg.rf.176df0b98832842ee466691bc2f95ab2.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            302,
+            231,
+            46,
+            190.5
+          ],
+          "area": 8763
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0005_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_11_jpg.rf.74a9ab53888576495a31f64cb6039878.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            202,
+            203,
+            76,
+            141
+          ],
+          "area": 10716
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0006_test.jpg",
+      "original_split": "test",
+      "original_file_name": "burned_socket_1_16_jpg.rf.60ad70137ec7984fa9fbe8639eb6509b.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            218,
+            292,
+            63,
+            129.5
+          ],
+          "area": 8158.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0007_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_7_jpg.rf.88b75e702841e1752ab18af98c90df96.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            317,
+            291,
+            104,
+            155
+          ],
+          "area": 16120
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0008_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_28_jpg.rf.145a5e744ad0d3570860834623c165f8.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            230,
+            85,
+            155,
+            94.5
+          ],
+          "area": 14647.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0009_test.jpg",
+      "original_split": "test",
+      "original_file_name": "burned_socket_1_41_jpg.rf.d6b7c6e2fb26d2d74152e68522c5dc68.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            188,
+            287,
+            166,
+            245.5
+          ],
+          "area": 40753
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0010_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_5_jpg.rf.ad2eb31ad9f4822d21765f4d0fdc7649.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            237,
+            175,
+            41,
+            169.5
+          ],
+          "area": 6949.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0011_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_15_jpg.rf.16a62593a53127c5f8d4ca5fd7fb7c45.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            140,
+            229,
+            68,
+            149.5
+          ],
+          "area": 10166
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0012_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_30_jpg.rf.ab1a5cfa7119350a9f4e6653ce5af76b.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            219,
+            156,
+            198,
+            98.5
+          ],
+          "area": 19503
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0013_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_31_jpg.rf.4ddc1655425a4ccc401f64cfbc2fa6f6.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            217,
+            233,
+            202,
+            98.5
+          ],
+          "area": 19897
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0014_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_6_jpg.rf.82e126c64d1ae32de5c17aa866ea3428.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            399,
+            299,
+            52,
+            169
+          ],
+          "area": 8788
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0015_test.jpg",
+      "original_split": "test",
+      "original_file_name": "burned_socket_1_1_jpg.rf.6e1ec2f2ed1ce910b6dfaf2c39f0ff78.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            196,
+            175,
+            54,
+            169.5
+          ],
+          "area": 9153
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0016_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_22_jpg.rf.089078d658f3d76da69f61a0f7cc18c8.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            78,
+            167,
+            81,
+            333.5
+          ],
+          "area": 27013.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0017_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_38_jpg.rf.865bcdcca67e832102950cf30e0dd1b7.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            187,
+            42,
+            277,
+            219
+          ],
+          "area": 60663
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0018_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_14_jpg.rf.22a2468f277e5d25daf9f52a0a8632c2.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            352,
+            217,
+            106,
+            148
+          ],
+          "area": 15688
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0019_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_34_jpg.rf.2d36be028eadd0bec5b8cac00274e256.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            238,
+            456,
+            153,
+            78
+          ],
+          "area": 11934
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0020_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_23_jpg.rf.8e07360faad75506ea0169b1184ab9ed.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            334,
+            266,
+            260,
+            324
+          ],
+          "area": 84240
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0021_test.jpg",
+      "original_split": "test",
+      "original_file_name": "burned_socket_1_19_jpg.rf.ffff8bb2e963de0a409e4248b6b7e8e4.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            116,
+            184,
+            99,
+            356
+          ],
+          "area": 35244
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0022_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_13_jpg.rf.827dee7b1959e9dad0932ff9dced23de.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            216,
+            388,
+            49,
+            137.5
+          ],
+          "area": 6737.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0023_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_40_jpg.rf.7609191987eaf07a86e58de873412ccc.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            106,
+            348,
+            277,
+            292
+          ],
+          "area": 80884
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0024_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_27_jpg.rf.7423fd280735b50b6f46857570b2e59e.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            338,
+            133,
+            207,
+            204
+          ],
+          "area": 42228
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0025_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_9_jpg.rf.00fccf997509d282af92d13e6242d4e0.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            274,
+            264,
+            146,
+            158
+          ],
+          "area": 23068
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0026_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_42_jpg.rf.3624a90d5a49f3997beec76f3bf58536.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            322,
+            110,
+            270,
+            326
+          ],
+          "area": 88020
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0027_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_21_jpg.rf.04a11d4faa2f3390fadb9f1798eead27.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            149,
+            179,
+            77,
+            284
+          ],
+          "area": 21868
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0028_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_45_jpg.rf.74b6e25246ca2e0e9f9fa4d2c2091d51.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            283,
+            226,
+            36,
+            140
+          ],
+          "area": 5040
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0029_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_29_jpg.rf.6bda85d9cd5987c977146cd3e0bde652.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            300,
+            107,
+            205,
+            190
+          ],
+          "area": 38950
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0030_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_12_jpg.rf.3c8fac980c30458961eadb3a0398f90a.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            228,
+            274,
+            48,
+            136
+          ],
+          "area": 6528
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0031_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_32_jpg.rf.22a218af75d8fa81724ba0c81f7bba4c.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            250,
+            336,
+            152,
+            75
+          ],
+          "area": 11400
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0032_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_26_jpg.rf.1c1e4eb76b7b87d5f4b58d4a0a5b95f5.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            88,
+            171,
+            253,
+            294
+          ],
+          "area": 74382
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0033_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_8_jpg.rf.35afc36c8a2ce6d7cac8f131b2a08304.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            289,
+            298,
+            125,
+            181
+          ],
+          "area": 22625
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0034_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_44_jpg.rf.57acb54f35fdb303a8cd12d700bf2cb5.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            233,
+            272,
+            36,
+            125.5
+          ],
+          "area": 4518
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0035_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_18_jpg.rf.8975bfc6f4895200ecdfb64d9b405189.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            297,
+            203,
+            42,
+            158.5
+          ],
+          "area": 6657
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0036_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_10_jpg.rf.a3fa854b31506cbcb352db9770f8d990.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            267,
+            273,
+            42,
+            146.5
+          ],
+          "area": 6153
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0037_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_17_jpg.rf.184c85213b2791098b1ddd64d72b5483.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            302,
+            132,
+            89,
+            143
+          ],
+          "area": 12727
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0038_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_25_jpg.rf.ad1856abab04208be7f91b6c71006bbd.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            199,
+            122,
+            66,
+            300
+          ],
+          "area": 19800
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0039_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_24_jpg.rf.ff7877fccd62fe0a07f25452620a377d.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            162,
+            179,
+            80,
+            281.5
+          ],
+          "area": 22520
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0040_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_2_jpg.rf.fbfda5d751d8486664d13d4eca2d2259.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            274,
+            165,
+            167,
+            195
+          ],
+          "area": 32565
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0041_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_35_jpg.rf.fd79ec858bcf129484399ade57aee04c.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            234,
+            303,
+            161,
+            185.5
+          ],
+          "area": 29865.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0042_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_39_jpg.rf.6cab91e0ae3e0fb7cd3e9cb3673b6c35.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            217,
+            373,
+            268,
+            244
+          ],
+          "area": 65392
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0043_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_20_jpg.rf.4010fd1629fe7d602266b452476e0068.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            134,
+            99,
+            119,
+            404
+          ],
+          "area": 48076
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0044_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "burned_socket_1_4_jpg.rf.cd2bd1ca99cb775187a3d32a247c75bd.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            278,
+            312,
+            39,
+            214.5
+          ],
+          "area": 8365.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0045_train.jpg",
+      "original_split": "train",
+      "original_file_name": "burned_socket_1_37_jpg.rf.2c0505f8e0c32c9911be756252c40e59.jpg",
+      "primary_label": "burned socket",
+      "annotations": [
+        {
+          "category": "burned socket",
+          "bbox": [
+            225,
+            52,
+            316,
+            217
+          ],
+          "area": 68572
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0046_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_11_jpg.rf.16dcfd8c0830f4809d028866034c784f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            194,
+            360,
+            83,
+            40
+          ],
+          "area": 3320
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            320,
+            432,
+            27,
+            28
+          ],
+          "area": 756
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            231,
+            497,
+            73,
+            59
+          ],
+          "area": 4307
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            97,
+            416,
+            52,
+            36
+          ],
+          "area": 1872
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0047_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_1_jpg.rf.42ea03f9ed2dfa96a82a98deb491d286.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            103,
+            215,
+            67,
+            84
+          ],
+          "area": 5628
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            451,
+            317,
+            46,
+            25.5
+          ],
+          "area": 1173
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0048_test.jpg",
+      "original_split": "test",
+      "original_file_name": "speaker_13_jpg.rf.7b304620c9a3bb32f4fc450aac30b179.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            237,
+            359,
+            33,
+            22.5
+          ],
+          "area": 742.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            195,
+            284,
+            15,
+            24
+          ],
+          "area": 360
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            288,
+            316,
+            43,
+            28
+          ],
+          "area": 1204
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            306,
+            256,
+            18,
+            14.5
+          ],
+          "area": 261
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0049_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_31_jpg.rf.2777fd1e3445a362565ba55e103eef8a.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            285,
+            333,
+            34,
+            30
+          ],
+          "area": 1020
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            206,
+            342,
+            75,
+            66
+          ],
+          "area": 4950
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            115,
+            290,
+            50,
+            44
+          ],
+          "area": 2200
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0050_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_24_jpg.rf.20af863993de41478fc7ecdee2a35b05.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            239,
+            123,
+            36,
+            47
+          ],
+          "area": 1692
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            276,
+            92,
+            36,
+            38
+          ],
+          "area": 1368
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            415,
+            116,
+            29,
+            29
+          ],
+          "area": 841
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            520,
+            193,
+            32,
+            29
+          ],
+          "area": 928
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            565,
+            318,
+            37,
+            43
+          ],
+          "area": 1591
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            350,
+            248,
+            24,
+            23
+          ],
+          "area": 552
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0051_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_20_jpg.rf.6dac212da8202a77553b288b01c805a1.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            284,
+            314,
+            81,
+            98
+          ],
+          "area": 7938
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            284,
+            210,
+            41,
+            41
+          ],
+          "area": 1681
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0052_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_21_jpg.rf.610a49f0d9312913012e8f9f8ed1ed61.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            311,
+            377,
+            28,
+            27
+          ],
+          "area": 756
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            528,
+            490,
+            27,
+            30
+          ],
+          "area": 810
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            577,
+            434,
+            21,
+            25
+          ],
+          "area": 525
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            574,
+            255,
+            18,
+            23
+          ],
+          "area": 414
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            444,
+            272,
+            30,
+            26
+          ],
+          "area": 780
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            330,
+            290,
+            19,
+            21
+          ],
+          "area": 399
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            212,
+            426,
+            23,
+            27
+          ],
+          "area": 621
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            446,
+            217,
+            40,
+            38
+          ],
+          "area": 1520
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            97,
+            393,
+            19,
+            24
+          ],
+          "area": 456
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0053_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_49_jpg.rf.13540bb1a693bb6ed70bbbbd19538518.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            57,
+            311,
+            31,
+            33.5
+          ],
+          "area": 1038.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            261,
+            109,
+            14,
+            21.5
+          ],
+          "area": 301
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            276,
+            361,
+            33,
+            21.5
+          ],
+          "area": 709.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            467,
+            290,
+            37,
+            36
+          ],
+          "area": 1332
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            568,
+            351,
+            36,
+            36
+          ],
+          "area": 1296
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0054_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "speaker_22_jpg.rf.2fd3862ced572edf0b68ff543f94694f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            322,
+            352,
+            73,
+            141.5
+          ],
+          "area": 10329.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            457,
+            271,
+            51,
+            50.5
+          ],
+          "area": 2575.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0055_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_42_jpg.rf.6a71cad138d05d395cbd1342cc7aa1f0.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            169,
+            269,
+            28,
+            28
+          ],
+          "area": 784
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            254,
+            536,
+            45,
+            47
+          ],
+          "area": 2115
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            234,
+            449,
+            37,
+            36
+          ],
+          "area": 1332
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            285,
+            381,
+            22,
+            22
+          ],
+          "area": 484
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0056_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_53_jpg.rf.6803dc52a1a1c4f27ce2f54cfde74dbc.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            327,
+            232,
+            37,
+            32
+          ],
+          "area": 1184
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            439,
+            337,
+            19,
+            22
+          ],
+          "area": 418
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            432,
+            365,
+            18,
+            19
+          ],
+          "area": 342
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            486,
+            266,
+            16,
+            18
+          ],
+          "area": 288
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            251,
+            80,
+            34,
+            37
+          ],
+          "area": 1258
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            442,
+            140,
+            17,
+            20
+          ],
+          "area": 340
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            262,
+            18,
+            20,
+            21
+          ],
+          "area": 420
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0057_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_25_jpg.rf.77fa7b0a0482b45c3d72ff08dc176c6c.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            315,
+            329,
+            9,
+            15
+          ],
+          "area": 135
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            263,
+            271,
+            19,
+            44
+          ],
+          "area": 836
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0058_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_37_jpg.rf.b55da77a0e0389deb97e2c75c17999ec.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            42,
+            237,
+            43,
+            29.5
+          ],
+          "area": 1268.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            246,
+            250,
+            37,
+            48
+          ],
+          "area": 1776
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            342,
+            343,
+            90,
+            44
+          ],
+          "area": 3960
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            251,
+            140,
+            30,
+            16
+          ],
+          "area": 480
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0059_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_79_jpg.rf.1f7678c75b687d325bcb100a3a38cd5f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            394,
+            303,
+            36,
+            28
+          ],
+          "area": 1008
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0060_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_15_jpg.rf.76fedbba464524134b44665ea69d66cf.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            303,
+            410,
+            23,
+            20
+          ],
+          "area": 460
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            372,
+            323,
+            30,
+            25
+          ],
+          "area": 750
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            406,
+            409,
+            26,
+            27
+          ],
+          "area": 702
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            317,
+            346,
+            28,
+            24
+          ],
+          "area": 672
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0061_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_15_jpg.rf.6fa1697a86f7562d35f6e7f4cc1ec1f4.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            260,
+            255,
+            31,
+            20
+          ],
+          "area": 620
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            158,
+            193,
+            12,
+            17.5
+          ],
+          "area": 210
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            287,
+            152,
+            3,
+            13.5
+          ],
+          "area": 40.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            251,
+            178,
+            6,
+            20
+          ],
+          "area": 120
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0062_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_27_jpg.rf.6907bffea3b763f83852af7afa22c451.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            343,
+            141,
+            10,
+            22
+          ],
+          "area": 220
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            181,
+            307,
+            32,
+            30
+          ],
+          "area": 960
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            262,
+            75,
+            29,
+            41
+          ],
+          "area": 1189
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            132,
+            522,
+            17,
+            18
+          ],
+          "area": 306
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            185,
+            558,
+            20,
+            22
+          ],
+          "area": 440
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0063_test.jpg",
+      "original_split": "test",
+      "original_file_name": "speaker_35_jpg.rf.b335cf6c53b277e1d676981baf0c3e68.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            348,
+            477,
+            11,
+            10.5
+          ],
+          "area": 115.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            311,
+            497,
+            26,
+            17.5
+          ],
+          "area": 455
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            391,
+            556,
+            29,
+            14.5
+          ],
+          "area": 420.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0064_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_14_jpg.rf.77f7bdb07280fba5d06adace28b6c7f8.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            176,
+            169,
+            49,
+            49
+          ],
+          "area": 2401
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0065_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_84_jpg.rf.8b097ed4f8afd4b2847a87cc3e4546af.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            475,
+            297,
+            50,
+            42.5
+          ],
+          "area": 2125
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            508,
+            327,
+            14,
+            18.5
+          ],
+          "area": 259
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            545,
+            447,
+            8,
+            26.5
+          ],
+          "area": 212
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0066_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_34_jpg.rf.90fb6e4ee77b429a24c2d4c0553c22eb.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            60,
+            376,
+            39,
+            41
+          ],
+          "area": 1599
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            187,
+            171,
+            30,
+            36
+          ],
+          "area": 1080
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            246,
+            343,
+            33,
+            31
+          ],
+          "area": 1023
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            355,
+            446,
+            31,
+            27
+          ],
+          "area": 837
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            240,
+            132,
+            21,
+            22
+          ],
+          "area": 462
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            135,
+            0,
+            31,
+            19
+          ],
+          "area": 589
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            434,
+            555,
+            17,
+            18
+          ],
+          "area": 306
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0067_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_54_jpg.rf.57d03c21ed137aacaa0ab7f045fb531e.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            272,
+            229,
+            54,
+            54
+          ],
+          "area": 2916
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            437,
+            523,
+            32,
+            35
+          ],
+          "area": 1120
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0068_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_24_jpg.rf.31ffebac973210e72032b0bfdeaf97b1.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            409,
+            293,
+            52,
+            40
+          ],
+          "area": 2080
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            524,
+            351,
+            47,
+            43
+          ],
+          "area": 2021
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            413,
+            451,
+            30,
+            22
+          ],
+          "area": 660
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            361,
+            356,
+            56,
+            50
+          ],
+          "area": 2800
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0069_test.jpg",
+      "original_split": "test",
+      "original_file_name": "speaker_34_jpg.rf.cd14342dd9165ecfc9083142dbcdf527.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            151,
+            285,
+            27,
+            17.5
+          ],
+          "area": 472.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            73,
+            360,
+            33,
+            10.5
+          ],
+          "area": 346.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            176,
+            370,
+            24,
+            8
+          ],
+          "area": 192
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0070_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_6_jpg.rf.739ae1440e8ca48d3ad603f26d0e016d.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            240,
+            240,
+            31,
+            16.5
+          ],
+          "area": 511.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0071_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_20_jpg.rf.6888f5f025119ac57e1ef5c0abb7e553.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            440,
+            108,
+            15,
+            13.5
+          ],
+          "area": 202.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            416,
+            250,
+            7,
+            8
+          ],
+          "area": 56
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            540,
+            286,
+            15,
+            12
+          ],
+          "area": 180
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            431,
+            332,
+            6,
+            10.5
+          ],
+          "area": 63
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            442,
+            496,
+            12,
+            17.5
+          ],
+          "area": 210
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0072_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_96_jpg.rf.4256f20289d15fa5a6a67324c5fbd91f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            239,
+            344,
+            112,
+            62
+          ],
+          "area": 6944
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            473,
+            519,
+            42,
+            48
+          ],
+          "area": 2016
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0073_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_55_jpg.rf.300be65f37e5ec5a3b2dd44fe3aba478.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            474,
+            256,
+            39,
+            42
+          ],
+          "area": 1638
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            278,
+            425,
+            40,
+            49
+          ],
+          "area": 1960
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            454,
+            96,
+            20,
+            23
+          ],
+          "area": 460
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            354,
+            178,
+            13,
+            15
+          ],
+          "area": 195
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0074_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_40_jpg.rf.8f18eda2be6f913609abdff884f0e5e0.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            234,
+            504,
+            16,
+            15
+          ],
+          "area": 240
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            212,
+            525,
+            30,
+            28
+          ],
+          "area": 840
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0075_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_57_jpg.rf.5d39b934b0f1586eb50480a2484b3d6d.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            129,
+            224,
+            33,
+            28
+          ],
+          "area": 924
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            357,
+            511,
+            22,
+            28
+          ],
+          "area": 616
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            346,
+            227,
+            66,
+            32
+          ],
+          "area": 2112
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            466,
+            323,
+            14,
+            28
+          ],
+          "area": 392
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0076_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_12_jpg.rf.5061bb743d7feca8c0945b4eacdf905d.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            383,
+            219,
+            57,
+            53
+          ],
+          "area": 3021
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            350,
+            301,
+            89,
+            72
+          ],
+          "area": 6408
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            216,
+            217,
+            40,
+            33
+          ],
+          "area": 1320
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            239,
+            57,
+            37,
+            31
+          ],
+          "area": 1147
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            283,
+            423,
+            25,
+            27
+          ],
+          "area": 675
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0077_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_95_jpg.rf.5be39e7a7fd69ad72f22528acfb90c9a.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            345,
+            374,
+            45,
+            31
+          ],
+          "area": 1395
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            470,
+            257,
+            22,
+            32
+          ],
+          "area": 704
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            338,
+            215,
+            23,
+            25
+          ],
+          "area": 575
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            403,
+            15,
+            31,
+            33
+          ],
+          "area": 1023
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0078_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_48_jpg.rf.c44ed66db093a455a88565abd78579b5.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            145,
+            304,
+            29,
+            18.5
+          ],
+          "area": 536.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            295,
+            132,
+            9,
+            17.5
+          ],
+          "area": 157.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            315,
+            302,
+            42,
+            20
+          ],
+          "area": 840
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            467,
+            424,
+            17,
+            37.5
+          ],
+          "area": 637.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            104,
+            40,
+            20,
+            20
+          ],
+          "area": 400
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0079_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_52_jpg.rf.fc780b024ed21af72f52f6e3099aa0a6.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            90,
+            264,
+            197,
+            196
+          ],
+          "area": 38612
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            430,
+            202,
+            31,
+            32
+          ],
+          "area": 992
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            245,
+            262,
+            24,
+            26
+          ],
+          "area": 624
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            170,
+            268,
+            18,
+            19
+          ],
+          "area": 342
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            182,
+            120,
+            17,
+            19
+          ],
+          "area": 323
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0080_test.jpg",
+      "original_split": "test",
+      "original_file_name": "damage_wire_39_jpg.rf.3165b92c07b3a8c1282da383d1391457.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            212,
+            399,
+            58,
+            36
+          ],
+          "area": 2088
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            198,
+            195,
+            33,
+            30.5
+          ],
+          "area": 1006.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0081_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_32_jpg.rf.7d988f84a432d51e2ecac7c8616b4ae1.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            235,
+            189,
+            17,
+            18
+          ],
+          "area": 306
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            300,
+            154,
+            30,
+            38
+          ],
+          "area": 1140
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0082_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_17_jpg.rf.901e49855344af6d4bff1883d1a2b439.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            236,
+            367,
+            49,
+            47
+          ],
+          "area": 2303
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            308,
+            52,
+            28,
+            31
+          ],
+          "area": 868
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            433,
+            80,
+            25,
+            26
+          ],
+          "area": 650
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0083_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_1_jpg.rf.6675d0469aebd4f477cd11eccc33529b.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            264,
+            376,
+            22,
+            20
+          ],
+          "area": 440
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0084_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_14_jpg.rf.e764d918a75e8a98f41a41bbbe695fb6.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            128,
+            186,
+            41,
+            48
+          ],
+          "area": 1968
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            115,
+            236,
+            37,
+            48
+          ],
+          "area": 1776
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            24,
+            215,
+            26,
+            21.5
+          ],
+          "area": 559
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            274,
+            359,
+            57,
+            20
+          ],
+          "area": 1140
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            355,
+            303,
+            23,
+            26.5
+          ],
+          "area": 609.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            501,
+            270,
+            35,
+            20
+          ],
+          "area": 700
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0085_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_84_jpg.rf.7809afa8d6fc9b4b49e6675bfe09cb12.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            183,
+            166,
+            45,
+            40
+          ],
+          "area": 1800
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            243,
+            124,
+            19,
+            45.5
+          ],
+          "area": 864.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            201,
+            232,
+            82,
+            62.5
+          ],
+          "area": 5125
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0086_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_56_jpg.rf.8fe8e0e80662818c671d47a3e31e263b.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            237,
+            446,
+            38,
+            39
+          ],
+          "area": 1482
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            74,
+            336,
+            37,
+            37
+          ],
+          "area": 1369
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            461,
+            159,
+            21,
+            21
+          ],
+          "area": 441
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            64,
+            278,
+            39,
+            39
+          ],
+          "area": 1521
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            59,
+            456,
+            26,
+            26
+          ],
+          "area": 676
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            189,
+            195,
+            20,
+            20
+          ],
+          "area": 400
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0087_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_41_jpg.rf.45906d4ee5d9d9625b3c55546b8d41e1.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            122,
+            297,
+            16,
+            18
+          ],
+          "area": 288
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            213,
+            305,
+            24,
+            24
+          ],
+          "area": 576
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            404,
+            279,
+            22,
+            22
+          ],
+          "area": 484
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            552,
+            342,
+            24,
+            22
+          ],
+          "area": 528
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0088_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_68_jpg.rf.8b8f15592c32d6f4d47daf65947b8e3e.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            245,
+            195,
+            28,
+            27
+          ],
+          "area": 756
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            124,
+            208,
+            46,
+            54
+          ],
+          "area": 2484
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            352,
+            279,
+            37,
+            50
+          ],
+          "area": 1850
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            439,
+            139,
+            18,
+            20
+          ],
+          "area": 360
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            160,
+            0,
+            38,
+            37
+          ],
+          "area": 1406
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0089_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_70_jpg.rf.d369d79e53e10ff06d0fa91887b60612.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            91,
+            212,
+            19,
+            32
+          ],
+          "area": 608
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            178,
+            203,
+            30,
+            22.5
+          ],
+          "area": 675
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            251,
+            331,
+            36,
+            36
+          ],
+          "area": 1296
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            367,
+            427,
+            14,
+            17.5
+          ],
+          "area": 245
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            170,
+            33,
+            19,
+            34.5
+          ],
+          "area": 655.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0090_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_91_jpg.rf.31e1fe7910ad19fbd2994eb18da89120.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            0,
+            298,
+            21,
+            46
+          ],
+          "area": 966
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            246,
+            270,
+            28,
+            28
+          ],
+          "area": 784
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            262,
+            101,
+            58,
+            57
+          ],
+          "area": 3306
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            503,
+            441,
+            27,
+            27
+          ],
+          "area": 729
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0091_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_7_jpg.rf.647bd1457343c43bad6ddeeb51a3f7f0.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            83,
+            424,
+            13,
+            23
+          ],
+          "area": 299
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            103,
+            398,
+            16,
+            22
+          ],
+          "area": 352
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            179,
+            433,
+            26,
+            10
+          ],
+          "area": 260
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            249,
+            345,
+            12,
+            14
+          ],
+          "area": 168
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            429,
+            213,
+            17,
+            39
+          ],
+          "area": 663
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            202,
+            184,
+            22,
+            13
+          ],
+          "area": 286
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0092_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_31_jpg.rf.267c2ced682d4fc8955d25d1ce1fbd56.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            351,
+            418,
+            21,
+            28
+          ],
+          "area": 588
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            379,
+            285,
+            26,
+            17
+          ],
+          "area": 442
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            463,
+            230,
+            32,
+            80
+          ],
+          "area": 2560
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            311,
+            235,
+            19,
+            14
+          ],
+          "area": 266
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            489,
+            324,
+            21,
+            21
+          ],
+          "area": 441
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            509,
+            485,
+            16,
+            16
+          ],
+          "area": 256
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            241,
+            36,
+            24,
+            40
+          ],
+          "area": 960
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0093_test.jpg",
+      "original_split": "test",
+      "original_file_name": "damage_wire_1_94_jpg.rf.c0b391f810c15587a0e756419f27b095.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            405,
+            207,
+            51,
+            74.5
+          ],
+          "area": 3799.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            170,
+            337,
+            32,
+            17.5
+          ],
+          "area": 560
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            351,
+            354,
+            19,
+            20
+          ],
+          "area": 380
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            283,
+            478,
+            39,
+            20
+          ],
+          "area": 780
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0094_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_63_jpg.rf.ff5392ee8eeb24f7e1e770c88ac5be9f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            201,
+            107,
+            43,
+            43
+          ],
+          "area": 1849
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            252,
+            105,
+            30,
+            30
+          ],
+          "area": 900
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            447,
+            166,
+            35,
+            35
+          ],
+          "area": 1225
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0095_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_1_112_jpg.rf.2a37f5351b3970167fc84f5cb3c7c4ac.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            344,
+            196,
+            27,
+            92
+          ],
+          "area": 2484
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            221,
+            332,
+            13,
+            21.5
+          ],
+          "area": 279.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0096_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_36_jpg.rf.82829c8514f8ae59bac4d63616962ce6.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            93,
+            470,
+            36,
+            31
+          ],
+          "area": 1116
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            185,
+            435,
+            40,
+            37
+          ],
+          "area": 1480
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            169,
+            402,
+            22,
+            19
+          ],
+          "area": 418
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0097_test.jpg",
+      "original_split": "test",
+      "original_file_name": "damage_wire_51_jpg.rf.390a91fd13e0d8f71f2521b5390518ef.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            88,
+            299,
+            17,
+            18.5
+          ],
+          "area": 314.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            144,
+            373,
+            23,
+            26.5
+          ],
+          "area": 609.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            195,
+            472,
+            17,
+            20
+          ],
+          "area": 340
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            227,
+            537,
+            20,
+            25.5
+          ],
+          "area": 510
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            326,
+            185,
+            11,
+            18.5
+          ],
+          "area": 203.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            360,
+            330,
+            15,
+            16
+          ],
+          "area": 240
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            460,
+            115,
+            8,
+            18.5
+          ],
+          "area": 148
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0098_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_19_jpg.rf.fbe9252ea3264861a798c9f33e1b78bb.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            325,
+            242,
+            41,
+            65
+          ],
+          "area": 2665
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            248,
+            325,
+            32,
+            27
+          ],
+          "area": 864
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            432,
+            283,
+            30,
+            59
+          ],
+          "area": 1770
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0099_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_16_jpg.rf.8ccfb09e027f84a15238982b38fb1466.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            197,
+            244,
+            28,
+            23
+          ],
+          "area": 644
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            230,
+            350,
+            6,
+            7
+          ],
+          "area": 42
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            263,
+            372,
+            11,
+            12
+          ],
+          "area": 132
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0100_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_43_jpg.rf.fcc106849ab93cfe8bc744ac4dc0a0e9.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            224,
+            157,
+            140,
+            88
+          ],
+          "area": 12320
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            295,
+            364,
+            22,
+            37
+          ],
+          "area": 814
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            216,
+            487,
+            30,
+            23
+          ],
+          "area": 690
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            409,
+            568,
+            30,
+            29
+          ],
+          "area": 870
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0101_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_9_jpg.rf.7d364350b51bf54947daffc8221f0def.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            604,
+            198,
+            36,
+            64
+          ],
+          "area": 2304
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            495,
+            271,
+            56,
+            56
+          ],
+          "area": 3136
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            255,
+            250,
+            22,
+            22
+          ],
+          "area": 484
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            381,
+            251,
+            28,
+            28
+          ],
+          "area": 784
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            320,
+            454,
+            36,
+            36
+          ],
+          "area": 1296
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            281,
+            616,
+            36,
+            24
+          ],
+          "area": 864
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0102_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_62_jpg.rf.06324a131c51d65bf4b5df755f6aca26.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            499,
+            240,
+            42,
+            53
+          ],
+          "area": 2226
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            388,
+            377,
+            51,
+            36
+          ],
+          "area": 1836
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            302,
+            361,
+            62,
+            47
+          ],
+          "area": 2914
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0103_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_28_jpg.rf.0f24e91644d3225a30d85e746de595d4.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            364,
+            17,
+            31,
+            31
+          ],
+          "area": 961
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            123,
+            93,
+            51,
+            48
+          ],
+          "area": 2448
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            41,
+            330,
+            25,
+            26
+          ],
+          "area": 650
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0104_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_3_jpg.rf.8ff30fc21443779fa6bf103387d5f075.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            331,
+            400,
+            63,
+            64
+          ],
+          "area": 4032
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            279,
+            509,
+            49,
+            53
+          ],
+          "area": 2597
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            254,
+            54,
+            89,
+            78
+          ],
+          "area": 6942
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            71,
+            501,
+            46,
+            47
+          ],
+          "area": 2162
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            563,
+            280,
+            46,
+            47
+          ],
+          "area": 2162
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            629,
+            354,
+            11,
+            29
+          ],
+          "area": 319
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0105_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_11_jpg.rf.13d16e866b1452649ae0427435e564ea.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            69,
+            341,
+            21,
+            33.5
+          ],
+          "area": 703.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            267,
+            303,
+            30,
+            33.5
+          ],
+          "area": 1005
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            296,
+            376,
+            64,
+            49.5
+          ],
+          "area": 3168
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            319,
+            87,
+            28,
+            25.5
+          ],
+          "area": 714
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            146,
+            264,
+            38,
+            21.5
+          ],
+          "area": 817
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            339,
+            203,
+            28,
+            17.5
+          ],
+          "area": 490
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0106_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_97_jpg.rf.5fa4aee19948c87988449058cef3164f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            292,
+            305,
+            134,
+            83
+          ],
+          "area": 11122
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            389,
+            57,
+            43,
+            51
+          ],
+          "area": 2193
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0107_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_72_jpg.rf.2c80758ab91ea09096ed21ea5f048e87.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            163,
+            308,
+            28,
+            21.5
+          ],
+          "area": 602
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            206,
+            168,
+            26,
+            34.5
+          ],
+          "area": 897
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            300,
+            36,
+            15,
+            44
+          ],
+          "area": 660
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            165,
+            144,
+            13,
+            25.5
+          ],
+          "area": 331.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0108_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_21_jpg.rf.811314822d668b079be91ce0b1417da9.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            280,
+            142,
+            77,
+            126
+          ],
+          "area": 9702
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            423,
+            275,
+            51,
+            49
+          ],
+          "area": 2499
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0109_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_25_jpg.rf.9d63fd492aba766938d8dde940a038e2.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            271,
+            291,
+            30,
+            21.5
+          ],
+          "area": 645
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            234,
+            447,
+            51,
+            20
+          ],
+          "area": 1020
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            401,
+            471,
+            30,
+            18.5
+          ],
+          "area": 555
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            246,
+            570,
+            13,
+            20
+          ],
+          "area": 260
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            160,
+            540,
+            19,
+            37.5
+          ],
+          "area": 712.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            112,
+            396,
+            11,
+            18.5
+          ],
+          "area": 203.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0110_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_15_jpg.rf.5b93e96098d5217905e8cae500a7bc76.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            39,
+            323,
+            53,
+            25.5
+          ],
+          "area": 1351.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            418,
+            269,
+            26,
+            14.5
+          ],
+          "area": 377
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0111_test.jpg",
+      "original_split": "test",
+      "original_file_name": "damage_wire_1_8_jpg.rf.f61c127e52d1099319668ec642076c48.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            206,
+            227,
+            14,
+            22.5
+          ],
+          "area": 315
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            154,
+            161,
+            8,
+            26.5
+          ],
+          "area": 212
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            352,
+            362,
+            29,
+            16
+          ],
+          "area": 464
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            327,
+            166,
+            7,
+            20
+          ],
+          "area": 140
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            296,
+            19,
+            19,
+            21.5
+          ],
+          "area": 408.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0112_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_82_jpg.rf.89cc5710590d39a513a2c73ddda160e8.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            413,
+            6,
+            50,
+            72
+          ],
+          "area": 3600
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            159,
+            259,
+            153,
+            159
+          ],
+          "area": 24327
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            29,
+            358,
+            27,
+            31
+          ],
+          "area": 837
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0113_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_68_jpg.rf.7126693dcf0dbcbf7a546b6b211fc7dd.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            236,
+            331,
+            55,
+            91
+          ],
+          "area": 5005
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            377,
+            300,
+            52,
+            81
+          ],
+          "area": 4212
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            626,
+            180,
+            14,
+            36
+          ],
+          "area": 504
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0114_test.jpg",
+      "original_split": "test",
+      "original_file_name": "damage_wire_29_jpg.rf.a4db16028ccc2b7123ef51ed33d5e931.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            290,
+            328,
+            108,
+            61.5
+          ],
+          "area": 6642
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            235,
+            228,
+            46,
+            64
+          ],
+          "area": 2944
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            80,
+            288,
+            37,
+            32
+          ],
+          "area": 1184
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            297,
+            249,
+            31,
+            22.5
+          ],
+          "area": 697.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            276,
+            55,
+            25,
+            24
+          ],
+          "area": 600
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            464,
+            412,
+            31,
+            21.5
+          ],
+          "area": 666.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0115_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_85_jpg.rf.29759c34f0cc2e4aa4b6016e212b01bd.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            235,
+            225,
+            148,
+            117
+          ],
+          "area": 17316
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            398,
+            458,
+            76,
+            79
+          ],
+          "area": 6004
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            374,
+            585,
+            40,
+            50
+          ],
+          "area": 2000
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0116_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_33_jpg.rf.740d0b3f3068297e21422d2dee9ec44f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            131,
+            373,
+            64,
+            73.5
+          ],
+          "area": 4704
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            389,
+            85,
+            19,
+            45.5
+          ],
+          "area": 864.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            214,
+            570,
+            24,
+            44
+          ],
+          "area": 1056
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            343,
+            132,
+            34,
+            28
+          ],
+          "area": 952
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            338,
+            148,
+            27,
+            33.5
+          ],
+          "area": 904.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            462,
+            72,
+            14,
+            22.5
+          ],
+          "area": 315
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            515,
+            121,
+            15,
+            14.5
+          ],
+          "area": 217.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0117_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_52_jpg.rf.6dd3e223e7a3c1a8487ec4240c0cb206.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            244,
+            351,
+            17,
+            19
+          ],
+          "area": 323
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            322,
+            228,
+            18,
+            21
+          ],
+          "area": 378
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            495,
+            249,
+            24,
+            27
+          ],
+          "area": 648
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            5,
+            346,
+            24,
+            30
+          ],
+          "area": 720
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0118_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_50_jpg.rf.c78bb84232c25e9a3c5abc480035495a.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            248,
+            296,
+            13,
+            21.5
+          ],
+          "area": 279.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            67,
+            525,
+            32,
+            29.5
+          ],
+          "area": 944
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            237,
+            569,
+            30,
+            18.5
+          ],
+          "area": 555
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            494,
+            534,
+            29,
+            36
+          ],
+          "area": 1044
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            390,
+            296,
+            13,
+            18.5
+          ],
+          "area": 240.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0119_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_75_jpg.rf.91134285f67cc7ea52b95b8be18abbd5.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            133,
+            263,
+            16,
+            19
+          ],
+          "area": 304
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            479,
+            392,
+            44,
+            24
+          ],
+          "area": 1056
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            230,
+            516,
+            15,
+            23
+          ],
+          "area": 345
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0120_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_50_jpg.rf.83243c040d23a9fdedb81c4696aa218f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            267,
+            368,
+            39,
+            39
+          ],
+          "area": 1521
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0121_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_81_jpg.rf.10276385d9bad4f27cb5ac1bf62b0dc1.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            277,
+            556,
+            64,
+            69
+          ],
+          "area": 4416
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            54,
+            469,
+            99,
+            108
+          ],
+          "area": 10692
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0122_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_1_100_jpg.rf.73d288d8035e646b851128406b7b7b1a.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            96,
+            231,
+            32,
+            34.5
+          ],
+          "area": 1104
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            212,
+            120,
+            44,
+            25.5
+          ],
+          "area": 1122
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            265,
+            319,
+            44,
+            20
+          ],
+          "area": 880
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0123_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_65_jpg.rf.fef0220dda75471148aaa12d4e31dcd9.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            50,
+            213,
+            37,
+            39
+          ],
+          "area": 1443
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0124_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_37_jpg.rf.fabc7278489b9a3795f45b40de7d19cc.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            261,
+            239,
+            40,
+            35
+          ],
+          "area": 1400
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            332,
+            357,
+            37,
+            30
+          ],
+          "area": 1110
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            262,
+            533,
+            31,
+            21
+          ],
+          "area": 651
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            328,
+            590,
+            12,
+            13
+          ],
+          "area": 156
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            191,
+            576,
+            29,
+            23
+          ],
+          "area": 667
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0125_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_8_jpg.rf.79576478ad9a5a774a218942bf7049c8.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            436,
+            105,
+            90,
+            63
+          ],
+          "area": 5670
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            380,
+            136,
+            56,
+            48
+          ],
+          "area": 2688
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            365,
+            276,
+            32,
+            28
+          ],
+          "area": 896
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            191,
+            282,
+            30,
+            29
+          ],
+          "area": 870
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            256,
+            125,
+            18,
+            23
+          ],
+          "area": 414
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            110,
+            22,
+            53,
+            44
+          ],
+          "area": 2332
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            571,
+            362,
+            35,
+            41
+          ],
+          "area": 1435
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0126_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_25_jpg.rf.15d346e21504bc6edbccb76a4e42572c.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            420,
+            240,
+            35,
+            34
+          ],
+          "area": 1190
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            435,
+            418,
+            36,
+            39
+          ],
+          "area": 1404
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            285,
+            255,
+            25,
+            25
+          ],
+          "area": 625
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0127_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_36_jpg.rf.7f4bb735d357f3b371a46eca87f80a31.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            256,
+            133,
+            35,
+            111
+          ],
+          "area": 3885
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            194,
+            129,
+            21,
+            22
+          ],
+          "area": 462
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            43,
+            225,
+            30,
+            21
+          ],
+          "area": 630
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            213,
+            260,
+            30,
+            30
+          ],
+          "area": 900
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            356,
+            354,
+            14,
+            19
+          ],
+          "area": 266
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            517,
+            44,
+            24,
+            58
+          ],
+          "area": 1392
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0128_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_2_jpg.rf.d7d6c81f82bc2678fd2773b07f9b2e2d.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            254,
+            315,
+            22,
+            61.5
+          ],
+          "area": 1353
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            486,
+            436,
+            28,
+            16
+          ],
+          "area": 448
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            351,
+            321,
+            19,
+            18.5
+          ],
+          "area": 351.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0129_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_22_jpg.rf.29a77a79bcec5e7f1c245610796ddb46.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            132,
+            416,
+            43,
+            56
+          ],
+          "area": 2408
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            506,
+            244,
+            24,
+            34
+          ],
+          "area": 816
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            537,
+            73,
+            22,
+            22
+          ],
+          "area": 484
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            299,
+            458,
+            43,
+            44
+          ],
+          "area": 1892
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0130_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_26_jpg.rf.6a6afe1fce6dcb6164a21801f5926491.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            437,
+            288,
+            44,
+            53
+          ],
+          "area": 2332
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            165,
+            227,
+            33,
+            30
+          ],
+          "area": 990
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            222,
+            75,
+            17,
+            19
+          ],
+          "area": 323
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            305,
+            94,
+            12,
+            20
+          ],
+          "area": 240
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0131_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_40_jpg.rf.3bf059406880233562dc77c40e317138.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            289,
+            336,
+            31,
+            41.5
+          ],
+          "area": 1286.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0132_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_55_jpg.rf.fee19ed0b669a8a443fc3869d913b587.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            425,
+            329,
+            46,
+            46
+          ],
+          "area": 2116
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            347,
+            466,
+            24,
+            22
+          ],
+          "area": 528
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            259,
+            365,
+            29,
+            28
+          ],
+          "area": 812
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            219,
+            334,
+            27,
+            28
+          ],
+          "area": 756
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            315,
+            114,
+            15,
+            17
+          ],
+          "area": 255
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0133_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_44_jpg.rf.6749413a8e642f259498285ef8d36caa.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            288,
+            470,
+            66,
+            74
+          ],
+          "area": 4884
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            395,
+            276,
+            46,
+            48
+          ],
+          "area": 2208
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            98,
+            389,
+            55,
+            69
+          ],
+          "area": 3795
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0134_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_38_jpg.rf.4738c6963d565c71d410c464cefee5d7.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            300,
+            235,
+            42,
+            18.5
+          ],
+          "area": 777
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            359,
+            540,
+            28,
+            34.5
+          ],
+          "area": 966
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0135_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "damage_wire_1_105_jpg.rf.d4ecdef42c528c6e7b29528382a773c3.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            375,
+            421,
+            37,
+            25.5
+          ],
+          "area": 943.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            440,
+            196,
+            42,
+            12
+          ],
+          "area": 504
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            593,
+            272,
+            26,
+            33.5
+          ],
+          "area": 871
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0136_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_77_jpg.rf.83abca1d140130b0c0cded85aedb96f6.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            464,
+            51,
+            48,
+            30.5
+          ],
+          "area": 1464
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            184,
+            79,
+            14,
+            28
+          ],
+          "area": 392
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            234,
+            51,
+            15,
+            29.5
+          ],
+          "area": 442.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            195,
+            248,
+            19,
+            21.5
+          ],
+          "area": 408.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0137_test.jpg",
+      "original_split": "test",
+      "original_file_name": "damage_wire_1_64_jpg.rf.9750ec8e28f4369ca06620fa93835449.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            270,
+            421,
+            80,
+            42.5
+          ],
+          "area": 3400
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0138_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_47_jpg.rf.25b347131d8aab3244c16011333e7f8f.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            609,
+            277,
+            30,
+            29
+          ],
+          "area": 870
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            505,
+            277,
+            38,
+            32
+          ],
+          "area": 1216
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            390,
+            97,
+            29,
+            29
+          ],
+          "area": 841
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            383,
+            407,
+            30,
+            36
+          ],
+          "area": 1080
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            280,
+            184,
+            28,
+            31
+          ],
+          "area": 868
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            298,
+            412,
+            44,
+            38
+          ],
+          "area": 1672
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0139_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_3_jpg.rf.7f5cabbfbf36adfff8fcf32bdeca26d3.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            351,
+            272,
+            27,
+            21
+          ],
+          "area": 567
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0140_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_41_jpg.rf.5001d91848c2327d9321ec31e0b6a8e3.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            133,
+            119,
+            33,
+            27
+          ],
+          "area": 891
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            186,
+            81,
+            52,
+            45
+          ],
+          "area": 2340
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            294,
+            124,
+            30,
+            35
+          ],
+          "area": 1050
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0141_train.jpg",
+      "original_split": "train",
+      "original_file_name": "speaker_28_jpg.rf.2523b404668253f82299ecbcce2034b4.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            376,
+            309,
+            20,
+            18
+          ],
+          "area": 360
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            497,
+            279,
+            37,
+            36
+          ],
+          "area": 1332
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            421,
+            252,
+            43,
+            43
+          ],
+          "area": 1849
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0142_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_35_jpg.rf.66228df760383ba4211920ecf458a9c1.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            328,
+            371,
+            38,
+            28
+          ],
+          "area": 1064
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            184,
+            301,
+            23,
+            30
+          ],
+          "area": 690
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            64,
+            283,
+            15,
+            26
+          ],
+          "area": 390
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            97,
+            354,
+            27,
+            30
+          ],
+          "area": 810
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0143_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_58_jpg.rf.79db33ab908eb12dd1bab212afaf5224.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            275,
+            490,
+            22,
+            23
+          ],
+          "area": 506
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            282,
+            72,
+            28,
+            28
+          ],
+          "area": 784
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0144_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_57_jpg.rf.8d79a09119d065452092db2a5babf5d6.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            89,
+            351,
+            13,
+            22.5
+          ],
+          "area": 292.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            104,
+            313,
+            16,
+            22.5
+          ],
+          "area": 360
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            581,
+            365,
+            20,
+            25.5
+          ],
+          "area": 510
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            235,
+            176,
+            14,
+            21.5
+          ],
+          "area": 301
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0145_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_62_jpg.rf.6e5aee09827226a1201b29cc173058d6.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            328,
+            252,
+            26,
+            25.5
+          ],
+          "area": 663
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            70,
+            563,
+            106,
+            76
+          ],
+          "area": 8056
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            73,
+            480,
+            37,
+            48
+          ],
+          "area": 1776
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0146_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_49_jpg.rf.0ff49fcf958f0361935dbf1bf2a2649c.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            309,
+            447,
+            16,
+            20
+          ],
+          "area": 320
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            11,
+            424,
+            21,
+            25
+          ],
+          "area": 525
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            93,
+            15,
+            55,
+            38
+          ],
+          "area": 2090
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0147_train.jpg",
+      "original_split": "train",
+      "original_file_name": "damage_wire_1_103_jpg.rf.7ab689dae8ead69a9779c21b223850e2.jpg",
+      "primary_label": "damage wire",
+      "annotations": [
+        {
+          "category": "damage wire",
+          "bbox": [
+            369,
+            124,
+            18,
+            13.5
+          ],
+          "area": 243
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            406,
+            449,
+            33,
+            21.5
+          ],
+          "area": 709.5
+        },
+        {
+          "category": "damage wire",
+          "bbox": [
+            523,
+            556,
+            25,
+            21.5
+          ],
+          "area": 537.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0148_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_63_jpg.rf.ff9c03759acd2c23e1c441499ee3dd93.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            212,
+            176,
+            203,
+            212
+          ],
+          "area": 43036
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0149_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_54_jpg.rf.040e7ae91e63ed3cd5e2082093bd051c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            129,
+            123,
+            149.5,
+            333.5
+          ],
+          "area": 49858.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0150_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_1_102_jpg.rf.ee33baaae51b6054b9e67383b90b7a14.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            159,
+            73,
+            157,
+            417
+          ],
+          "area": 65469
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0151_train.jpg",
+      "original_split": "train",
+      "original_file_name": "5_jpg.rf.fda4b3ffdd9dcd3b17a7b64b0b9bd0ca.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            282,
+            249,
+            86.5,
+            246
+          ],
+          "area": 21279
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0152_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_69_jpg.rf.84d8910ae83a4bae913c5961338a5e38.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            279,
+            114,
+            243,
+            308
+          ],
+          "area": 74844
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0153_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_81_jpg.rf.b4d098c0eebe7a98576cfc06fcb91a9e.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            87,
+            88,
+            524,
+            552
+          ],
+          "area": 289248
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0154_train.jpg",
+      "original_split": "train",
+      "original_file_name": "63_jpg.rf.6316e82d3bf9a38e1b9cdcbeff82a131.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            193,
+            289,
+            147,
+            124
+          ],
+          "area": 18228
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0155_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_105_jpg.rf.fe9dade9e65f4561c726836bebd9ad56.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            253,
+            134,
+            139.5,
+            361
+          ],
+          "area": 50359.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0156_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_1_70_jpg.rf.0dfb056febf8b22d31cce2ae8656ff63.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            132,
+            142,
+            128.5,
+            290
+          ],
+          "area": 37265
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0157_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_27_jpg.rf.0a5b237a35ad91a31e3f7738a1e78904.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            229,
+            152,
+            92.5,
+            277.5
+          ],
+          "area": 25668.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0158_train.jpg",
+      "original_split": "train",
+      "original_file_name": "25_jpg.rf.1d77b85d4a9da4397a428b39409c6a74.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            77,
+            150,
+            169,
+            453.5
+          ],
+          "area": 76641.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0159_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_64_jpg.rf.60d7fcf24d16ff3d5d8b68520af07697.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            242,
+            231,
+            111,
+            116
+          ],
+          "area": 12876
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0160_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_58_jpg.rf.54c0c1433e586cb5cd11f2284733a343.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            253,
+            213,
+            65.5,
+            178.5
+          ],
+          "area": 11691.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0161_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_1_13_jpg.rf.4353b197b896f42dd9f9886a56bf2d7c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            286,
+            327,
+            60,
+            154.5
+          ],
+          "area": 9270
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0162_test.jpg",
+      "original_split": "test",
+      "original_file_name": "68_jpg.rf.d559d7a0c26abffc544d9d7420184f8e.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            250,
+            254,
+            165,
+            182
+          ],
+          "area": 30030
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0163_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_44_jpg.rf.82166849e69bd8ef3c093d63089cb3fc.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            287,
+            115,
+            90,
+            293.5
+          ],
+          "area": 26415
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0164_train.jpg",
+      "original_split": "train",
+      "original_file_name": "20_jpg.rf.fc6b4b1e7803ef1dbd5dfd20809b0bbc.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            188,
+            264,
+            119.5,
+            273
+          ],
+          "area": 32623.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0165_train.jpg",
+      "original_split": "train",
+      "original_file_name": "77_jpg.rf.fe7e953a12828eb96fc69b53bba1738a.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            249,
+            315,
+            73,
+            247
+          ],
+          "area": 18031
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0166_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_8_jpg.rf.29a2d27eab72465325847d8d4dee8f42.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            285,
+            224,
+            201,
+            326
+          ],
+          "area": 65526
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0167_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_40_jpg.rf.8b4fcc8b25b4dea338cea8cc2a495010.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            209,
+            187,
+            78.5,
+            343
+          ],
+          "area": 26925.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0168_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_42_jpg.rf.3c1501ea7ee5d2b9dd404dc8ba02c055.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            134,
+            125,
+            463,
+            498
+          ],
+          "area": 230574
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0169_train.jpg",
+      "original_split": "train",
+      "original_file_name": "81_jpg.rf.1ee76ef9ce249b85b2e29d83bfe2f11a.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            382,
+            232,
+            109,
+            83
+          ],
+          "area": 9047
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0170_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_100_jpg.rf.3dc510af5d5b57ae92cf4e17bed86e8e.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            152,
+            158,
+            393,
+            464
+          ],
+          "area": 182352
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0171_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_jpg.rf.7fae594956da49d69078b47eb2265bc3.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            289,
+            51,
+            116,
+            306
+          ],
+          "area": 35496
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0172_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_38_jpg.rf.90ed9bbfcaffbad0ab795818f1124477.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            207,
+            211,
+            105.5,
+            285.5
+          ],
+          "area": 30120.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0173_train.jpg",
+      "original_split": "train",
+      "original_file_name": "12_jpg.rf.7e86dfe8bde7f208900c7ccb03887bc9.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            165,
+            181,
+            124.5,
+            235.5
+          ],
+          "area": 29319.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0174_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_65_jpg.rf.fc5292240ac04b53d316aa2bda933924.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            305,
+            231,
+            64,
+            140
+          ],
+          "area": 8960
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0175_train.jpg",
+      "original_split": "train",
+      "original_file_name": "26_jpg.rf.fa3f6af55edd86fc63af5b14b56c1033.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            174,
+            238,
+            112.5,
+            305
+          ],
+          "area": 34312.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0176_train.jpg",
+      "original_split": "train",
+      "original_file_name": "71_jpg.rf.68ca4f7fe617204e563a338fe36b07a4.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            399,
+            57,
+            93,
+            322
+          ],
+          "area": 29946
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0177_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_5_jpg.rf.3783001781d76a7b0baf216c4c3b21af.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            144,
+            211,
+            146,
+            365
+          ],
+          "area": 53290
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0178_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_77_jpg.rf.46810e2cd4af09ba371c1ee8e7ecf92f.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            218,
+            104,
+            338,
+            415
+          ],
+          "area": 140270
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0179_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_73_jpg.rf.6d6e7393f90c6604889cb41623a61c16.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            125,
+            146,
+            91,
+            299.5
+          ],
+          "area": 27254.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0180_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_71_jpg.rf.7cf3ca42a230184d01ce870b8241c4f3.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            43,
+            125,
+            231,
+            311
+          ],
+          "area": 71841
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0181_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_16_jpg.rf.9715a9c59801ccd4cd427ad1eeda36a1.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            350,
+            312,
+            115,
+            191
+          ],
+          "area": 21965
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0182_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_107_jpg.rf.5fe3b600f05a70f3f36c61c5fecd33c6.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            196,
+            141,
+            293,
+            341
+          ],
+          "area": 99913
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0183_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_1_83_jpg.rf.2f2d60983ad6fb6b1ee1c27a1236d52c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            183,
+            29,
+            164.5,
+            492.5
+          ],
+          "area": 81016.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0184_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_30_jpg.rf.8571a27009d2a56684b4e6229c7e7090.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            38,
+            106,
+            328,
+            463
+          ],
+          "area": 151864
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0185_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_59_jpg.rf.8cf8e7a3cb68c8813c8e109574e8ec2d.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            152,
+            19,
+            202,
+            458.5
+          ],
+          "area": 92617
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0186_test.jpg",
+      "original_split": "test",
+      "original_file_name": "73_jpg.rf.7b7e55cecca2230e3aff8225af58f6b9.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            152,
+            215,
+            69.5,
+            290.5
+          ],
+          "area": 20189.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0187_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_6_jpg.rf.70782d2b5666b9d677e071d69171b42c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            121,
+            218,
+            294,
+            384
+          ],
+          "area": 112896
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0188_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_1_110_jpg.rf.8395313cc1658b8e5a7eaac4327a0022.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            278,
+            76,
+            120.5,
+            314.5
+          ],
+          "area": 37897.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0189_train.jpg",
+      "original_split": "train",
+      "original_file_name": "9_jpg.rf.5795025bc6fb74c224f1c4acd326980d.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            291,
+            213,
+            171,
+            348
+          ],
+          "area": 59508
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0190_test.jpg",
+      "original_split": "test",
+      "original_file_name": "19_jpg.rf.ac5fcb4917ade73b60ffe9b26082bdd7.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            245,
+            67,
+            146.5,
+            165.5
+          ],
+          "area": 24245.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0191_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_99_jpg.rf.fc37bf1b4d740e4c337a8863aa48e159.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            219,
+            99,
+            116,
+            416
+          ],
+          "area": 48256
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0192_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_1_99_jpg.rf.a6ee5f0b2b0b9805c04ccb116781664c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            152,
+            71,
+            206,
+            406
+          ],
+          "area": 83636
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0193_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_64_jpg.rf.221fe4be37361ac7f6d3be1dceca0043.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            30,
+            116,
+            405,
+            476
+          ],
+          "area": 192780
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0194_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_1_20_jpg.rf.faf632d33d7cb37c0a03641c9a16ad9e.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            305,
+            248,
+            52.5,
+            142
+          ],
+          "area": 7455
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0195_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_86_jpg.rf.66a7d8ec4046713590565f81d1bc5a9f.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            139,
+            122,
+            269,
+            361
+          ],
+          "area": 97109
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0196_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_24_jpg.rf.42e16397ebde7f391443f65b41edccf2.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            178,
+            121,
+            140.5,
+            327
+          ],
+          "area": 45943.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0197_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_44_jpg.rf.bd37face8a6a20f0aab09ba9d1aab8d2.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            244,
+            0,
+            259,
+            386
+          ],
+          "area": 99974
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0198_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_80_jpg.rf.130be22f294ff4eee14e17b569e76d81.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            200,
+            232,
+            240,
+            367
+          ],
+          "area": 88080
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0199_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_4_jpg.rf.9b8929d8a8857473d1a2f8eaeed9d030.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            217,
+            76,
+            144,
+            362
+          ],
+          "area": 52128
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0200_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_81_jpg.rf.8540041e6a44b8a4dbe10ceec9efcf06.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            257,
+            164,
+            171,
+            394
+          ],
+          "area": 67374
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0201_train.jpg",
+      "original_split": "train",
+      "original_file_name": "76_jpg.rf.f9c1ecfa233f3dbd39a6929dc1412819.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            204,
+            128,
+            224,
+            245
+          ],
+          "area": 54880
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0202_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "42_jpg.rf.b944f10ac915d7c17958342adda11973.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            124,
+            44,
+            87.5,
+            269.5
+          ],
+          "area": 23581.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0203_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_42_jpg.rf.62894b8b41dc8f87587408c57c5e78ff.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            249,
+            230,
+            87,
+            327
+          ],
+          "area": 28449
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0204_train.jpg",
+      "original_split": "train",
+      "original_file_name": "69_jpg.rf.7bb878ed4486fff0cec4a8bc5895d105.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            214,
+            260,
+            113,
+            297
+          ],
+          "area": 33561
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0205_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_32_jpg.rf.924b137452a44990f58ad77d92c25aeb.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            257,
+            126,
+            115,
+            265
+          ],
+          "area": 30475
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0206_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_73_jpg.rf.360ed27184225b25cb04ff571c1d95d6.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            267,
+            148,
+            120.5,
+            315.5
+          ],
+          "area": 38017.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0207_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_62_jpg.rf.63bc5a1156f2df88abd1b8e4b888669e.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            133,
+            300,
+            197,
+            209
+          ],
+          "area": 41173
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0208_test.jpg",
+      "original_split": "test",
+      "original_file_name": "88_jpg.rf.de15a57dcdc2199b186553fcfdb9a5ef.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            129,
+            280,
+            158.5,
+            152
+          ],
+          "area": 24092
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0209_train.jpg",
+      "original_split": "train",
+      "original_file_name": "61_jpg.rf.64a4af6e0180fe060b28c598665c48b7.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            228,
+            261,
+            72,
+            210
+          ],
+          "area": 15120
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0210_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "18_jpg.rf.b62451a1060b28b42a39b146e841fa2b.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            179,
+            302,
+            130,
+            137
+          ],
+          "area": 17810
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0211_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_90_jpg.rf.0a9aaf770d7a4108aff2cf4bdddeb124.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            268,
+            1,
+            177,
+            386.5
+          ],
+          "area": 68410.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0212_train.jpg",
+      "original_split": "train",
+      "original_file_name": "100_jpg.rf.7195115db5fc959674f026cf6c5beb8b.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            189,
+            203,
+            316,
+            420
+          ],
+          "area": 132720
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0213_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_59_jpg.rf.728a3a45e2b7b4bb85ec3134570a9e85.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            263,
+            179,
+            62.5,
+            190
+          ],
+          "area": 11875
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0214_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_56_jpg.rf.592485a4b793139df848d76ce9c58b99.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            226,
+            38,
+            190,
+            359
+          ],
+          "area": 68210
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0215_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_48_jpg.rf.8eaf34697cbbb04841c095a14f70a5f1.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            263,
+            162,
+            271,
+            343
+          ],
+          "area": 92953
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0216_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_41_jpg.rf.75562fa0e2a547a98c42d29e0adb8b47.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            143,
+            263,
+            273,
+            335
+          ],
+          "area": 91455
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0217_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_89_jpg.rf.10473abafb116f8d4aa552492fb34be1.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            202,
+            71,
+            117,
+            470
+          ],
+          "area": 54990
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0218_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_76_jpg.rf.2c098c0940c52c22ec127207edfd3b5d.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            186,
+            189,
+            316,
+            333
+          ],
+          "area": 105228
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0219_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_1_12_jpg.rf.cc26cb70cb9aeb14747ff750f876db97.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            259,
+            293,
+            63,
+            148.5
+          ],
+          "area": 9355.5
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0220_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_43_jpg.rf.5d8c643c1d19183d3a8cbbe4ca42b990.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            177,
+            135,
+            272,
+            277
+          ],
+          "area": 75344
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0221_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_95_jpg.rf.6b129f9436067207bcb5db37f595b497.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            247,
+            194,
+            268,
+            333
+          ],
+          "area": 89244
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0222_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "79_jpg.rf.3a53f7a0261e6e5a7b7270960e129c47.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            230,
+            426,
+            78.5,
+            213.5
+          ],
+          "area": 16759.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0223_train.jpg",
+      "original_split": "train",
+      "original_file_name": "84_jpg.rf.9587b6ee78f0aa2ccd13b4b5415b8b81.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            86,
+            241,
+            187.5,
+            118
+          ],
+          "area": 22125
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0224_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_83_jpg.rf.07dda3eb626c9b6235826b3c65bebcfe.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            275,
+            162,
+            117.5,
+            291.5
+          ],
+          "area": 34251.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0225_train.jpg",
+      "original_split": "train",
+      "original_file_name": "32_jpg.rf.9948dffd06a304e067d40fc5b4b429af.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            282,
+            208,
+            165,
+            165
+          ],
+          "area": 27225
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0226_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_113_jpg.rf.2572212c5e9c6fd7cb6154bc823cb8c5.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            173,
+            100,
+            320,
+            326
+          ],
+          "area": 104320
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0227_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_31_jpg.rf.88709d3645b443b479cc4f179165b58a.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            286,
+            307,
+            132,
+            220
+          ],
+          "area": 29040
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0228_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_60_jpg.rf.2ea3a47b3a19890d31db045894f98a98.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            60,
+            239,
+            354,
+            401
+          ],
+          "area": 141954
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0229_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_92_jpg.rf.868c7b1309975773b9dd11dae0e5b851.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            217,
+            139,
+            279,
+            392
+          ],
+          "area": 109368
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0230_train.jpg",
+      "original_split": "train",
+      "original_file_name": "58_jpg.rf.79ad7e0bb136125957eb8ff5ca7b698f.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            293,
+            229,
+            165,
+            214
+          ],
+          "area": 35310
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0231_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "27_jpg.rf.39fb67e4f24ed43baf1a5607b5ef8085.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            168,
+            238,
+            83.5,
+            180.5
+          ],
+          "area": 15071.75
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0232_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_5_jpg.rf.feabb9f5c9d2612b45228003db4fd00c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            119,
+            144,
+            267,
+            357
+          ],
+          "area": 95319
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0233_train.jpg",
+      "original_split": "train",
+      "original_file_name": "14_jpg.rf.a7ee9a0def171a6e1b8a5d3e9c1181c3.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            100,
+            227,
+            168,
+            223
+          ],
+          "area": 37464
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0234_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_84_jpg.rf.5736031969fe07defd06d2a0b3a31580.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            105,
+            25,
+            372,
+            502
+          ],
+          "area": 186744
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0235_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_1_117_jpg.rf.b30afaf7772ed7133df0830f4fbd936c.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            252,
+            189,
+            64,
+            168
+          ],
+          "area": 10752
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0236_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_97_jpg.rf.fb4c80718ccf6bcc6a53e0db7a3bac0a.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            190,
+            57,
+            331,
+            406
+          ],
+          "area": 134386
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0237_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "59_jpg.rf.4360f179b8ad9228164eb94308e028a7.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            246,
+            140,
+            52,
+            206
+          ],
+          "area": 10712
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0238_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_1_65_jpg.rf.ee444bfd4ace394353153ac7b6cdd178.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            294,
+            43,
+            134.5,
+            430
+          ],
+          "area": 57835
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0239_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_45_jpg.rf.ba8cd7eab78958199c845ad8b7261d93.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            300,
+            124,
+            82.5,
+            298.5
+          ],
+          "area": 24626.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0240_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_120_jpg.rf.41b8f567349854976c4b734915fd52aa.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            73,
+            231,
+            218,
+            232
+          ],
+          "area": 50576
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0241_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_28_jpg.rf.289715b701f4ec49aa6bb8b7e39f084f.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            233,
+            309,
+            86,
+            186.5
+          ],
+          "area": 16039
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0242_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_46_jpg.rf.39d925ba3802bad25af67087b2f2f076.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            152,
+            169,
+            189,
+            285
+          ],
+          "area": 53865
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0243_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_69_jpg.rf.7682da6ec354b7c7e05d0c89f36a0962.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            258,
+            208,
+            126,
+            135
+          ],
+          "area": 17010
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0244_test.jpg",
+      "original_split": "test",
+      "original_file_name": "overloaded_socket_1_40_jpg.rf.d984e1e7e9cd4729b9f5a9c4f69ef834.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            203,
+            61,
+            180.5,
+            434.5
+          ],
+          "area": 78427.25
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0245_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_88_jpg.rf.878af9e4919989211697d5008c064523.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            216,
+            86,
+            131,
+            446
+          ],
+          "area": 58426
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0246_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_35_jpg.rf.6b32ab0da530e7ea39a6f24dfe5dfdf5.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            205,
+            55,
+            95,
+            313
+          ],
+          "area": 29735
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0247_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "overloaded_socket_11_jpg.rf.fb7b5cc586de62f9a090e6e44d01c43a.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            149,
+            83,
+            114,
+            377
+          ],
+          "area": 42978
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0248_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_68_jpg.rf.841950c8ebd6c85cce8c5f9c3d05820d.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            224,
+            161,
+            282,
+            362
+          ],
+          "area": 102084
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0249_train.jpg",
+      "original_split": "train",
+      "original_file_name": "overloaded_socket_1_29_jpg.rf.4eaf5c7befea5042de3025a8033fa2c1.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            245,
+            330,
+            86,
+            206
+          ],
+          "area": 17716
+        }
+      ]
+    },
+    {
+      "imported_file": "eh_0250_train.jpg",
+      "original_split": "train",
+      "original_file_name": "11_jpg.rf.6e3f56944d4829bde37b3b7227398d7d.jpg",
+      "primary_label": "overloaded socket",
+      "annotations": [
+        {
+          "category": "overloaded socket",
+          "bbox": [
+            226,
+            96,
+            111.5,
+            193
+          ],
+          "area": 21519.5
+        }
+      ]
+    }
+  ]
+}

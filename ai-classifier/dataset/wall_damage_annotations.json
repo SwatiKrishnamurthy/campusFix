@@ -1,0 +1,7085 @@
+{
+  "source": "https://universe.roboflow.com/objectdetection-qxiqx/detr_crack_dataset",
+  "version": "v1 (2024-01-09 9:29am, exported 2024-01-09)",
+  "creator": "objectdetection-qxiqx",
+  "license": "CC BY 4.0",
+  "target_folder": "wall_damage",
+  "total_imported": 250,
+  "label_counts": {
+    "peeling_paint": 51,
+    "stairstep_crack": 80,
+    "crack": 119
+  },
+  "items": [
+    {
+      "imported_file": "detr_wall_0001_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-600171442-612x612_jpg.rf.0c1d2866ee469874cc9ad7cbbfcbb03c.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            27,
+            4,
+            383,
+            86
+          ],
+          "area": 32938
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            247,
+            12,
+            115,
+            24
+          ],
+          "area": 2760
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            4,
+            128,
+            39,
+            41
+          ],
+          "area": 1599
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            185,
+            147,
+            141
+          ],
+          "area": 20727
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            160,
+            264,
+            92,
+            59
+          ],
+          "area": 5428
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            188,
+            164,
+            51,
+            53
+          ],
+          "area": 2703
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            190,
+            110,
+            127,
+            43
+          ],
+          "area": 5461
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            376,
+            104,
+            34,
+            36
+          ],
+          "area": 1224
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            269,
+            60,
+            341,
+            224
+          ],
+          "area": 76384
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            477,
+            24,
+            32,
+            19
+          ],
+          "area": 608
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            532,
+            0,
+            46,
+            27
+          ],
+          "area": 1242
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            558,
+            49,
+            12,
+            13
+          ],
+          "area": 156
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0002_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1329831909-612x612_jpg.rf.00b2fdda2f531ebb48c0b69a031c197a.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            104,
+            0,
+            153,
+            421
+          ],
+          "area": 64413
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0003_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1173095838-612x612_jpg.rf.dbe686386c855b239c4900490a81c080.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            80,
+            119,
+            290,
+            216
+          ],
+          "area": 62640
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            457,
+            211,
+            70,
+            148
+          ],
+          "area": 10360
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            374,
+            191,
+            29,
+            39
+          ],
+          "area": 1131
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0004_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-1303676294-612x612_jpg.rf.8b9c6e4b1865291047b252a4fbc37628.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            216,
+            37,
+            81,
+            113
+          ],
+          "area": 9153
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            55,
+            40,
+            143
+          ],
+          "area": 5720
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            511,
+            146,
+            93,
+            57
+          ],
+          "area": 5301
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            140,
+            330,
+            171,
+            77
+          ],
+          "area": 13167
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            170,
+            155,
+            277,
+            177
+          ],
+          "area": 49029
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            321,
+            42,
+            38,
+            114
+          ],
+          "area": 4332
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            28,
+            233,
+            140,
+            69
+          ],
+          "area": 9660
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0005_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-521231627-612x612_jpg.rf.26f6e57d30664efda05ff091aa715ca7.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            72,
+            1,
+            518,
+            372
+          ],
+          "area": 192696
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0006_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1389755558-612x612_jpg.rf.e7045f09f73f091ff567914824875910.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            112,
+            609,
+            147
+          ],
+          "area": 89523
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            284,
+            0,
+            135,
+            115
+          ],
+          "area": 15525
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            491,
+            47,
+            120,
+            72
+          ],
+          "area": 8640
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0007_train.jpg",
+      "original_split": "train",
+      "original_file_name": "3-Tricks-for-Repairing-Cracks-in-a-Wall_jpg.rf.7b29f6359249c621f2410ef7c8fd766c.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            196,
+            6,
+            548,
+            523
+          ],
+          "area": 286604
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            54,
+            234,
+            53,
+            31
+          ],
+          "area": 1643
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            299,
+            30,
+            40
+          ],
+          "area": 1200
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            73,
+            50,
+            85,
+            14
+          ],
+          "area": 1190
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0008_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1388091669-612x612_jpg.rf.6cdcaf161d2a38111188ef3dd4f3e233.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            385,
+            182,
+            110,
+            63
+          ],
+          "area": 6930
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            516,
+            39,
+            95,
+            44
+          ],
+          "area": 4180
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            520,
+            93,
+            28,
+            42
+          ],
+          "area": 1176
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            292,
+            35,
+            24,
+            21
+          ],
+          "area": 504
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            256,
+            175,
+            69,
+            56
+          ],
+          "area": 3864
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            213,
+            120,
+            42,
+            31
+          ],
+          "area": 1302
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            185,
+            155,
+            42,
+            88
+          ],
+          "area": 3696
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            69,
+            269,
+            33,
+            67
+          ],
+          "area": 2211
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            5,
+            374,
+            62,
+            63
+          ],
+          "area": 3906
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            115,
+            293,
+            206,
+            111
+          ],
+          "area": 22866
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            336,
+            268,
+            203,
+            93
+          ],
+          "area": 18879
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            550,
+            255,
+            34,
+            30
+          ],
+          "area": 1020
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            569,
+            398,
+            34,
+            30
+          ],
+          "area": 1020
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            163,
+            244,
+            35,
+            48
+          ],
+          "area": 1680
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0009_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-182357367-612x612_jpg.rf.0432e36f6341d3f2cc2881b4b9830b58.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            2,
+            0,
+            609,
+            406
+          ],
+          "area": 247254
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0010_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1404713193-612x612_jpg.rf.55763e3359b22dc6416e0a76756dd46c.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            423,
+            20,
+            43,
+            40
+          ],
+          "area": 1720
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            362,
+            61,
+            64,
+            67
+          ],
+          "area": 4288
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            255,
+            254,
+            83,
+            44
+          ],
+          "area": 3652
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            349,
+            204,
+            44,
+            59
+          ],
+          "area": 2596
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            79,
+            34,
+            35,
+            28
+          ],
+          "area": 980
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            157,
+            48,
+            57,
+            41
+          ],
+          "area": 2337
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            212,
+            102,
+            72,
+            86
+          ],
+          "area": 6192
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            267,
+            73,
+            26,
+            26
+          ],
+          "area": 676
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            318,
+            50,
+            29,
+            48
+          ],
+          "area": 1392
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            58,
+            151,
+            130,
+            178
+          ],
+          "area": 23140
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            347,
+            62,
+            47
+          ],
+          "area": 2914
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            274,
+            39,
+            70
+          ],
+          "area": 2730
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            32,
+            237,
+            36,
+            36
+          ],
+          "area": 1296
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            168,
+            192,
+            128,
+            54
+          ],
+          "area": 6912
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            266,
+            148,
+            84,
+            45
+          ],
+          "area": 3780
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0011_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1225844008-612x612_jpg.rf.f37da029e8895f212c0cbb1d3c031f70.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            0,
+            257,
+            305
+          ],
+          "area": 78385
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            261,
+            98,
+            120
+          ],
+          "area": 11760
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            419,
+            62,
+            191,
+            66
+          ],
+          "area": 12606
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            579,
+            3,
+            32,
+            56
+          ],
+          "area": 1792
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            262,
+            0,
+            83,
+            41
+          ],
+          "area": 3403
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            194,
+            317,
+            194,
+            90
+          ],
+          "area": 17460
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            110,
+            313,
+            14,
+            19
+          ],
+          "area": 266
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            429,
+            340,
+            182,
+            67
+          ],
+          "area": 12194
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0012_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1214300054-612x612_jpg.rf.3c5e8cdae9de5b2d0061f973a3e4e1f7.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            65,
+            308,
+            70,
+            66
+          ],
+          "area": 4620
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            220,
+            307,
+            172,
+            49
+          ],
+          "area": 8428
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            403,
+            312,
+            208,
+            19
+          ],
+          "area": 3952
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0013_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1226142329-612x612_jpg.rf.72f4dc438c66e3f37696bb0dfdada8a5.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            284,
+            15,
+            61,
+            67
+          ],
+          "area": 4087
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            404,
+            66,
+            147,
+            76
+          ],
+          "area": 11172
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            554,
+            62,
+            45,
+            75
+          ],
+          "area": 3375
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            592,
+            116,
+            19,
+            47
+          ],
+          "area": 893
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            527,
+            2,
+            58,
+            26
+          ],
+          "area": 1508
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            218,
+            102,
+            158,
+            43
+          ],
+          "area": 6794
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            59,
+            223,
+            348
+          ],
+          "area": 77604
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            193,
+            146,
+            418,
+            261
+          ],
+          "area": 109098
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            0,
+            230,
+            51
+          ],
+          "area": 11730
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            349,
+            6,
+            149,
+            58
+          ],
+          "area": 8642
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            220,
+            61,
+            53,
+            43
+          ],
+          "area": 2279
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            513,
+            34,
+            52,
+            21
+          ],
+          "area": 1092
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0014_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1269177208-612x612_jpg.rf.1c45d04455c1834ce1db893f4d7b9685.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            244,
+            160,
+            71,
+            55
+          ],
+          "area": 3905
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            328,
+            150,
+            41,
+            47
+          ],
+          "area": 1927
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            322,
+            258,
+            54,
+            55
+          ],
+          "area": 2970
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            317,
+            180,
+            63,
+            72
+          ],
+          "area": 4536
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0015_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-97483059-612x612_jpg.rf.cffb059edd517ae2ab180a845a53bb11.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            52,
+            67,
+            283,
+            185
+          ],
+          "area": 52355
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            3,
+            262,
+            572,
+            186
+          ],
+          "area": 106392
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0016_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1434161973-612x612_jpg.rf.bb05e8d0d71a9d824f643847c5ddac49.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            393,
+            175,
+            31,
+            27
+          ],
+          "area": 837
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            462,
+            80,
+            149,
+            259
+          ],
+          "area": 38591
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            393,
+            273,
+            85,
+            111
+          ],
+          "area": 9435
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            506,
+            354,
+            22,
+            33
+          ],
+          "area": 726
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            413,
+            385,
+            84,
+            21
+          ],
+          "area": 1764
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            178,
+            151,
+            141,
+            133
+          ],
+          "area": 18753
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            226,
+            257,
+            160,
+            149
+          ],
+          "area": 23840
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            0,
+            218,
+            393
+          ],
+          "area": 85674
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0017_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1218165418-612x612_jpg.rf.8c8be202763dfe3db7077200f0b737de.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            66,
+            190,
+            46,
+            27
+          ],
+          "area": 1242
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            240,
+            144,
+            195,
+            113
+          ],
+          "area": 22035
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            128,
+            217,
+            245,
+            76
+          ],
+          "area": 18620
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0018_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1071523466-612x612_jpg.rf.46fbeded0c5b855f3fbc85cba1274118.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            0,
+            292,
+            250
+          ],
+          "area": 73000
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            335,
+            189,
+            31,
+            59
+          ],
+          "area": 1829
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            386,
+            134,
+            21,
+            30
+          ],
+          "area": 630
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            7,
+            294,
+            58,
+            46
+          ],
+          "area": 2668
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            136,
+            266,
+            266,
+            193
+          ],
+          "area": 51338
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            332,
+            499,
+            75,
+            103
+          ],
+          "area": 7725
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            94,
+            469,
+            215,
+            139
+          ],
+          "area": 29885
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0019_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1337444316-612x612_jpg.rf.e0eb1ff05176e32b75e323b4e2c21285.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            291,
+            199,
+            242,
+            190
+          ],
+          "area": 45980
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            262,
+            69,
+            153,
+            129
+          ],
+          "area": 19737
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            453,
+            99,
+            158,
+            96
+          ],
+          "area": 15168
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            176,
+            0,
+            236,
+            52
+          ],
+          "area": 12272
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            149,
+            136,
+            115,
+            39
+          ],
+          "area": 4485
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0020_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-817758242-612x612_jpg.rf.a461c9d92fa78e08d40578d19e6c9383.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            1,
+            0,
+            610,
+            405
+          ],
+          "area": 247050
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0021_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1318486149-612x612_jpg.rf.f9f163f0a0fd43252cea6b8a262cf40c.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            80,
+            2,
+            83,
+            139
+          ],
+          "area": 11537
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            173,
+            32,
+            21,
+            51
+          ],
+          "area": 1071
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            201,
+            50,
+            126,
+            91
+          ],
+          "area": 11466
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            146,
+            211,
+            157,
+            115
+          ],
+          "area": 18055
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            314,
+            11,
+            23,
+            19
+          ],
+          "area": 437
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            328,
+            14,
+            184,
+            229
+          ],
+          "area": 42136
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            519,
+            0,
+            90,
+            153
+          ],
+          "area": 13770
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            573,
+            162,
+            27,
+            47
+          ],
+          "area": 1269
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            536,
+            156,
+            13,
+            16
+          ],
+          "area": 208
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            336,
+            248,
+            34,
+            27
+          ],
+          "area": 918
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0022_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-484578825-612x612_jpg.rf.cb52c2f2217b3b401fae75481a702db3.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            7,
+            28,
+            122,
+            154
+          ],
+          "area": 18788
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            174,
+            0,
+            437,
+            219
+          ],
+          "area": 95703
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            573,
+            265,
+            34,
+            36
+          ],
+          "area": 1224
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0023_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1011313054-612x612_jpg.rf.9ff69a7ecfcb3d4cd404abe37b19cec0.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            299,
+            0,
+            251,
+            406
+          ],
+          "area": 101906
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            83,
+            77,
+            170,
+            51
+          ],
+          "area": 8670
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0024_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-501540396-612x612_jpg.rf.49aa1299058551eb0796045a57c52e3e.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            398,
+            238,
+            212,
+            111
+          ],
+          "area": 23532
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            1,
+            0,
+            395,
+            246
+          ],
+          "area": 97170
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            478,
+            0,
+            99,
+            45
+          ],
+          "area": 4455
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0025_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-1256132501-612x612_jpg.rf.aa045d6f200b80e56cff22724cdc05f8.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            313,
+            25,
+            41,
+            42
+          ],
+          "area": 1722
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            342,
+            59,
+            50,
+            24
+          ],
+          "area": 1200
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            378,
+            77,
+            125,
+            92
+          ],
+          "area": 11500
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            282,
+            76,
+            126,
+            85
+          ],
+          "area": 10710
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            224,
+            136,
+            70,
+            42
+          ],
+          "area": 2940
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            131,
+            118,
+            111,
+            43
+          ],
+          "area": 4773
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            33,
+            110,
+            70,
+            28
+          ],
+          "area": 1960
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            100,
+            32,
+            40
+          ],
+          "area": 1280
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            532,
+            6,
+            79,
+            237
+          ],
+          "area": 18723
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0026_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-838474428-612x612_jpg.rf.7fd16959e7b6515d8b13fda35d90d7a1.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            151,
+            11,
+            285,
+            261
+          ],
+          "area": 74385
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0027_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-162894866-612x612_jpg.rf.14b71a4b6149a7eba16182c62fb957e2.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            122,
+            63,
+            77,
+            252
+          ],
+          "area": 19404
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            26,
+            83,
+            94
+          ],
+          "area": 7802
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            14,
+            197,
+            66,
+            62
+          ],
+          "area": 4092
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0028_train.jpg",
+      "original_split": "train",
+      "original_file_name": "peeling-paint-wall-texture_1024x1024_jpg.rf.d98fbb0c2622fca742ceffd72091bdff.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            0,
+            1023,
+            682
+          ],
+          "area": 697686
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0029_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-996465098-612x612_jpg.rf.173e403eeec9bd424db5091d3b8b3cbe.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            161,
+            119,
+            126,
+            70
+          ],
+          "area": 8820
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            290,
+            0,
+            181,
+            405
+          ],
+          "area": 73305
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            474,
+            0,
+            131,
+            230
+          ],
+          "area": 30130
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            471,
+            382,
+            35,
+            15
+          ],
+          "area": 525
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            474,
+            345,
+            31,
+            16
+          ],
+          "area": 496
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            471,
+            277,
+            27,
+            14
+          ],
+          "area": 378
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            192,
+            339,
+            21,
+            47
+          ],
+          "area": 987
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            158,
+            317,
+            108,
+            29
+          ],
+          "area": 3132
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            131,
+            232,
+            82,
+            53
+          ],
+          "area": 4346
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            218,
+            189,
+            70,
+            59
+          ],
+          "area": 4130
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            203,
+            91,
+            21,
+            25
+          ],
+          "area": 525
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            246,
+            84,
+            23,
+            23
+          ],
+          "area": 529
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            181,
+            2,
+            24,
+            15
+          ],
+          "area": 360
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            220,
+            9,
+            41,
+            17
+          ],
+          "area": 697
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            87,
+            19,
+            53,
+            386
+          ],
+          "area": 20458
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            61,
+            296,
+            33,
+            13
+          ],
+          "area": 429
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            11,
+            84,
+            244
+          ],
+          "area": 20496
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0030_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1076840102-612x612_jpg.rf.6228367bd2a8da9182a8313b69361194.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            283,
+            211,
+            133,
+            115
+          ],
+          "area": 15295
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            197,
+            174,
+            66,
+            68
+          ],
+          "area": 4488
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            229,
+            241,
+            38,
+            97
+          ],
+          "area": 3686
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            1,
+            252,
+            220,
+            155
+          ],
+          "area": 34100
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            216,
+            329,
+            302,
+            76
+          ],
+          "area": 22952
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            427,
+            267,
+            184,
+            78
+          ],
+          "area": 14352
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            110,
+            216,
+            22,
+            40
+          ],
+          "area": 880
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            30,
+            141,
+            24,
+            45
+          ],
+          "area": 1080
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0031_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-504416022-612x612_jpg.rf.76a6102c08211f21437b6298cdd48fb1.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            88,
+            0,
+            373,
+            350
+          ],
+          "area": 130550
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0032_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1395162366-612x612_jpg.rf.f16a0b038a26f61c9ccc5cc039e8ecf9.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            1,
+            209,
+            292,
+            205
+          ],
+          "area": 59860
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            368,
+            142,
+            121,
+            43
+          ],
+          "area": 5203
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            305,
+            206,
+            280,
+            159
+          ],
+          "area": 44520
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0033_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1370842481-612x612_jpg.rf.d4b43b35fed63256b6d799e877e8ea25.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            5,
+            2,
+            606,
+            357
+          ],
+          "area": 216342
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0034_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-540969030-612x612_jpg.rf.adfa01091918a8cb3becb0cc8a79f3f1.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            241,
+            611,
+            218
+          ],
+          "area": 133198
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0035_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1313092411-612x612_jpg.rf.84127f80076dea09889fff192c63e06d.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            393,
+            170,
+            166,
+            21
+          ],
+          "area": 3486
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            205,
+            176,
+            54,
+            231
+          ],
+          "area": 12474
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            564,
+            0,
+            16,
+            113
+          ],
+          "area": 1808
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            566,
+            32,
+            43,
+            81
+          ],
+          "area": 3483
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            375,
+            346,
+            65,
+            59
+          ],
+          "area": 3835
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            327,
+            391,
+            24,
+            15
+          ],
+          "area": 360
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            286,
+            369,
+            37,
+            26
+          ],
+          "area": 962
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            192,
+            113,
+            419,
+            241
+          ],
+          "area": 100979
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0036_train.jpg",
+      "original_split": "train",
+      "original_file_name": "peeling_paint-521e877d-dc70-11ed-b2a0-88b1113a23b0_jpg.rf.a08c3163b859396fb7e04ad0a6afb1e1.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            96,
+            69,
+            235,
+            428
+          ],
+          "area": 100580
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0037_train.jpg",
+      "original_split": "train",
+      "original_file_name": "peeling_paint-50e9287c-dc70-11ed-aedf-88b1113a23b0_jpg.rf.2cefc5d2c3cd5e594b4f036fe29c18ae.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            322,
+            0,
+            331,
+            309
+          ],
+          "area": 102279
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            417,
+            582,
+            185,
+            185
+          ],
+          "area": 34225
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0038_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-518486585-612x612_jpg.rf.8a8d86549263dfd9dc480ce5158209ef.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            422,
+            17,
+            132,
+            187
+          ],
+          "area": 24684
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            407,
+            201,
+            148,
+            139
+          ],
+          "area": 20572
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            280,
+            42,
+            61,
+            162
+          ],
+          "area": 9882
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            16,
+            3,
+            268,
+            338
+          ],
+          "area": 90584
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            363,
+            47,
+            60,
+            48
+          ],
+          "area": 2880
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0039_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-474369578-612x612_jpg.rf.d46b0f555a905dddfbc405d6e7628269.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            149,
+            6,
+            313,
+            56
+          ],
+          "area": 17528
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            110,
+            65,
+            84,
+            336
+          ],
+          "area": 28224
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            197,
+            105,
+            246,
+            88
+          ],
+          "area": 21648
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            454,
+            66,
+            53,
+            337
+          ],
+          "area": 17861
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0040_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-955872012-612x612_jpg.rf.e24814784e3fb9c74548084763ec9efa.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            181,
+            42,
+            351,
+            44
+          ],
+          "area": 15444
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            185,
+            88,
+            112,
+            26
+          ],
+          "area": 2912
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            233,
+            117,
+            62,
+            19
+          ],
+          "area": 1178
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            408,
+            162,
+            76,
+            23
+          ],
+          "area": 1748
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            554,
+            169,
+            27,
+            14
+          ],
+          "area": 378
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            2,
+            239,
+            437,
+            44
+          ],
+          "area": 19228
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            481,
+            258,
+            130,
+            25
+          ],
+          "area": 3250
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            301,
+            136,
+            35
+          ],
+          "area": 4760
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            199,
+            288,
+            332,
+            48
+          ],
+          "area": 15936
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            298,
+            336,
+            238,
+            54
+          ],
+          "area": 12852
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            200,
+            19,
+            91,
+            20
+          ],
+          "area": 1820
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            534,
+            0,
+            47,
+            10
+          ],
+          "area": 470
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            535,
+            61,
+            71,
+            26
+          ],
+          "area": 1846
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            75,
+            379,
+            17,
+            11
+          ],
+          "area": 187
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            188,
+            370,
+            11,
+            18
+          ],
+          "area": 198
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            216,
+            360,
+            17,
+            29
+          ],
+          "area": 493
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            282,
+            194,
+            130,
+            20
+          ],
+          "area": 2600
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            461,
+            197,
+            118,
+            36
+          ],
+          "area": 4248
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            409,
+            139,
+            57,
+            14
+          ],
+          "area": 798
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            403,
+            15,
+            91,
+            25
+          ],
+          "area": 2275
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            273,
+            175,
+            83,
+            12
+          ],
+          "area": 996
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0041_test.jpg",
+      "original_split": "test",
+      "original_file_name": "peeling_paint-53525d4d-dc70-11ed-a742-88b1113a23b0_jpg.rf.3e940b00c432344cafac27d94e521ce7.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            406,
+            125,
+            1770,
+            1333
+          ],
+          "area": 2359410
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            2285,
+            1249,
+            327,
+            213
+          ],
+          "area": 69651
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            1345,
+            404,
+            536
+          ],
+          "area": 216544
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0042_train.jpg",
+      "original_split": "train",
+      "original_file_name": "peeling_paint-4fb15e41-dc70-11ed-ad4d-88b1113a23b0_jpg.rf.b566ad4d5258f59d7f4c9d82dee6460a.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            274,
+            49,
+            85
+          ],
+          "area": 4165
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            220,
+            263,
+            279,
+            111
+          ],
+          "area": 30969
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0043_train.jpg",
+      "original_split": "train",
+      "original_file_name": "peeling_paint-5487e19c-dc70-11ed-ad58-88b1113a23b0_jpg.rf.be51da4b01fa1c896ce94324cd37090d.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            49,
+            103,
+            424
+          ],
+          "area": 43672
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            306,
+            192,
+            459,
+            466
+          ],
+          "area": 213894
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            534,
+            51,
+            215,
+            119
+          ],
+          "area": 25585
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            787,
+            61,
+            141,
+            311
+          ],
+          "area": 43851
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            932,
+            38,
+            139,
+            290
+          ],
+          "area": 40310
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0044_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-98129530-612x612_jpg.rf.bcd38fb6f4eb10e06ad2cd14d71973e5.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            4,
+            2,
+            596,
+            293
+          ],
+          "area": 174628
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            52,
+            370,
+            481,
+            35
+          ],
+          "area": 16835
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0045_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-500537649-612x612_jpg.rf.29886b82d13b2480178d56dd72a5a98b.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            9,
+            365,
+            491,
+            142
+          ],
+          "area": 69722
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0046_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-613693600-612x612_jpg.rf.516c52465a2705234dee2ac58ad06bf0.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            132,
+            51,
+            133,
+            299
+          ],
+          "area": 39767
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            267,
+            19,
+            110,
+            330
+          ],
+          "area": 36300
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            380,
+            67,
+            100,
+            294
+          ],
+          "area": 29400
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            481,
+            67,
+            129,
+            280
+          ],
+          "area": 36120
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0047_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-353218_1280_jpeg.rf.8f6ca41c7caf8e92d4e1a1b6edd0b57a.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            24,
+            0,
+            1255,
+            748
+          ],
+          "area": 938740
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0048_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1256731597-612x612_jpg.rf.377c82594f00e379c6d70525fc2ac4a0.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            33,
+            191,
+            83,
+            47
+          ],
+          "area": 3901
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            110,
+            216,
+            45,
+            25
+          ],
+          "area": 1125
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            288,
+            244,
+            15,
+            19
+          ],
+          "area": 285
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            464,
+            248,
+            26,
+            21
+          ],
+          "area": 546
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            586,
+            238,
+            25,
+            59
+          ],
+          "area": 1475
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            86,
+            264,
+            25,
+            25
+          ],
+          "area": 625
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            120,
+            252,
+            61,
+            35
+          ],
+          "area": 2135
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            57,
+            313,
+            554,
+            94
+          ],
+          "area": 52076
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            394,
+            52,
+            13
+          ],
+          "area": 676
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            4,
+            611,
+            183
+          ],
+          "area": 111813
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            44,
+            150,
+            13
+          ],
+          "area": 1950
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            308,
+            91,
+            128,
+            13
+          ],
+          "area": 1664
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0049_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1148563631-612x612_jpg.rf.52274ff36a57b2a0feda34bed082210c.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            26,
+            286,
+            105,
+            49
+          ],
+          "area": 5145
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            52,
+            335,
+            21,
+            18
+          ],
+          "area": 378
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            201,
+            225,
+            41,
+            43
+          ],
+          "area": 1763
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            458,
+            106,
+            153,
+            57
+          ],
+          "area": 8721
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            396,
+            50,
+            184,
+            50
+          ],
+          "area": 9200
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            223,
+            48,
+            215,
+            110
+          ],
+          "area": 23650
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            402,
+            251,
+            53,
+            34
+          ],
+          "area": 1802
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            516,
+            249,
+            19,
+            19
+          ],
+          "area": 361
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            596,
+            169,
+            15,
+            63
+          ],
+          "area": 945
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            536,
+            302,
+            60,
+            38
+          ],
+          "area": 2280
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            565,
+            260,
+            46,
+            55
+          ],
+          "area": 2530
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            0,
+            0,
+            270,
+            222
+          ],
+          "area": 59940
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            212,
+            158,
+            254,
+            207
+          ],
+          "area": 52578
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0050_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-931193476-612x612_jpg.rf.27c66160ec747ecc8e01c21c25d2ce17.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            103,
+            247,
+            123,
+            112
+          ],
+          "area": 13776
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            197,
+            7,
+            119,
+            144
+          ],
+          "area": 17136
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            414,
+            92,
+            111,
+            135
+          ],
+          "area": 14985
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            201,
+            198,
+            113,
+            74
+          ],
+          "area": 8362
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            273,
+            89,
+            92,
+            106
+          ],
+          "area": 9752
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            329,
+            0,
+            146,
+            112
+          ],
+          "area": 16352
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            509,
+            142,
+            63,
+            60
+          ],
+          "area": 3780
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            255,
+            243,
+            125,
+            163
+          ],
+          "area": 20375
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0051_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1049604900-612x612_jpg.rf.911edfd0b4ed2ee0cb57e21cb35908cb.jpg",
+      "primary_label": "peeling_paint",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            367,
+            0,
+            48,
+            458
+          ],
+          "area": 21984
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            153,
+            0,
+            104,
+            88
+          ],
+          "area": 9152
+        },
+        {
+          "category": "peeling_paint",
+          "bbox": [
+            106,
+            31,
+            281,
+            409
+          ],
+          "area": 114929
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0052_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images126_jpg.rf.47ca517bff4ef740b8d96ae9bd6ddc7f.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            0,
+            149,
+            81
+          ],
+          "area": 12069
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            150,
+            44,
+            149,
+            41
+          ],
+          "area": 6109
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0053_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Mid-Blog-Image-Exterior-Brick_jpg.rf.84b732278a946cdc8929777d2e2da75b.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            138,
+            79,
+            114,
+            50
+          ],
+          "area": 5700
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0054_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images123_jpg.rf.8bb8e05b441f1c1a01f11dcca062b241.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            28,
+            99,
+            41
+          ],
+          "area": 4059
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0055_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images294_jpg.rf.ebdcb1caf30b0f27b99e751e5ea146f4.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            65,
+            53,
+            159,
+            99
+          ],
+          "area": 15741
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            12,
+            162,
+            31,
+            16
+          ],
+          "area": 496
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0056_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images181_jpg.rf.fcd6ca99ebc665485ce9a134632370ca.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            21,
+            76,
+            171,
+            90
+          ],
+          "area": 15390
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            146,
+            202,
+            43,
+            56
+          ],
+          "area": 2408
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0057_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Brick-Stairstep-Cracks-Before_jpg.rf.78fa2649b984266309bdd6428530e13e.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            295,
+            111,
+            227,
+            207
+          ],
+          "area": 46989
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0058_train.jpg",
+      "original_split": "train",
+      "original_file_name": "failed-foundation-wall-crack-patch-lg_jpg.rf.7c9d91d31c1b3833b10fd20cb5019684.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            373,
+            102,
+            185,
+            147
+          ],
+          "area": 27195
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0059_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images430_jpg.rf.8dfdaa9c5f27c723cd1fb800311c927d.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            32,
+            17,
+            167,
+            124
+          ],
+          "area": 20708
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0060_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images194_jpg.rf.b7b5bd925a977939fae27c34e2b06c26.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            42,
+            266,
+            96
+          ],
+          "area": 25536
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0061_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images699_jpg.rf.43e52ccf3d88e888b75cd4e7c3413c90.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            104,
+            73,
+            105
+          ],
+          "area": 7665
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            65,
+            134,
+            223
+          ],
+          "area": 29882
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0062_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images613_jpg.rf.f8cbdaefe4f742fa6ebfe9e378e3055f.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            64,
+            58,
+            120,
+            89
+          ],
+          "area": 10680
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0063_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images456_jpg.rf.9678eab6fbe9e63ba19e70a3fcf692ea.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            59,
+            0,
+            228,
+            167
+          ],
+          "area": 38076
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0064_train.jpg",
+      "original_split": "train",
+      "original_file_name": "BrickStructuralCrack_jpg.rf.80641c59887c5ffdc7324ba79524b48b.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            6,
+            190,
+            286,
+            137
+          ],
+          "area": 39182
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            292,
+            30,
+            308,
+            195
+          ],
+          "area": 60060
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0065_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images714_jpg.rf.ce8426d9d1bfe9a9fa409e1319b6e757.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            16,
+            17,
+            210,
+            204
+          ],
+          "area": 42840
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0066_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images382_jpg.rf.155540f601a5de87ab14de477b0e31b5.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            93,
+            0,
+            106,
+            150
+          ],
+          "area": 15900
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            240,
+            0,
+            50,
+            150
+          ],
+          "area": 7500
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0067_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images219_jpg.rf.d55c69d721c935c63205fb3985179c57.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            45,
+            49,
+            143,
+            92
+          ],
+          "area": 13156
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0068_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images518_jpg.rf.7e28ace5ca2588d7a2bda27097587ce9.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            103,
+            37,
+            131,
+            102
+          ],
+          "area": 13362
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            24,
+            149,
+            63,
+            18
+          ],
+          "area": 1134
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0069_train.jpg",
+      "original_split": "train",
+      "original_file_name": "FoundatCollapse400DJFs_jpg.rf.902ec6e60df3f40cd501b9e6b03440f1.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            190,
+            95,
+            252,
+            210
+          ],
+          "area": 52920
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            463,
+            371,
+            62,
+            40
+          ],
+          "area": 2480
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0070_train.jpg",
+      "original_split": "train",
+      "original_file_name": "brick-wall-crack_jpg.rf.091ef055e3bc9bb85cc8c0a9d68221a1.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            282,
+            0,
+            209,
+            343
+          ],
+          "area": 71687
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0071_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images293_jpg.rf.853531ac64b6fc66d65b58fa90500981.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            26,
+            80,
+            251,
+            60
+          ],
+          "area": 15060
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0072_train.jpg",
+      "original_split": "train",
+      "original_file_name": "foundation_stair_step_crack_png.rf.f10ba96f3a9fe98b740b5ce699583821.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            57,
+            0,
+            766,
+            608
+          ],
+          "area": 465728
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            934,
+            468,
+            145,
+            50
+          ],
+          "area": 7250
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0073_train.jpg",
+      "original_split": "train",
+      "original_file_name": "510crackedblock31-e1599163661155-1_jpg.rf.bb0c869f1860da633496f85df6fb099d.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            200,
+            90,
+            101,
+            208
+          ],
+          "area": 21008
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0074_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images176_jpg.rf.54fe90f621f4213e35a159c422a42c07.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            18,
+            16,
+            126,
+            108
+          ],
+          "area": 13608
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            121,
+            61,
+            151,
+            84
+          ],
+          "area": 12684
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            25,
+            25,
+            36
+          ],
+          "area": 900
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0075_train.jpg",
+      "original_split": "train",
+      "original_file_name": "foundation-repair-5-1024x722_jpg.rf.b07903cfa4e46756e256b08b296e6e22.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            393,
+            230,
+            192,
+            491
+          ],
+          "area": 94272
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0076_train.jpg",
+      "original_split": "train",
+      "original_file_name": "lg_16192028_diagonal-crack-concrete-block-retaining-wall-383-agiular_jpg.rf.e5558c7b901ece27fbbc0d94ae97be27.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            160,
+            148,
+            713,
+            807
+          ],
+          "area": 575391
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            521,
+            31,
+            239,
+            277
+          ],
+          "area": 66203
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0077_train.jpg",
+      "original_split": "train",
+      "original_file_name": "DSC00047_jpg.rf.8fdc4ca44b034c099292b9ac20a1e24e.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            1924,
+            106,
+            181,
+            1329
+          ],
+          "area": 240549
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0078_train.jpg",
+      "original_split": "train",
+      "original_file_name": "ll-light-shadow-highlighting-stair-step-crack-mortar-bleeds-joints-127812506_jpg.rf.c91a048541b5a1c76298453fa1cf2011.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            316,
+            0,
+            1262,
+            975
+          ],
+          "area": 1230450
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0079_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images340_jpg.rf.dfe969f6cc227e24f92ccc3bd2544dc5.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            72,
+            35,
+            91,
+            162
+          ],
+          "area": 14742
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0080_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images561_jpg.rf.e045b38363a07b38e1b69a979b026193.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            37,
+            1,
+            193,
+            165
+          ],
+          "area": 31845
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0081_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images121_jpg.rf.33c84e4168336dc5fea154163e7b75a8.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            54,
+            298,
+            62
+          ],
+          "area": 18476
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0082_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images584_jpg.rf.53b213550446a6185b1d7c0feb198b46.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            43,
+            41,
+            149,
+            128
+          ],
+          "area": 19072
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0083_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images303_jpg.rf.6d9ad0bcbfb9890541229e74c7dc46b9.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            36,
+            264,
+            137
+          ],
+          "area": 36168
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0084_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Crack-in-Wall-CH_jpg.rf.5d413212d2f56fe33b560be517b6152e.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            205,
+            70,
+            251,
+            428
+          ],
+          "area": 107428
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0085_train.jpg",
+      "original_split": "train",
+      "original_file_name": "image28_jpeg.rf.cfce9e9ce9941fdbdc47cc14249d8feb.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            80,
+            0,
+            159,
+            165
+          ],
+          "area": 26235
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0086_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images526_jpg.rf.8c47520f87564a431bfebd00e5e138f0.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            67,
+            44,
+            52,
+            86
+          ],
+          "area": 4472
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            116,
+            76,
+            32,
+            16
+          ],
+          "area": 512
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0087_train.jpg",
+      "original_split": "train",
+      "original_file_name": "cracking-wall-v-4-resized_jpg.rf.5e02af4bbebec675958b0454a98f946c.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            259,
+            0,
+            248,
+            240
+          ],
+          "area": 59520
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            268,
+            238,
+            251,
+            182
+          ],
+          "area": 45682
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            226,
+            267,
+            16
+          ],
+          "area": 4272
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0088_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images620_jpg.rf.f633ad6828523c97158812b5faa0c67e.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            126,
+            122,
+            26,
+            88
+          ],
+          "area": 2288
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0089_train.jpg",
+      "original_split": "train",
+      "original_file_name": "maxresdefault2_jpg.rf.2e06baf20eaa42e5e545ed2233b6f1ec.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            260,
+            2,
+            730,
+            612
+          ],
+          "area": 446760
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            1103,
+            444,
+            176,
+            149
+          ],
+          "area": 26224
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            40,
+            0,
+            44,
+            119
+          ],
+          "area": 5236
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0090_train.jpg",
+      "original_split": "train",
+      "original_file_name": "0707020002-02-Stair-Step-Cracks-and-Diagonal-Cracks_jpg.rf.f5ce3e5e6ef4c12cb93c4a8f01292716.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            23,
+            223,
+            373,
+            207
+          ],
+          "area": 77211
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            450,
+            0,
+            461,
+            479
+          ],
+          "area": 220819
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            587,
+            551,
+            123,
+            551
+          ],
+          "area": 67773
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            583,
+            345,
+            491
+          ],
+          "area": 169395
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0091_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images393_jpg.rf.10888e55373ddc375166695e9f62675d.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            36,
+            5,
+            26,
+            78
+          ],
+          "area": 2028
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            82,
+            32,
+            64,
+            50
+          ],
+          "area": 3200
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0092_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images512_jpg.rf.82aebdf88899d64c0c4ef7906a486dce.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            154,
+            13,
+            153,
+            149
+          ],
+          "area": 22797
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0093_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images224_jpg.rf.ddea1ae9dc1bbc9f6a3fda6cd0fb06f6.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            63,
+            167,
+            184
+          ],
+          "area": 30728
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0094_train.jpg",
+      "original_split": "train",
+      "original_file_name": "stair-step-foundation-wall-cracks-lg_jpg.rf.64729c1be0593a3d13b663718b381530.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            97,
+            110,
+            582,
+            328
+          ],
+          "area": 190896
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0095_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images388_jpg.rf.695bbf7e118b00f47b8d89caee8faddf.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            3,
+            0,
+            91,
+            98
+          ],
+          "area": 8918
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0096_train.jpg",
+      "original_split": "train",
+      "original_file_name": "stairstep-cracks_jpg.rf.3741dd726cff2901eb94d0cf9695bf94.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            147,
+            71,
+            404,
+            445
+          ],
+          "area": 179780
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            541,
+            45,
+            193,
+            175
+          ],
+          "area": 33775
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0097_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images669_jpg.rf.bb2a9f44359fb600ca51407fbd1f8816.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            108,
+            13,
+            134,
+            156
+          ],
+          "area": 20904
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0098_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images647_jpg.rf.e19752c069f075350ee4062180fba5cb.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            81,
+            33,
+            105,
+            70
+          ],
+          "area": 7350
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            67,
+            67,
+            145,
+            75
+          ],
+          "area": 10875
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0099_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images487_jpg.rf.ef772fd4ab72a6d46c123ddab4246a5a.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            53,
+            19,
+            193,
+            144
+          ],
+          "area": 27792
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0100_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Stair-step-crack_garage-wall-8_jpg.rf.1f95154849e47c4a7472358ffac63bf1.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            35,
+            63,
+            404,
+            275
+          ],
+          "area": 111100
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0101_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images330_jpg.rf.7b9d69c0368d8a46479d4b0719f30414.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            7,
+            25,
+            267,
+            157
+          ],
+          "area": 41919
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0102_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Blog-Post-Featured-Image-Brick-Cracks-1280x375-1_jpg.rf.a609171b6758e1b22679de370857091b.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            511,
+            100,
+            367,
+            154
+          ],
+          "area": 56518
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            156,
+            30,
+            44
+          ],
+          "area": 1320
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0103_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images498_jpg.rf.c1d4377bd40b48ae9a9472c0cf5287b0.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            45,
+            0,
+            173,
+            193
+          ],
+          "area": 33389
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0104_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images488_jpg.rf.eae50d70b213777cdb01b729deb5ad6c.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            16,
+            1,
+            82,
+            77
+          ],
+          "area": 6314
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0105_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images646_jpg.rf.9b4eb5b663a8af41f34e82d257501578.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            2,
+            0,
+            256,
+            152
+          ],
+          "area": 38912
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0106_train.jpg",
+      "original_split": "train",
+      "original_file_name": "FrostPush416DJFs_jpg.rf.1b00e4992a4ba3291bb07cdb80b6e2a9.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            407,
+            156,
+            67,
+            96
+          ],
+          "area": 6432
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            444,
+            227,
+            47,
+            81
+          ],
+          "area": 3807
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            496,
+            224,
+            143,
+            20
+          ],
+          "area": 2860
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0107_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images199_jpg.rf.37a6eff2ff666a2284b7fa1e260f9e48.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            0,
+            195,
+            124
+          ],
+          "area": 24180
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0108_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images489_jpg.rf.345daeac1e53683da1e0f7df0e1deb9c.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            50,
+            217,
+            114
+          ],
+          "area": 24738
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0109_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images15_jpg.rf.02ad98c6fb5818ba816cf9c134d80237.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            74,
+            28,
+            95,
+            154
+          ],
+          "area": 14630
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0110_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images537_jpg.rf.4e7776f32d60ccae9be4176e9fe4ed7a.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            34,
+            48,
+            153,
+            132
+          ],
+          "area": 20196
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0111_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images611_jpg.rf.440a57809bd56d27c83f7a1bbf59a88b.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            61,
+            156,
+            60,
+            75
+          ],
+          "area": 4500
+        },
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            35,
+            33,
+            50,
+            54
+          ],
+          "area": 2700
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0112_train.jpg",
+      "original_split": "train",
+      "original_file_name": "brick-crack_jpg.rf.cf64be14ff7728924344d1e468c82920.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            276,
+            20,
+            154,
+            355
+          ],
+          "area": 54670
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0113_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images455_jpg.rf.7290151b6e0247b86017b3d672b33aa3.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            31,
+            0,
+            79,
+            221
+          ],
+          "area": 17459
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0114_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images449_jpg.rf.2cc244d940149dc5983b443d91943f06.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            41,
+            0,
+            156,
+            181
+          ],
+          "area": 28236
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0115_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images438_jpg.rf.329b75eb99dbd5738ebc2be9ea29c821.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            123,
+            49,
+            136,
+            95
+          ],
+          "area": 12920
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0116_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images321_jpg.rf.e69f495413c6a7855bbe52c0b401bb52.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            76,
+            0,
+            149,
+            182
+          ],
+          "area": 27118
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0117_train.jpg",
+      "original_split": "train",
+      "original_file_name": "22Q2_NUF01_02-Oct-Content-FP-Blog2_png.rf.28070671b3084c04bc6eac5acb51bd95.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            201,
+            86,
+            422,
+            266
+          ],
+          "area": 112252
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0118_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images248_jpg.rf.84a085a4a976f5f99537b5ba141be63a.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            70,
+            9,
+            126,
+            74
+          ],
+          "area": 9324
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0119_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images63_jpg.rf.ad8005e96bb1cee9685d6fceb2f31898.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            56,
+            32,
+            167,
+            78
+          ],
+          "area": 13026
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0120_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images428_jpg.rf.e523f8707fb81465b7327a60643ec849.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            80,
+            0,
+            113,
+            154
+          ],
+          "area": 17402
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0121_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images130_jpg.rf.18c65a9839a03ee04ad1e062b110f9c4.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            49,
+            87,
+            52,
+            60
+          ],
+          "area": 3120
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0122_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images472_jpg.rf.3c41b6181575270902ba6c655ad171a6.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            33,
+            7,
+            156,
+            172
+          ],
+          "area": 26832
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0123_train.jpg",
+      "original_split": "train",
+      "original_file_name": "image29_jpeg.rf.258d15cb6dbf6f99f40fec7f4f77490c.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            69,
+            58,
+            160,
+            72
+          ],
+          "area": 11520
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0124_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Stair-Step-Crack_jpg.rf.98d7fbe172dc2bbbf05c8d5033370723.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            106,
+            128,
+            793,
+            313
+          ],
+          "area": 248209
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0125_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images612_jpg.rf.0cd100e769d88533018a13ab38c7b6db.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            14,
+            39,
+            93,
+            155
+          ],
+          "area": 14415
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0126_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images_jpg.rf.ade9c1cca31d84e88a540770e4f79e7e.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            58,
+            56,
+            120,
+            77
+          ],
+          "area": 9240
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0127_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images645_jpg.rf.215492687359bacafe46c83aec63e2e1.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            37,
+            5,
+            44,
+            38
+          ],
+          "area": 1672
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            49,
+            53,
+            28,
+            11
+          ],
+          "area": 308
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0128_train.jpg",
+      "original_split": "train",
+      "original_file_name": "cracked_wall1_jpg.rf.b295306bf9c2ea9c92c7f1c533c8a315.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            40,
+            52,
+            559,
+            533
+          ],
+          "area": 297947
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0129_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images238_jpg.rf.437998e056198f0083b8ed6cc025be18.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            88,
+            6,
+            186,
+            137
+          ],
+          "area": 25482
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0130_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Foundation-Failure-settling-compressed_jpg.rf.d44decfc71470e1cb80cfebb16552a32.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            10,
+            7,
+            512,
+            472
+          ],
+          "area": 241664
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0131_train.jpg",
+      "original_split": "train",
+      "original_file_name": "image32_jpeg.rf.79d24b2d93df1ce7f0e4a7f46872b17f.jpg",
+      "primary_label": "stairstep_crack",
+      "annotations": [
+        {
+          "category": "stairstep_crack",
+          "bbox": [
+            0,
+            0,
+            250,
+            167
+          ],
+          "area": 41750
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0132_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1966-_jpg.rf.0c76ad21ab4bc41216c8e9dff3c224aa.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            30,
+            1,
+            134,
+            199
+          ],
+          "area": 26666
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0133_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-919-_jpg.rf.26ffe6f72dd2680db6af055194fc4467.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            108,
+            1,
+            68,
+            170
+          ],
+          "area": 11560
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0134_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-901-_jpg.rf.da8b2389a90c04cf1487859803598a56.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            29,
+            199,
+            43
+          ],
+          "area": 8557
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0135_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1865-_jpg.rf.3ce919a3f54d0b17b884de4e056f0d98.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            100,
+            15,
+            99,
+            184
+          ],
+          "area": 18216
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0136_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-705-_jpg.rf.d04f9699d91425cf539f5bf9d325a5cc.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            95,
+            13,
+            95,
+            186
+          ],
+          "area": 17670
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0137_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-335-_jpg.rf.a2aa9af22391068a5d6123d71604ca91.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            55,
+            0,
+            93,
+            199
+          ],
+          "area": 18507
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0138_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2411-_jpg.rf.6aed345a63d7d5e4cb91bf81b4286436.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            3,
+            0,
+            121,
+            136
+          ],
+          "area": 16456
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0139_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1959-_jpg.rf.7a6b1af3191d7fa9c71720aa472dbe1a.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            88,
+            0,
+            77,
+            198
+          ],
+          "area": 15246
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0140_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1194-_jpg.rf.75fbed12006043897870b4e0e06d15cf.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            98,
+            172,
+            101
+          ],
+          "area": 17372
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0141_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2297-_jpg.rf.96b2dcf9e19d583bc7ac7bcc2a5c54be.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            67,
+            0,
+            92,
+            199
+          ],
+          "area": 18308
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0142_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-37-_jpg.rf.3ef052c3383c1c3c551c7d8931f6031a.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            117,
+            2,
+            82,
+            197
+          ],
+          "area": 16154
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0143_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-2147-_jpg.rf.97737089be886cdedbb00edd01156d7a.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            138,
+            0,
+            61,
+            199
+          ],
+          "area": 12139
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0144_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1651-_jpg.rf.e8ba565eb57dcb1b948a0418c0cd2d55.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            75,
+            97,
+            60,
+            102
+          ],
+          "area": 6120
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0145_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2192-_jpg.rf.ea65034d0e16bb48ea04c9f92bcddd07.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            78,
+            1,
+            59,
+            198
+          ],
+          "area": 11682
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0146_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-640-_jpg.rf.eb3516d94e975101fa1501e78ac2dc43.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            71,
+            0,
+            75,
+            199
+          ],
+          "area": 14925
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0147_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-72-_jpg.rf.025fce82dac7e08799e725c30ffb1333.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            64,
+            199,
+            94
+          ],
+          "area": 18706
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0148_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-694-_jpg.rf.dd7d96bbf61224a1e005f47dd7c58207.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            2,
+            9,
+            178,
+            190
+          ],
+          "area": 33820
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0149_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-395-_jpg.rf.d366a65e28db4a37c4b31335d28a1ce9.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            22,
+            38,
+            177,
+            161
+          ],
+          "area": 28497
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0150_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-390-_jpg.rf.b3ea70f9af33aa45dcf44cc1214abda0.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            1,
+            2,
+            195,
+            144
+          ],
+          "area": 28080
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0151_train.jpg",
+      "original_split": "train",
+      "original_file_name": "M3M-wall-cracks_jpg.rf.c689ff2b041e974c00382720b33c57c8.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            268,
+            316,
+            222,
+            142
+          ],
+          "area": 31524
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            493,
+            312,
+            506,
+            94
+          ],
+          "area": 47564
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0152_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-212-_jpg.rf.0426d374880646a369d0446fe747781b.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            13,
+            134,
+            186
+          ],
+          "area": 24924
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0153_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-674-_jpg.rf.6b243511d8541024c77d353e50b61315.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            37,
+            0,
+            131,
+            199
+          ],
+          "area": 26069
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0154_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-602-_jpg.rf.0ebe8bc241387e5522c1bf679fc02c54.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            34,
+            0,
+            75,
+            199
+          ],
+          "area": 14925
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0155_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-9-_jpg.rf.d17c74ea007dc30e7385e1eadb74a5c2.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            76,
+            0,
+            51,
+            199
+          ],
+          "area": 10149
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0156_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1757-_jpg.rf.f2efc30d3c14ca9f70ca8249e3e0f626.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            2,
+            30,
+            158,
+            168
+          ],
+          "area": 26544
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0157_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1024-_jpg.rf.517ab237b18f3c37002005db5da0110c.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            52,
+            0,
+            70,
+            199
+          ],
+          "area": 13930
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0158_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1264-_jpg.rf.ca8e3d511037ee2b5e4c9ae7e230f0a1.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            52,
+            199,
+            104
+          ],
+          "area": 20696
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0159_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-2181-_jpg.rf.6925d4cc7147739e1edf86f15240291d.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            0,
+            82,
+            183
+          ],
+          "area": 15006
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0160_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-184-_jpg.rf.693535aeb8e5f10c9ac4fd8ae0c4ce19.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            33,
+            199,
+            106
+          ],
+          "area": 21094
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0161_train.jpg",
+      "original_split": "train",
+      "original_file_name": "What-Causes-Cracks-Where-a-Wall-Meets-the-Ceiling_jpg.rf.ef28b8d1a43d68bfa465488f0636b457.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            120,
+            432,
+            104
+          ],
+          "area": 44928
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0162_train.jpg",
+      "original_split": "train",
+      "original_file_name": "image8_jpeg.rf.cde8363db926865391b6a4c0993a4f94.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            50,
+            36,
+            8,
+            63
+          ],
+          "area": 504
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0163_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-2421-_jpg.rf.54041e67bbc8c1e2c2b30ce1c99b6d15.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            1,
+            199,
+            108
+          ],
+          "area": 21492
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0164_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-274-_jpg.rf.cdc3310fd739bc30b4b24e29841b2dc4.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            153,
+            58,
+            46,
+            141
+          ],
+          "area": 6486
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0165_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1205-_jpg.rf.ba00cbaa7ffa3c7b3fba0aea67dbacc2.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            51,
+            0,
+            103,
+            134
+          ],
+          "area": 13802
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0166_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1433-_jpg.rf.2ed915f91706d705201b742208eb3e56.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            105,
+            0,
+            94,
+            199
+          ],
+          "area": 18706
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0167_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-753-_jpg.rf.dde0d38653d7448d727daa8f4df71cc3.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            59,
+            0,
+            118,
+            55
+          ],
+          "area": 6490
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0168_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00046_jpg.rf.6f98a01ba414eb7712bb301f45fa8a5d.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            122,
+            226,
+            46
+          ],
+          "area": 10396
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0169_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Wall-cracks-cornice_jpg.rf.a6160db2549011505d9e88aa8fd82e12.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            5,
+            447,
+            680,
+            73
+          ],
+          "area": 49640
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            668,
+            219,
+            181,
+            290
+          ],
+          "area": 52490
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            808,
+            0,
+            182,
+            305
+          ],
+          "area": 55510
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            870,
+            344,
+            114,
+            98
+          ],
+          "area": 11172
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            954,
+            479,
+            68,
+            122
+          ],
+          "area": 8296
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0170_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-2130-_jpg.rf.9fd86a501fcb7ae5c62db6329b20a6d6.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            9,
+            0,
+            132,
+            199
+          ],
+          "area": 26268
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0171_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-763-_jpg.rf.7a6172c90abac34c4c84fc3e6f70dffe.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            3,
+            0,
+            144,
+            132
+          ],
+          "area": 19008
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0172_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Concrete-Crack_jpg.rf.6cb43830f7857f1c0eb2c84a35c17fed.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            194,
+            1049,
+            92
+          ],
+          "area": 96508
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0173_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-1919-_jpg.rf.57f548b6e42e34aa644c307db463be9d.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            80,
+            0,
+            68,
+            199
+          ],
+          "area": 13532
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0174_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2415-_jpg.rf.b110d7fd3340c35c8a67f109c1116fa8.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            0,
+            199,
+            101
+          ],
+          "area": 20099
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0175_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2028-_jpg.rf.808789785e4a1794be7b47862bd91723.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            80,
+            0,
+            119,
+            198
+          ],
+          "area": 23562
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0176_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-1323-_jpg.rf.453e6cc5aaf992158fed06b41cfecacf.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            48,
+            1,
+            59,
+            198
+          ],
+          "area": 11682
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0177_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-213-_jpg.rf.1d33c177d01a9efcfb11637e264fe642.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            3,
+            132,
+            181
+          ],
+          "area": 23892
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0178_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00108_jpg.rf.e7c41c7a89f2e16ba3cec70ae2699260.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            0,
+            142,
+            226
+          ],
+          "area": 32092
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0179_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00136_jpg.rf.ef730ecc382b6abf12583ab17b20e7e5.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            30,
+            0,
+            196,
+            226
+          ],
+          "area": 44296
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0180_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2089-_jpg.rf.81c545c868a9da0a14cc328cb18966f2.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            75,
+            0,
+            62,
+            199
+          ],
+          "area": 12338
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0181_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-1561-_jpg.rf.b184e603699e8e9bc2a9244d67074041.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            27,
+            0,
+            172,
+            193
+          ],
+          "area": 33196
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0182_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-917-_jpg.rf.643af8ec4fe2f9ae968ba9d6fc73d301.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            19,
+            0,
+            113,
+            198
+          ],
+          "area": 22374
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0183_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images399_jpg.rf.74ee92dd0820d09c09793a149f16ebdc.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            112,
+            0,
+            39,
+            182
+          ],
+          "area": 7098
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0184_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-2258-_jpg.rf.6e8486b1ed7b94b17c11e96c57b47edf.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            83,
+            0,
+            83,
+            199
+          ],
+          "area": 16517
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0185_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-191-_jpg.rf.58c6a9123095974c1dc50506f0da9ac6.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            66,
+            199,
+            104
+          ],
+          "area": 20696
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0186_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00019_jpg.rf.a52760cf1a189a6982fb1c991ebc2fad.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            116,
+            226,
+            41
+          ],
+          "area": 9266
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0187_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1065-_jpg.rf.2f0297b236574062ddbbfece401d3a34.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            123,
+            0,
+            33,
+            199
+          ],
+          "area": 6567
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0188_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2217-_jpg.rf.f19db7eb2525cb75bce7332e6f8160cf.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            2,
+            95,
+            197,
+            104
+          ],
+          "area": 20488
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0189_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1429-_jpg.rf.363735247dcb2d3250863d7ff32fa23b.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            67,
+            0,
+            132,
+            199
+          ],
+          "area": 26268
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0190_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2009-_jpg.rf.5ff3200ec40f3cf567e39340c602654b.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            57,
+            0,
+            60,
+            199
+          ],
+          "area": 11940
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0191_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-275-_jpg.rf.e30e446ebc7a43ed85bb330ab84cc5ad.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            85,
+            74,
+            114
+          ],
+          "area": 8436
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0192_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2275-_jpg.rf.99a5e623a809a5403df4e0dea7eaf6da.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            30,
+            199,
+            123
+          ],
+          "area": 24477
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0193_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2334-_jpg.rf.994d2d5a0b04ed53f94cd93167d94ee6.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            19,
+            0,
+            92,
+            199
+          ],
+          "area": 18308
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0194_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-311-_jpg.rf.12859f09d9d6262521d021cb1e155569.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            132,
+            2,
+            67,
+            197
+          ],
+          "area": 13199
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0195_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-1132-_jpg.rf.a01357487beea4fa2b2ca3b0fb362e13.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            153,
+            0,
+            46,
+            121
+          ],
+          "area": 5566
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0196_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1804-_jpg.rf.a52c5640967bff4332e60b1b896711fa.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            5,
+            0,
+            154,
+            199
+          ],
+          "area": 30646
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0197_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-48-_jpg.rf.171c96c5c1f8efda2a8393f77844a8c6.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            1,
+            148,
+            198
+          ],
+          "area": 29304
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0198_train.jpg",
+      "original_split": "train",
+      "original_file_name": "image-18_jpg.rf.b916427fcd68e318512ec901857c0d25.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            267,
+            109,
+            632,
+            207
+          ],
+          "area": 130824
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            106,
+            248,
+            156,
+            133
+          ],
+          "area": 20748
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0199_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00208_jpg.rf.e62721f31efb62bc9cf0edcc30a76316.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            120,
+            226.72,
+            78.33
+          ],
+          "area": 17758.978
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0200_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-425-_jpg.rf.542e146b60a7b6338bb025fc0795f6ac.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            18,
+            0,
+            87,
+            199
+          ],
+          "area": 17313
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0201_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2379-_jpg.rf.22dc4016a60f41268638e447dc4d9e38.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            21,
+            199,
+            97
+          ],
+          "area": 19303
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0202_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1284-_jpg.rf.4f21456bdb43829364522e0a9ccb0b9a.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            8,
+            67,
+            191,
+            84
+          ],
+          "area": 16044
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0203_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1027-_jpg.rf.f119f1e4a411470fbfe44f35e221257a.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            102,
+            0,
+            57,
+            199
+          ],
+          "area": 11343
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0204_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Wall-Crack-2_jpg.rf.100a25b8cd0ed32f2faee1cd0eea9e50.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            612,
+            1,
+            411,
+            592
+          ],
+          "area": 243312
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0205_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-775-_jpg.rf.dcdec7c932ed0bb3f2467935d869edf7.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            2,
+            20,
+            197,
+            126
+          ],
+          "area": 24822
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0206_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2193-_jpg.rf.043cf4202897193bb956ced3411a7e52.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            74,
+            0,
+            125,
+            199
+          ],
+          "area": 24875
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0207_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-159-_jpg.rf.04eb9051817821bfe0e89e7ec1beb3a5.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            80,
+            4,
+            119,
+            146
+          ],
+          "area": 17374
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0208_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1123-_jpg.rf.17580f4075fca640e1ddfff64991768e.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            50,
+            0,
+            149,
+            167
+          ],
+          "area": 24883
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0209_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1005-_jpg.rf.fa977043e24207963e60b450d0defa6c.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            2,
+            82,
+            198,
+            109
+          ],
+          "area": 21582
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0210_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-880-_jpg.rf.f811e00fe4ff4c030dd4c7218b66196b.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            15,
+            119,
+            184,
+            80
+          ],
+          "area": 14720
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0211_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00176_jpg.rf.2f758ab49518967772f0c2c160e64097.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            85,
+            226,
+            141
+          ],
+          "area": 31866
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0212_train.jpg",
+      "original_split": "train",
+      "original_file_name": "hairline-cracks-1_jpg.rf.163ce6602c2772d60410d2fa59a65a93.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            78,
+            492,
+            57
+          ],
+          "area": 28044
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0213_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2343-_jpg.rf.3f885198777b3a10ed4bf288acfc4d9c.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            38,
+            0,
+            156,
+            123
+          ],
+          "area": 19188
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0214_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-349-_jpg.rf.9217130b0367a1b47727aa8ee837b160.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            63,
+            0,
+            69,
+            199
+          ],
+          "area": 13731
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0215_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2057-_jpg.rf.170f1724eb75fdead0b34d537bc93fb4.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            10,
+            1,
+            113,
+            198
+          ],
+          "area": 22374
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0216_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-2312-_jpg.rf.ccede5744255b3764bfeeedfbf06e99d.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            63,
+            0,
+            127,
+            199
+          ],
+          "area": 25273
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0217_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-723-_jpg.rf.0049810adfc9d5df290c391ba93eecb3.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            65,
+            1,
+            95,
+            198
+          ],
+          "area": 18810
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0218_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1869-_jpg.rf.f405785e69b4727bb098f7006ef55967.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            60,
+            0,
+            65,
+            199
+          ],
+          "area": 12935
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0219_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1289-_jpg.rf.32fe3c1a41e9ec4e147572f1f4d51b80.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            1,
+            90,
+            142,
+            87
+          ],
+          "area": 12354
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0220_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-46-_jpg.rf.06990f5b0f78bf7de110b91a9aff3f64.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            128,
+            128,
+            71,
+            71
+          ],
+          "area": 5041
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0221_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-446-_jpg.rf.d2e84715cbd6682ebdcd09d9d71ef495.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            14,
+            183,
+            186
+          ],
+          "area": 34038
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0222_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-352-_jpg.rf.09c20c9ecbbf254819c122deae31aeee.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            107,
+            172,
+            92
+          ],
+          "area": 15824
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0223_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1230-_jpg.rf.d1571050e18abb6ef0e062c3cdfbc5c9.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            87,
+            0,
+            112,
+            199
+          ],
+          "area": 22288
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0224_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2250-_jpg.rf.c4f44a8b22447ce3a3d5fed048da9678.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            1,
+            63,
+            198,
+            136
+          ],
+          "area": 26928
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0225_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1195-_jpg.rf.7e5e3e725942b485278178a343082f1e.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            60,
+            0,
+            99,
+            64
+          ],
+          "area": 6336
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0226_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1011-_jpg.rf.7213dd78d4e017c89a3f74334942f0fa.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            57,
+            0,
+            106,
+            182
+          ],
+          "area": 19292
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0227_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1755-_jpg.rf.3ee2e01c8d618884ee9060134491436c.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            87,
+            199,
+            74
+          ],
+          "area": 14726
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0228_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-597-_jpg.rf.56fda728eb2fc679e5ea8230286601e4.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            41,
+            0,
+            158,
+            199
+          ],
+          "area": 31442
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0229_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00223_jpg.rf.74ab3bf08e695e4b5904bdd6f1cbbbb1.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            1,
+            104,
+            225.89,
+            105.83
+          ],
+          "area": 23905.939
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0230_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-916-_jpg.rf.93dd5105925762912e26397a9ad12855.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            70,
+            0,
+            75,
+            199
+          ],
+          "area": 14925
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0231_train.jpg",
+      "original_split": "train",
+      "original_file_name": "00241_jpg.rf.5c53cae81795c69aee0218ad580b22b3.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            1,
+            70,
+            225.89,
+            101.67
+          ],
+          "area": 22966.236
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0232_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1843-_jpg.rf.fac5333bda26a013b21a2966f1e28f81.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            93,
+            190,
+            106
+          ],
+          "area": 20140
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0233_train.jpg",
+      "original_split": "train",
+      "original_file_name": "Foundation_crack-scaled_jpeg.rf.29b26f0e945f2e9bbf58a30edb7caade.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            780,
+            305,
+            491,
+            473
+          ],
+          "area": 232243
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            1219,
+            0,
+            828,
+            1364
+          ],
+          "area": 1129392
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0234_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2289-_jpg.rf.afdc46d54e177ed9a074423ee169d0d2.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            72,
+            0,
+            49,
+            199
+          ],
+          "area": 9751
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0235_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1363-_jpg.rf.7dcdeeffa7788cee8aa4d631c14619fc.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            55,
+            199,
+            92
+          ],
+          "area": 18308
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0236_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-888-_jpg.rf.7c4a8ebb396a6e267a94ab550bbebccc.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            36,
+            3,
+            113,
+            177
+          ],
+          "area": 20001
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0237_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1896-_jpg.rf.65d32ccd66ec67cb6cb6f6397ff21805.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            64,
+            0,
+            94,
+            199
+          ],
+          "area": 18706
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0238_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1336-_jpg.rf.0952d134bfa64e41dc0ae13ca31ef3c0.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            3,
+            3,
+            94,
+            196
+          ],
+          "area": 18424
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0239_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1392-_jpg.rf.d711d84dd42245f26f711710bd7d9ed0.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            25,
+            1,
+            110,
+            198
+          ],
+          "area": 21780
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0240_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2242-_jpg.rf.7279d10c245a25f80b93cd5f70d7a39c.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            83,
+            0,
+            116,
+            141
+          ],
+          "area": 16356
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0241_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-1690-_jpg.rf.ce6f192474847c4a9b68903ceb8406e8.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            41,
+            102,
+            130
+          ],
+          "area": 13260
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0242_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-978-_jpg.rf.1164c63e58faa7aa9f459307078974d5.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            64,
+            0,
+            135,
+            195
+          ],
+          "area": 26325
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0243_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-228-_jpg.rf.c47b2318d71e7458a423418592d74ceb.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            96,
+            0,
+            53,
+            193
+          ],
+          "area": 10229
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0244_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-154-_jpg.rf.9c369af5ba4942b306a3e427cdb0fb0e.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            0,
+            18,
+            159,
+            133
+          ],
+          "area": 21147
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0245_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2287-_jpg.rf.0bbc368c442c58bb6f8d0e4691e88aad.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            80,
+            3,
+            116,
+            196
+          ],
+          "area": 22736
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0246_train.jpg",
+      "original_split": "train",
+      "original_file_name": "crack-2397-_jpg.rf.961d3221225073d8c915e8de147f598a.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            2,
+            24,
+            197,
+            83
+          ],
+          "area": 16351
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0247_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-1318-_jpg.rf.1c6841962570877fe4e42d530e13a101.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            58,
+            1,
+            90,
+            193
+          ],
+          "area": 17370
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0248_test.jpg",
+      "original_split": "test",
+      "original_file_name": "crack-1378-_jpg.rf.99295a37ed3931b565ba5c016994b974.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            1,
+            45,
+            198,
+            154
+          ],
+          "area": 30492
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0249_train.jpg",
+      "original_split": "train",
+      "original_file_name": "images84_jpg.rf.76bcbfb360562cf306465fc534bd67b9.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            6,
+            1,
+            39,
+            73
+          ],
+          "area": 2847
+        },
+        {
+          "category": "crack",
+          "bbox": [
+            139,
+            150,
+            34,
+            47
+          ],
+          "area": 1598
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_wall_0250_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "crack-663-_jpg.rf.ae64d1de3f78ef2f346214e565336e08.jpg",
+      "primary_label": "crack",
+      "annotations": [
+        {
+          "category": "crack",
+          "bbox": [
+            28,
+            0,
+            142,
+            199
+          ],
+          "area": 28258
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ const authRoutes = require("./routes/authRoutes")
 const issueRoutes = require("./routes/issueRoutes")
 const userRoutes = require("./routes/userRoutes")
 const notificationRoutes = require("./routes/notificationRoutes")
+const feedbackRoutes = require("./routes/feedbackRoutes")
 
 const app = express()
 
@@ -18,7 +19,7 @@ app.use(
     credentials: true,
   })
 )
-app.use(express.json({ limit: "5mb" })) // 5mb allows base64 image data URLs from ImageUpload.jsx
+app.use(express.json({ limit: "8mb" })) // 8mb allows base64 image data URLs (up to 5MB raw) for AI classification
 app.use(express.urlencoded({ extended: true }))
 
 // ---- Health check -------------------------------------------------------
@@ -34,6 +35,7 @@ app.use(`${base}/auth`, authRoutes)
 app.use(`${base}/issues`, issueRoutes)
 app.use(`${base}/users`, userRoutes)
 app.use(`${base}/notifications`, notificationRoutes)
+app.use(`${base}/feedback`, feedbackRoutes)
 
 // ---- Errors -----------------------------------------------------------
 app.use(notFound)

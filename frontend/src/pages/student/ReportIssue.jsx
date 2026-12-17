@@ -1,8 +1,8 @@
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { Loader2, CheckCircle2 } from "lucide-react"
 import { useAuth } from "@/hooks/useAuth"
-import { createIssue } from "@/services/issueService"
+import { createIssue, classifyIssueImage } from "@/services/issueService"
 import { ISSUE_CATEGORIES, ISSUE_PRIORITIES } from "@/data/mockIssues"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -18,6 +18,16 @@ import {
 import ImageUpload from "@/components/issues/ImageUpload"
 
 const DESCRIPTION_MAX_LENGTH = 500
+const MIN_AI_CONFIDENCE = 0.6
+
+function readFileAsDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result)
+    reader.onerror = () => reject(new Error("Failed to read image file."))
+    reader.readAsDataURL(file)
+  })
+}
 
 const initialForm = {
   title: "",
@@ -40,9 +50,70 @@ export default function ReportIssue() {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState("")
   const [submittedId, setSubmittedId] = useState(null)
+  const [isClassifying, setIsClassifying] = useState(false)
+  const [aiSuggestion, setAiSuggestion] = useState(null)
+
+  const classifyRequestIdRef = useRef(0)
+  const categoryManuallyEditedRef = useRef(false)
 
   function setField(field, val) {
     setForm((prev) => ({ ...prev, [field]: val }))
+  }
+
+  const hasPassingAiClassification = Boolean(
+    !isClassifying &&
+      image?.file &&
+      aiSuggestion?.available &&
+      !aiSuggestion.isLowConfidence &&
+      typeof aiSuggestion.confidence === "number" &&
+      aiSuggestion.confidence >= MIN_AI_CONFIDENCE &&
+      aiSuggestion.suggestedCategory
+  )
+
+  async function handleImageChange(nextImage) {
+    setImage(nextImage)
+    classifyRequestIdRef.current += 1
+    const requestId = classifyRequestIdRef.current
+    setAiSuggestion(null)
+    setErrors((prev) => ({ ...prev, image: undefined }))
+
+    if (!nextImage?.file) {
+      setIsClassifying(false)
+      return
+    }
+
+    categoryManuallyEditedRef.current = false
+    setIsClassifying(true)
+    try {
+      const dataUrl = await readFileAsDataUrl(nextImage.file)
+      if (requestId !== classifyRequestIdRef.current) return
+
+      const result = await classifyIssueImage(dataUrl)
+      if (requestId !== classifyRequestIdRef.current) return
+
+      setAiSuggestion(result)
+      if (
+        result?.available &&
+        !result.isLowConfidence &&
+        typeof result.confidence === "number" &&
+        result.confidence >= MIN_AI_CONFIDENCE &&
+        result.suggestedCategory &&
+        !categoryManuallyEditedRef.current
+      ) {
+        setForm((prev) => ({ ...prev, category: result.suggestedCategory }))
+        setErrors((prev) => ({ ...prev, category: undefined }))
+      }
+    } catch (err) {
+      if (requestId !== classifyRequestIdRef.current) return
+      setAiSuggestion({
+        available: false,
+        reason: err?.message || "AI classification failed. Please upload a clearer image and try again.",
+      })
+    } finally {
+      if (requestId === classifyRequestIdRef.current) {
+        setIsClassifying(false)
+      }
+    }
   }
 
   function validate() {
@@ -52,6 +123,20 @@ export default function ReportIssue() {
     if (!form.description.trim()) nextErrors.description = "Please describe the issue."
     if (!form.location.trim()) nextErrors.location = "Location is required."
     if (!form.priority) nextErrors.priority = "Please select a priority."
+    if (!image?.file) {
+      nextErrors.image = "Please attach a valid image of the issue."
+    } else if (isClassifying) {
+      nextErrors.image = "Please wait for AI image classification to finish."
+    } else if (!aiSuggestion?.available) {
+      nextErrors.image = "AI classification failed or is unavailable. Please upload a clearer image and try again."
+    } else if (
+      aiSuggestion.isLowConfidence ||
+      typeof aiSuggestion.confidence !== "number" ||
+      aiSuggestion.confidence < MIN_AI_CONFIDENCE
+    ) {
+      nextErrors.image =
+        "AI confidence is below 60%. Please upload a clearer image showing the issue before submitting."
+    }
     setErrors(nextErrors)
     return Object.keys(nextErrors).length === 0
   }
@@ -60,7 +145,7 @@ export default function ReportIssue() {
     e.preventDefault()
     setSubmitError("")
     if (!validate()) return
-    if (isSubmitting) return
+    if (isSubmitting || isClassifying || !hasPassingAiClassification) return
 
     setIsSubmitting(true)
     try {
@@ -96,6 +181,9 @@ export default function ReportIssue() {
               onClick={() => {
                 setForm(initialForm)
                 setImage(null)
+                setAiSuggestion(null)
+                setIsClassifying(false)
+                categoryManuallyEditedRef.current = false
                 setSubmittedId(null)
               }}
             >
@@ -144,7 +232,14 @@ export default function ReportIssue() {
                 <label htmlFor="category" className="text-sm font-medium text-foreground">
                   Category <span className="text-danger">*</span>
                 </label>
-                <Select value={form.category} onValueChange={(v) => setField("category", v)} disabled={isSubmitting}>
+                <Select
+                  value={form.category}
+                  onValueChange={(v) => {
+                    categoryManuallyEditedRef.current = true
+                    setField("category", v)
+                  }}
+                  disabled={isSubmitting}
+                >
                   <SelectTrigger id="category" aria-invalid={Boolean(errors.category)}>
                     <SelectValue placeholder="Select category" />
                   </SelectTrigger>
@@ -157,6 +252,26 @@ export default function ReportIssue() {
                   </SelectContent>
                 </Select>
                 {errors.category && <p className="text-xs text-danger">{errors.category}</p>}
+                {isClassifying && (
+                  <p className="text-xs text-muted-foreground">Analyzing image for category suggestion…</p>
+                )}
+                {!isClassifying && aiSuggestion?.available && !aiSuggestion.isLowConfidence && aiSuggestion.suggestedCategory && (
+                  <p className="text-xs text-muted-foreground">
+                    AI suggested <span className="font-medium text-foreground">{aiSuggestion.suggestedCategory}</span> (
+                    {aiSuggestion.predictedClass} · {Math.round(aiSuggestion.confidence * 100)}%) — you can change this
+                    anytime.
+                  </p>
+                )}
+                {!isClassifying && aiSuggestion?.available && aiSuggestion.isLowConfidence && (
+                  <p className="text-xs text-muted-foreground">
+                    {aiSuggestion.message || "Low confidence prediction. Please select a category manually."}
+                  </p>
+                )}
+                {!isClassifying && aiSuggestion && !aiSuggestion.available && (
+                  <p className="text-xs text-muted-foreground">
+                    {aiSuggestion.reason || "AI category suggestion unavailable. Please select a category manually."}
+                  </p>
+                )}
               </div>
 
               <div className="space-y-1.5">
@@ -257,14 +372,133 @@ export default function ReportIssue() {
 
             <div className="space-y-1.5">
               <p className="text-sm font-medium text-foreground">
-                Attach an image <span className="text-xs font-normal text-muted-foreground">(optional)</span>
+                Attach an image <span className="text-danger">*</span>
               </p>
-              <ImageUpload value={image} onChange={setImage} disabled={isSubmitting} />
+              <ImageUpload value={image} onChange={handleImageChange} disabled={isSubmitting} />
+              {errors.image && <p className="text-xs text-danger">{errors.image}</p>}
+
+              {(isClassifying || aiSuggestion) && (
+                <div
+                  data-testid="ai-detection-card"
+                  className="mt-3 rounded-xl border border-blue-200/80 bg-gradient-to-br from-white to-blue-50/40 p-4 text-sm shadow-xs"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-semibold text-slate-900">AI Detection Result</span>
+                    {isClassifying ? (
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-medium text-[#1E3A8A]">
+                        <Loader2 className="h-3 w-3 animate-spin" />
+                        Analyzing…
+                      </span>
+                    ) : hasPassingAiClassification ? (
+                      <span className="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 ring-1 ring-emerald-200">
+                        Verified (≥ 60%)
+                      </span>
+                    ) : aiSuggestion?.available ? (
+                      <span className="inline-flex items-center rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700 ring-1 ring-amber-200">
+                        Low Confidence (&lt; 60%)
+                      </span>
+                    ) : (
+                      <span className="inline-flex items-center rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-semibold text-red-700 ring-1 ring-red-200">
+                        Classification Failed
+                      </span>
+                    )}
+                  </div>
+
+                  {isClassifying ? (
+                    <p className="mt-2 text-xs text-slate-600">
+                      Running TensorFlow.js MobileNetV2 classification and Grad-CAM explanation…
+                    </p>
+                  ) : aiSuggestion?.available ? (
+                    <div className="mt-3 space-y-3">
+                      <dl className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs sm:grid-cols-4">
+                        <div className="rounded-lg bg-white/90 p-2.5 ring-1 ring-slate-200/70">
+                          <dt className="text-slate-500">Detected issue class</dt>
+                          <dd className="mt-0.5 font-semibold text-slate-900">{aiSuggestion.predictedClass || "—"}</dd>
+                        </div>
+                        <div className="rounded-lg bg-white/90 p-2.5 ring-1 ring-slate-200/70">
+                          <dt className="text-slate-500">Mapped CampusFix category</dt>
+                          <dd className="mt-0.5 font-semibold text-[#1E3A8A]">
+                            {aiSuggestion.mappedCategory || aiSuggestion.suggestedCategory || "—"}
+                          </dd>
+                        </div>
+                        <div className="rounded-lg bg-white/90 p-2.5 ring-1 ring-slate-200/70">
+                          <dt className="text-slate-500">Confidence</dt>
+                          <dd className="mt-0.5 font-semibold tabular-nums text-slate-900">
+                            {typeof aiSuggestion.confidence === "number"
+                              ? `${Math.round(aiSuggestion.confidence * 100)}%`
+                              : "—"}
+                          </dd>
+                        </div>
+                        <div className="rounded-lg bg-white/90 p-2.5 ring-1 ring-slate-200/70">
+                          <dt className="text-slate-500">Classification status</dt>
+                          <dd className="mt-0.5 font-semibold text-slate-900">
+                            {hasPassingAiClassification ? "Ready to submit" : "Below 60% threshold"}
+                          </dd>
+                        </div>
+                      </dl>
+
+                      {aiSuggestion.gradCam?.available ? (
+                        <div
+                          data-testid="gradcam-panel"
+                          className="rounded-lg border border-slate-200/80 bg-white/90 p-3"
+                        >
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <p className="text-xs font-semibold text-slate-800">
+                              Explainable AI (Grad-CAM Heatmap)
+                            </p>
+                            <span className="text-[11px] text-slate-500">
+                              {aiSuggestion.gradCam.method}
+                            </span>
+                          </div>
+                          <div className="mt-2.5 grid grid-cols-2 gap-3 sm:max-w-sm">
+                            <div className="space-y-1">
+                              <img
+                                src={aiSuggestion.gradCam.overlayDataUrl}
+                                alt="Grad-CAM overlay on uploaded issue image"
+                                className="h-32 w-full rounded-lg border border-slate-200 object-cover"
+                              />
+                              <p className="text-center text-[11px] font-medium text-slate-600">Grad-CAM Overlay</p>
+                            </div>
+                            <div className="space-y-1">
+                              <img
+                                src={aiSuggestion.gradCam.heatmapDataUrl}
+                                alt="Grad-CAM raw gradient heatmap"
+                                className="h-32 w-full rounded-lg border border-slate-200 bg-slate-900/5 object-cover"
+                              />
+                              <p className="text-center text-[11px] font-medium text-slate-600">Attention Heatmap</p>
+                            </div>
+                          </div>
+                        </div>
+                      ) : aiSuggestion.gradCam ? (
+                        <p className="text-xs text-slate-500">
+                          {aiSuggestion.gradCam.reason || "Grad-CAM visual explanation is unavailable for this image."}
+                        </p>
+                      ) : null}
+                    </div>
+                  ) : null}
+
+                  {!isClassifying &&
+                    aiSuggestion?.available &&
+                    (aiSuggestion.isLowConfidence ||
+                      typeof aiSuggestion.confidence !== "number" ||
+                      aiSuggestion.confidence < MIN_AI_CONFIDENCE) && (
+                      <p className="mt-2.5 text-xs font-medium text-danger">
+                        Confidence is below 60%. Please upload a clearer image showing the issue before submitting.
+                      </p>
+                    )}
+
+                  {!isClassifying && aiSuggestion && !aiSuggestion.available && (
+                    <p className="mt-2.5 text-xs font-medium text-danger">
+                      {aiSuggestion.reason || "Classification failed. Please upload a clearer image and try again."}
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
 
-            <Button type="submit" className="w-full sm:w-auto" disabled={isSubmitting}>
-              {isSubmitting && <Loader2 className="h-4 w-4 animate-spin" />}
-              {isSubmitting ? "Submitting…" : "Submit Issue"}
+            <Button type="submit" className="w-full sm:w-auto" disabled={isSubmitting || isClassifying}>
+              {(isSubmitting || isClassifying) && <Loader2 className="h-4 w-4 animate-spin" />}
+              {isSubmitting ? "Submitting…" : isClassifying ? "Analyzing image…" : "Submit Issue"}
             </Button>
           </form>
         </CardContent>

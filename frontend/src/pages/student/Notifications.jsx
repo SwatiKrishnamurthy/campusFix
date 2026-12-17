@@ -87,27 +87,27 @@ export default function Notifications() {
             const content = (
               <div
                 className={cn(
-                  "flex items-start gap-3 rounded-lg border border-border p-3 transition-colors",
-                  n.read ? "bg-surface" : "bg-primary/5"
+                  "flex items-start gap-3.5 rounded-xl border p-4 shadow-2xs transition-all hover:shadow-xs",
+                  n.read ? "border-slate-200/80 bg-white" : "border-blue-200/80 bg-blue-50/50"
                 )}
               >
                 <div
                   className={cn(
-                    "flex h-8 w-8 shrink-0 items-center justify-center rounded-full",
-                    n.read ? "bg-muted text-muted-foreground" : "bg-primary/15 text-primary"
+                    "flex h-9 w-9 shrink-0 items-center justify-center rounded-full",
+                    n.read ? "bg-slate-100 text-slate-500" : "bg-blue-100 text-[#1E3A8A]"
                   )}
                 >
                   <Icon className="h-4 w-4" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
-                    <p className={cn("truncate text-sm", n.read ? "font-medium text-foreground" : "font-semibold text-foreground")}>
+                    <p className={cn("truncate text-sm", n.read ? "font-medium text-slate-800" : "font-semibold text-slate-900")}>
                       {n.title}
                     </p>
-                    {!n.read && <span className="h-2 w-2 shrink-0 rounded-full bg-primary" aria-label="Unread" />}
+                    {!n.read && <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-[#2563EB] ring-2 ring-blue-100" aria-label="Unread" />}
                   </div>
-                  <p className="mt-0.5 text-sm text-muted-foreground">{n.message}</p>
-                  <p className="mt-1 text-xs text-muted-foreground">{formatRelativeTime(n.createdAt)}</p>
+                  <p className="mt-0.5 text-sm text-slate-600">{n.message}</p>
+                  <p className="mt-1 text-xs font-medium text-slate-400">{formatRelativeTime(n.createdAt)}</p>
                 </div>
               </div>
             )

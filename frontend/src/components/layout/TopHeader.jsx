@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { Menu, Bell, LogOut, UserCircle, Settings } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -14,6 +14,7 @@ import {
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { SidebarContent } from "@/components/layout/Sidebar"
 import { useAuth } from "@/hooks/useAuth"
+import { getNotifications } from "@/services/issueService"
 
 function getInitials(name) {
   if (!name) return "?"
@@ -22,19 +23,31 @@ function getInitials(name) {
   return initials.join("") || "?"
 }
 
-/**
- * TopHeader — shared top bar for every portal.
- * pageTitle is passed down by each route/page so the header always
- * reflects "where am I" without every page re-building its own bar.
- *
- * The signed-in user is read directly from AuthContext (not passed in as
- * props) so this never drifts from whoever actually logged in — see
- * Phase 3B §9.
- */
-export default function TopHeader({ pageTitle, navItems, roleLabel }) {
+export default function TopHeader({ pageTitle, navItems, roleLabel, variant = "default" }) {
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [unreadCount, setUnreadCount] = useState(0)
   const { user, logout } = useAuth()
   const navigate = useNavigate()
+  const isStudent = variant === "student"
+
+  useEffect(() => {
+    let cancelled = false
+    if (!user?.id) return undefined
+
+    getNotifications(user.id)
+      .then((items) => {
+        if (!cancelled) {
+          setUnreadCount(items.filter((n) => !n.read).length)
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setUnreadCount(0)
+      })
+
+    return () => {
+      cancelled = true
+    }
+  }, [user?.id, pageTitle])
 
   async function handleLogout() {
     await logout()
@@ -43,10 +56,16 @@ export default function TopHeader({ pageTitle, navItems, roleLabel }) {
 
   const displayName = user?.name ?? "Guest"
   const initials = getInitials(user?.name)
+  const rolePrefix = user?.role ? `/${user.role}` : ""
 
   return (
-    <header className="sticky top-0 z-40 flex h-14 items-center gap-3 border-b border-border bg-surface px-4">
-      {/* Mobile nav trigger — collapses Sidebar into a drawer below lg */}
+    <header
+      className={
+        isStudent
+          ? "sticky top-0 z-40 flex h-16 items-center gap-3 border-b border-slate-200/80 bg-white/95 px-4 shadow-2xs backdrop-blur-sm sm:px-6"
+          : "sticky top-0 z-40 flex h-14 items-center gap-3 border-b border-border bg-surface px-4"
+      }
+    >
       <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
         <SheetTrigger asChild>
           <Button variant="ghost" size="icon" className="lg:hidden" aria-label="Open navigation menu">
@@ -57,18 +76,26 @@ export default function TopHeader({ pageTitle, navItems, roleLabel }) {
           <SidebarContent
             navItems={navItems}
             roleLabel={roleLabel}
+            variant={variant}
             onNavigate={() => setMobileOpen(false)}
           />
         </SheetContent>
       </Sheet>
 
-      <h1 className="text-base font-semibold text-foreground">{pageTitle}</h1>
+      <h1 className={isStudent ? "text-base font-semibold tracking-tight text-slate-900 sm:text-lg" : "text-base font-semibold text-foreground"}>
+        {pageTitle}
+      </h1>
 
       <div className="ml-auto flex items-center gap-1">
-        <Button variant="ghost" size="icon" aria-label="Notifications" className="relative">
+        <Button
+          variant="ghost"
+          size="icon"
+          aria-label={unreadCount > 0 ? `Notifications (${unreadCount} unread)` : "Notifications"}
+          className="relative"
+          onClick={() => rolePrefix && navigate(`${rolePrefix}/notifications`)}
+        >
           <Bell className="h-5 w-5" />
-          {/* Mock unread indicator — wired to real data in a later step */}
-          <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-danger" />
+          {unreadCount > 0 && <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-danger" />}
         </Button>
 
         <DropdownMenu>
@@ -91,11 +118,11 @@ export default function TopHeader({ pageTitle, navItems, roleLabel }) {
               <p className="mt-0.5 text-xs capitalize text-muted-foreground">{user?.role}</p>
             </DropdownMenuLabel>
             <DropdownMenuSeparator />
-            <DropdownMenuItem>
+            <DropdownMenuItem onSelect={() => rolePrefix && navigate(`${rolePrefix}/profile`)}>
               <UserCircle className="h-4 w-4" />
               My Profile
             </DropdownMenuItem>
-            <DropdownMenuItem>
+            <DropdownMenuItem onSelect={() => rolePrefix && navigate(`${rolePrefix}/settings`)}>
               <Settings className="h-4 w-4" />
               Settings
             </DropdownMenuItem>

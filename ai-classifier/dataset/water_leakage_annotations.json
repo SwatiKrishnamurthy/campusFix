@@ -1,0 +1,909 @@
+{
+  "source": "https://universe.roboflow.com/objectdetection-qxiqx/detr_crack_dataset",
+  "version": "v1 (2024-01-09 9:29am, exported 2024-01-09)",
+  "creator": "objectdetection-qxiqx",
+  "license": "CC BY 4.0",
+  "target_folder": "water_leakage",
+  "total_imported": 27,
+  "label_counts": {
+    "water_seepage": 27
+  },
+  "items": [
+    {
+      "imported_file": "detr_seep_0001_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1363085939-612x612_jpg.rf.6898b0425b3f7d42428f772c13f7e07b.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            63,
+            118,
+            455,
+            195
+          ],
+          "area": 88725
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0002_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1165591837-612x612_jpg.rf.6aa48fbe05ba29ea9bd8615e2cb440f9.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            0,
+            385,
+            237
+          ],
+          "area": 91245
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            247,
+            0,
+            282,
+            164
+          ],
+          "area": 46248
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0003_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-1162995384-612x612_jpg.rf.9bf94a8a1c84e6bdc9345bf21a8b0fab.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            0,
+            400,
+            158
+          ],
+          "area": 63200
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            393,
+            44,
+            132,
+            104
+          ],
+          "area": 13728
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            541,
+            139,
+            69,
+            76
+          ],
+          "area": 5244
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            210,
+            299,
+            192,
+            108
+          ],
+          "area": 20736
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            384,
+            173,
+            227,
+            234
+          ],
+          "area": 53118
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0004_valid.jpg",
+      "original_split": "valid",
+      "original_file_name": "istockphoto-968516880-612x612_jpg.rf.d1db96b00dba8ac103f0f28130cf3f75.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            26,
+            92,
+            421,
+            209
+          ],
+          "area": 87989
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            141,
+            40,
+            54
+          ],
+          "area": 2160
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            495,
+            190,
+            105,
+            70
+          ],
+          "area": 7350
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0005_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-1215728829-612x612_jpg.rf.01452fe7bb1d39095ab56c077b831f95.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            51,
+            1,
+            560,
+            335
+          ],
+          "area": 187600
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0006_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-1221592973-612x612_jpg.rf.4ff541521e80133b26fc79b5883a43b3.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            51,
+            134,
+            80
+          ],
+          "area": 10720
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            0,
+            16,
+            52
+          ],
+          "area": 832
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            134,
+            161,
+            94
+          ],
+          "area": 15134
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            10,
+            302,
+            67,
+            41
+          ],
+          "area": 2747
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            309,
+            152,
+            114,
+            40
+          ],
+          "area": 4560
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            172,
+            142,
+            135,
+            63
+          ],
+          "area": 8505
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            166,
+            220,
+            40,
+            38
+          ],
+          "area": 1520
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            150,
+            360,
+            218,
+            84
+          ],
+          "area": 18312
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0007_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-1166623743-612x612_jpg.rf.ad9eddd8794b6f30faa50048a70c80d8.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            31,
+            28,
+            91,
+            36
+          ],
+          "area": 3276
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            144,
+            113,
+            50,
+            21
+          ],
+          "area": 1050
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            195,
+            181,
+            115,
+            37
+          ],
+          "area": 4255
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            258,
+            222,
+            48,
+            14
+          ],
+          "area": 672
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            283,
+            252,
+            34,
+            9
+          ],
+          "area": 306
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            357,
+            322,
+            84,
+            23
+          ],
+          "area": 1932
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0008_test.jpg",
+      "original_split": "test",
+      "original_file_name": "istockphoto-1317607476-612x612_jpg.rf.db8814e164dd41985d1841e6c43643cd.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            80,
+            15,
+            113,
+            121
+          ],
+          "area": 13673
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            315,
+            41,
+            49,
+            39
+          ],
+          "area": 1911
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            340,
+            0,
+            33,
+            13
+          ],
+          "area": 429
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            295,
+            119,
+            30,
+            37
+          ],
+          "area": 1110
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            224,
+            153,
+            14,
+            16
+          ],
+          "area": 224
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            225,
+            151,
+            172,
+            237
+          ],
+          "area": 40764
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            396,
+            141,
+            139,
+            266
+          ],
+          "area": 36974
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0009_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-847318158-612x612_jpg.rf.913998742276d2259aa94dfea6357ebb.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            38,
+            53,
+            553,
+            266
+          ],
+          "area": 147098
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0010_train.jpg",
+      "original_split": "train",
+      "original_file_name": "water_seepage-59b6263d-dc70-11ed-935d-88b1113a23b0_jpg.rf.97aa6331267f90a0dad4956c76eb945d.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            26,
+            27,
+            195,
+            125
+          ],
+          "area": 24375
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0011_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1212704558-612x612_jpg.rf.9ecf35b33e86cd855d8dc5c671964cb1.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            84,
+            0,
+            527,
+            224
+          ],
+          "area": 118048
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            186,
+            158,
+            132,
+            247
+          ],
+          "area": 32604
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0012_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-671912586-612x612_jpg.rf.a3a677898224e4752bff5697ff6d5d2d.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            1,
+            43,
+            609,
+            300
+          ],
+          "area": 182700
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0013_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1325997309-612x612_jpg.rf.a92aedbeb0cffe9695a0cf292d46a72c.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            302,
+            0,
+            96,
+            340
+          ],
+          "area": 32640
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            187,
+            305,
+            170
+          ],
+          "area": 51850
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0014_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-957479686-612x612_jpg.rf.b4cf00378ee9cc7095d0128399ca54f5.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            169,
+            43,
+            145,
+            366
+          ],
+          "area": 53070
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            314,
+            42,
+            180,
+            367
+          ],
+          "area": 66060
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            472,
+            31,
+            139,
+            60
+          ],
+          "area": 8340
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0015_train.jpg",
+      "original_split": "train",
+      "original_file_name": "water_seepage-5d565ed6-dc70-11ed-a6c3-88b1113a23b0_jpg.rf.1287ed4c7b9d4e529debd0f218be3093.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            104,
+            161,
+            473,
+            231
+          ],
+          "area": 109263
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            0,
+            789,
+            228
+          ],
+          "area": 179892
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            627,
+            45,
+            271,
+            393
+          ],
+          "area": 106503
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0016_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1351214454-612x612_jpg.rf.4429444aa2561224b67da7bd1516cb1b.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            146,
+            33,
+            351,
+            240
+          ],
+          "area": 84240
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            92,
+            177,
+            40,
+            71
+          ],
+          "area": 2840
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0017_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1415074673-612x612_jpg.rf.44a08dc74091be9f7b4bbb44d3c3dbae.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            163,
+            12,
+            118,
+            342
+          ],
+          "area": 40356
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            276,
+            192,
+            335,
+            215
+          ],
+          "area": 72025
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0018_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1326413236-612x612_jpg.rf.5c3497be8150782fb298a4db85b77529.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            121,
+            128,
+            197,
+            89
+          ],
+          "area": 17533
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            319,
+            62,
+            290,
+            155
+          ],
+          "area": 44950
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0019_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1286549576-612x612_jpg.rf.5ffb8e0bdabf038dd912f6abac62f788.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            79,
+            52,
+            223,
+            76
+          ],
+          "area": 16948
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            340,
+            158,
+            105,
+            202
+          ],
+          "area": 21210
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0020_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-154926525-612x612_jpg.rf.fe7e0726f1249d593713f344eb620054.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            68,
+            28,
+            515,
+            124
+          ],
+          "area": 63860
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0021_train.jpg",
+      "original_split": "train",
+      "original_file_name": "water_seepage-5e89f34d-dc70-11ed-888e-88b1113a23b0_jpg.rf.d42784fb66670378ee20be93e217508a.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            2,
+            115,
+            412,
+            213
+          ],
+          "area": 87756
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0022_train.jpg",
+      "original_split": "train",
+      "original_file_name": "water_seepage-5aee15ff-dc70-11ed-a7c8-88b1113a23b0_jpg.rf.33dc0f8997ec0fdb11cdfe3e0a22b64b.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            377,
+            83,
+            267,
+            205
+          ],
+          "area": 54735
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            436,
+            41,
+            28,
+            38
+          ],
+          "area": 1064
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            173,
+            231,
+            122,
+            100
+          ],
+          "area": 12200
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0023_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1408648909-612x612_jpg.rf.395e2d87f51ecc95dca3655c64955de4.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            170,
+            6,
+            317,
+            210
+          ],
+          "area": 66570
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0024_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1096185634-612x612_jpg.rf.882e0c15e6c78bbbd7d7bcbc3a73c4e9.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            5,
+            15,
+            192,
+            124
+          ],
+          "area": 23808
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            219,
+            105,
+            111,
+            148
+          ],
+          "area": 16428
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0025_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-1352969063-612x612_jpg.rf.88a87b821225eb4d09704e0f2d704225.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            150,
+            0,
+            217,
+            403
+          ],
+          "area": 87451
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0026_train.jpg",
+      "original_split": "train",
+      "original_file_name": "istockphoto-603856512-612x612_jpg.rf.88ee23ceed8f2dd2cccded2f1de47612.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            0,
+            0,
+            610,
+            297
+          ],
+          "area": 181170
+        }
+      ]
+    },
+    {
+      "imported_file": "detr_seep_0027_train.jpg",
+      "original_split": "train",
+      "original_file_name": "water_seepage-5c2386a8-dc70-11ed-ba16-88b1113a23b0_jpg.rf.8cc89f285058623966820f4ae8f96efa.jpg",
+      "primary_label": "water_seepage",
+      "annotations": [
+        {
+          "category": "water_seepage",
+          "bbox": [
+            639,
+            184,
+            312,
+            852
+          ],
+          "area": 265824
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            954,
+            560,
+            387,
+            417
+          ],
+          "area": 161379
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            1345,
+            801,
+            542,
+            331
+          ],
+          "area": 179402
+        },
+        {
+          "category": "water_seepage",
+          "bbox": [
+            1204,
+            214,
+            51,
+            59
+          ],
+          "area": 3009
+        }
+      ]
+    }
+  ]
+}

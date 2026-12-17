@@ -167,3 +167,27 @@ export async function markNotificationRead(notificationId) {
 export async function markAllNotificationsRead(userId) {
   await api.patch("/notifications/read/all")
 }
+
+// ---- Optional AI Image Classification -------------------------------------
+
+/**
+ * Sends a base64 image data URL to the backend AI classifier for optional
+ * category suggestion. Returns `{ available: false, ... }` when unavailable;
+ * callers should always fall back to manual category selection.
+ */
+export async function classifyIssueImage(imageDataUrl) {
+  const data = await api.post("/issues/classify-image", { image: imageDataUrl })
+  return data.data
+}
+
+// ---- Student Feedback -----------------------------------------------------
+
+export async function getMyFeedback() {
+  const data = await api.get("/feedback/mine")
+  return data.data
+}
+
+export async function submitFeedback({ rating, comment, issueId }) {
+  const data = await api.post("/feedback", { rating, comment, issueId: issueId || null })
+  return data.data
+}

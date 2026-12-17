@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react"
 import { Search, Users, AlertCircle, Eye } from "lucide-react"
-import { getStudents } from "@/services/adminService"
+import { getStudents, updateUserStatus } from "@/services/adminService"
 import { STUDENT_DEPARTMENTS, STUDENT_STATUSES } from "@/data/mockStudents"
 import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
@@ -33,6 +33,8 @@ export default function Students() {
   const [departmentFilter, setDepartmentFilter] = useState(ALL)
   const [statusFilter, setStatusFilter] = useState(ALL)
   const [selectedStudent, setSelectedStudent] = useState(null)
+  const [isSavingStatus, setIsSavingStatus] = useState(false)
+  const [statusError, setStatusError] = useState("")
 
   useEffect(() => {
     let cancelled = false
@@ -209,10 +211,38 @@ export default function Students() {
                 <span className="font-medium text-foreground">Department: </span>
                 <span className="text-muted-foreground">{selectedStudent.department}</span>
               </p>
-              <p>
-                <span className="font-medium text-foreground">Status: </span>
-                <span className="text-muted-foreground">{selectedStudent.status}</span>
-              </p>
+              <div className="flex items-center justify-between gap-2 pt-1">
+                <span className="font-medium text-foreground">Status:</span>
+                <Select
+                  value={selectedStudent.status}
+                  onValueChange={async (nextStatus) => {
+                    setIsSavingStatus(true)
+                    setStatusError("")
+                    try {
+                      await updateUserStatus(selectedStudent.id, nextStatus)
+                      setStudents((prev) => prev.map((st) => (st.id === selectedStudent.id ? { ...st, status: nextStatus } : st)))
+                      setSelectedStudent((prev) => (prev ? { ...prev, status: nextStatus } : prev))
+                    } catch (err) {
+                      setStatusError(err.message || "Could not update status.")
+                    } finally {
+                      setIsSavingStatus(false)
+                    }
+                  }}
+                  disabled={isSavingStatus}
+                >
+                  <SelectTrigger className="w-36">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {STUDENT_STATUSES.map((s) => (
+                      <SelectItem key={s} value={s}>
+                        {s}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+              {statusError && <p className="text-xs text-danger">{statusError}</p>}
             </div>
           )}
         </DialogContent>

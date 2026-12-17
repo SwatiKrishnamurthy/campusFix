@@ -1,0 +1,175 @@
+{
+  "experiment": "Training-Only Advanced Augmentation (Flip, ±12° Rotation, Zoom/Crop, Brightness, Contrast) + Minority Oversampling",
+  "productionModelUntouched": true,
+  "datasetNote": "Water Leakage has only 27 total images (4 validation, 4 test), limiting statistical confidence on that class.",
+  "splitCounts": {
+    "rawTrain": 539,
+    "augmentedTrain": 1655,
+    "val": 115,
+    "test": 115
+  },
+  "classWeights": {
+    "0": 0.7881,
+    "1": 4.3553,
+    "2": 0.7881,
+    "3": 0.8113
+  },
+  "trainingSummary": {
+    "maxEpochs": 30,
+    "epochsCompleted": 8,
+    "bestEpoch": 3,
+    "stoppedEarly": true,
+    "bestValLoss": 0.1117,
+    "bestValAccuracy": 0.9652
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "trainLoss": 0.4607,
+      "trainAcc": 0.8604,
+      "valLoss": 0.1554,
+      "valAcc": 0.9565
+    },
+    {
+      "epoch": 2,
+      "trainLoss": 0.104,
+      "trainAcc": 0.9722,
+      "valLoss": 0.145,
+      "valAcc": 0.9565
+    },
+    {
+      "epoch": 3,
+      "trainLoss": 0.0628,
+      "trainAcc": 0.9909,
+      "valLoss": 0.1117,
+      "valAcc": 0.9652
+    },
+    {
+      "epoch": 4,
+      "trainLoss": 0.0495,
+      "trainAcc": 0.9915,
+      "valLoss": 0.13,
+      "valAcc": 0.9652
+    },
+    {
+      "epoch": 5,
+      "trainLoss": 0.0343,
+      "trainAcc": 0.9964,
+      "valLoss": 0.1428,
+      "valAcc": 0.9565
+    },
+    {
+      "epoch": 6,
+      "trainLoss": 0.0307,
+      "trainAcc": 1,
+      "valLoss": 0.1471,
+      "valAcc": 0.9565
+    },
+    {
+      "epoch": 7,
+      "trainLoss": 0.0264,
+      "trainAcc": 0.9994,
+      "valLoss": 0.1563,
+      "valAcc": 0.9565
+    },
+    {
+      "epoch": 8,
+      "trainLoss": 0.0271,
+      "trainAcc": 0.9982,
+      "valLoss": 0.1642,
+      "valAcc": 0.9565
+    }
+  ],
+  "testMetrics": {
+    "totalSamples": 115,
+    "accuracy": 0.9826,
+    "macroAvg": {
+      "precision": 0.9865,
+      "recall": 0.9865,
+      "f1Score": 0.9865
+    },
+    "weightedAvg": {
+      "precision": 0.9826,
+      "recall": 0.9826,
+      "f1Score": 0.9826
+    },
+    "perClass": [
+      {
+        "className": "Electrical Damage",
+        "support": 37,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "className": "Water Leakage",
+        "support": 4,
+        "precision": 1,
+        "recall": 1,
+        "f1Score": 1
+      },
+      {
+        "className": "Wall Damage",
+        "support": 37,
+        "precision": 0.973,
+        "recall": 0.973,
+        "f1Score": 0.973
+      },
+      {
+        "className": "Garbage",
+        "support": 37,
+        "precision": 0.973,
+        "recall": 0.973,
+        "f1Score": 0.973
+      }
+    ],
+    "confusionMatrix": [
+      [
+        37,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        36,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        36
+      ]
+    ],
+    "misclassifications": [
+      {
+        "file": "detr_wall_0031_train.jpg",
+        "trueClass": "Wall Damage",
+        "predictedClass": "Garbage"
+      },
+      {
+        "file": "gc_0243.jpg",
+        "trueClass": "Garbage",
+        "predictedClass": "Wall Damage"
+      }
+    ]
+  },
+  "baselineComparison": {
+    "baselineAccuracy": 0.9739,
+    "baselineMacroF1": 0.9475,
+    "baselineWeightedF1": 0.9735,
+    "experimentalAccuracy": 0.9826,
+    "experimentalMacroF1": 0.9865,
+    "experimentalWeightedF1": 0.9826,
+    "accuracyDelta": 0.0087
+  },
+  "generatedAt": "2026-12-02T10:43:17.280Z"
+}

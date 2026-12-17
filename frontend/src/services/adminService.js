@@ -231,3 +231,23 @@ export async function getAnalytics() {
     totalIssues: issues.length,
   }
 }
+
+// ---- User Management (Admin) --------------------------------------------
+
+export async function createStaffMember({ name, email, password, department, specialization, staffId }) {
+  const data = await api.post("/users", {
+    name,
+    email,
+    password,
+    role: "staff",
+    department: department || null,
+    specialization: specialization || null,
+    staffId: staffId || null,
+  })
+  return { ...toStaffShape(data.data), assignedIssueCount: 0 }
+}
+
+export async function updateUserStatus(userId, status) {
+  const data = await api.patch(`/users/${userId}`, { status })
+  return data.data
+}

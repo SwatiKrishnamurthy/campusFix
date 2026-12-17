@@ -1,0 +1,18 @@
+{
+  "confirmedDuplicates": [
+    [
+      "electrical_damage/eh_0163_train.jpg",
+      "electrical_damage/eh_0239_valid.jpg"
+    ],
+    [
+      "wall_damage/detr_wall_0065_train.jpg",
+      "wall_damage/detr_wall_0128_train.jpg"
+    ]
+  ],
+  "confirmedNonDuplicates": [
+    [
+      "water_leakage/detr_seep_0001_valid.jpg",
+      "garbage/gc_0063.jpg"
+    ]
+  ]
+}

@@ -1,0 +1,1234 @@
+{
+  "source": "https://universe.roboflow.com/khushi-rai/waste-classification-detection",
+  "version": "v1 (2024-12-01 8:37pm, exported 2024-12-01)",
+  "creator": "khushi-rai",
+  "license": "Public Domain",
+  "total_imported": 244,
+  "bucket_counts": {
+    "organic": 48,
+    "bottles": 53,
+    "mixed": 143
+  },
+  "items": [
+    {
+      "imported_file": "gc_0001.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/images-4-_jpg.rf.248ea0628315e561216004a942c53052.jpg"
+    },
+    {
+      "imported_file": "gc_0002.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/210247f15a373d74827aa295cbd6e9e7_jpg.rf.484550a90e0384b7215582f54db582ff.jpg"
+    },
+    {
+      "imported_file": "gc_0003.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/images-8-_jpg.rf.5c6b4dd14fb481e467a1290e4a09847d.jpg"
+    },
+    {
+      "imported_file": "gc_0004.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/8f4e25e46af430584fbbaac26058aa5f_jpg.rf.6d86dca454e7a45ef2ac509b2391032a.jpg"
+    },
+    {
+      "imported_file": "gc_0005.jpg",
+      "bucket": "organic",
+      "original_zip_path": "valid/Garbage - v4 2024-06-06 7:02pm/enhanced-10384-1489776137-1_png_jpg.rf.8b86c4ac655b94fbea8269771702ca0c.jpg"
+    },
+    {
+      "imported_file": "gc_0006.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/istockphoto-172223282-612x612_jpg.rf.4b2fcb68160adafd32f0101a06aa7816.jpg"
+    },
+    {
+      "imported_file": "gc_0007.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/images-9-_jpg.rf.69926ffd801ccdf1433fcd34a66bfcf0.jpg"
+    },
+    {
+      "imported_file": "gc_0008.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/67c48ca5ed33fe128421753802224a22_jpg.rf.971de815aa63b60272ba04da482f53b3.jpg"
+    },
+    {
+      "imported_file": "gc_0009.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/ee8201589eede29391977e79ad901708_jpg.rf.3af393715314f8cb72ad7f3c4e94be8c.jpg"
+    },
+    {
+      "imported_file": "gc_0010.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/6703f706ffb252c2c53a85eabdb49d67_jpg.rf.b1c0ae9c213941329bf1ac6092a22840.jpg"
+    },
+    {
+      "imported_file": "gc_0011.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/12_webp_jpg.rf.8f952ee8b21dbae1a0f2502a4df6dbe4.jpg"
+    },
+    {
+      "imported_file": "gc_0012.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/2f5e6b22c450b4a6f2879e6873d273e0_jpg.rf.a6b2ceb56ae04c72f47109183b8bf243.jpg"
+    },
+    {
+      "imported_file": "gc_0013.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/a8bc4060cd9eca4e5c6a5a2bacd9abeb_jpg.rf.f52a8fb387b5c96d1419d528ae6f773d.jpg"
+    },
+    {
+      "imported_file": "gc_0014.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/011974efcb70219746261a55e987f1ed_jpg.rf.4229978def76b11be5320078e755c87b.jpg"
+    },
+    {
+      "imported_file": "gc_0015.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/banana-peel-4-tasker-937x703_jpg.rf.0390c6cfb0a5a56f6db6d43ca4199793.jpg"
+    },
+    {
+      "imported_file": "gc_0016.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/c2967c22aac94004370faaf6e7e943db_jpg.rf.78d0a72a7a30031fa48659cf5991aafd.jpg"
+    },
+    {
+      "imported_file": "gc_0017.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/banana-peel-on-sidewalk-of-new-york-city-DT64FA_jpg.rf.182fd12af06ed0f219f69d1a0fa00529.jpg"
+    },
+    {
+      "imported_file": "gc_0018.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/Food-waste-1-_jpg.rf.955c2f86b805012b6798732fd6652db2.jpg"
+    },
+    {
+      "imported_file": "gc_0019.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/images-11-_jpg.rf.e285d79ed6409d6d82c4ff862bf816a2.jpg"
+    },
+    {
+      "imported_file": "gc_0020.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/9f7d0909ba3f7eaa5fb2d2ca5460d4b9_jpg.rf.3c61ac89967d80de7469018f43ca729e.jpg"
+    },
+    {
+      "imported_file": "gc_0021.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/a0975a233d4d873be6513282b32b9f50_png_jpg.rf.32465d86ee1c0089b08d015b0f43d13a.jpg"
+    },
+    {
+      "imported_file": "gc_0022.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/unnamed_jpg.rf.b056fffadd9e553025932e61237e9408.jpg"
+    },
+    {
+      "imported_file": "gc_0023.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/5de06345737b0289696701a46fac51ff_jpg.rf.c4f8e29df95edf9043093159ddfb8ed5.jpg"
+    },
+    {
+      "imported_file": "gc_0024.jpg",
+      "bucket": "organic",
+      "original_zip_path": "valid/Garbage - v4 2024-06-06 7:02pm/d86038436b219ac03e9444092c137a91_jpg.rf.8c19a9efb80ea89302fb102e0a9ce7f7.jpg"
+    },
+    {
+      "imported_file": "gc_0025.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/3d9d4f41a6e1af529ff08c7536e5b033_jpg.rf.2d2a571ee252ac502c37b412b41cd437.jpg"
+    },
+    {
+      "imported_file": "gc_0026.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/retail_jpg.rf.c85578b1a2cf5468765bddf36acf9163.jpg"
+    },
+    {
+      "imported_file": "gc_0027.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/b003f4c1a877e2c75d635e2a5db19a32_jpg.rf.289d2f7cf44a0c76a26e04d6a716f0d3.jpg"
+    },
+    {
+      "imported_file": "gc_0028.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/2ce5be5b7553d4465abdc4f98831dbef_jpg.rf.9791a7a205c34a639617f14344ee301e.jpg"
+    },
+    {
+      "imported_file": "gc_0029.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/300061ab2e4cde969ed23ce328a03861_jpg.rf.fe7fe8e43d9ac5e33b07f59722bad683.jpg"
+    },
+    {
+      "imported_file": "gc_0030.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/food42_jpg.rf.17a15245a1a4704f66d4c8be6b929c01.jpg"
+    },
+    {
+      "imported_file": "gc_0031.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/e582816c0bd1566a33a0ff2ee1d47633_jpg.rf.349ee2e1e4edc5b05d4fe7ebe9de69ae.jpg"
+    },
+    {
+      "imported_file": "gc_0032.jpg",
+      "bucket": "organic",
+      "original_zip_path": "test/Garbage - v4 2024-06-06 7:02pm/Yd0vN9Jl_400x400_jpg.rf.561acc3ca58e1051699a31766e599e1f.jpg"
+    },
+    {
+      "imported_file": "gc_0033.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/413b4a16ea22388a87bbfeb4508814b1_jpg.rf.7a45116433c722e233c56a1d8a42cb27.jpg"
+    },
+    {
+      "imported_file": "gc_0034.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/retail-6_jpg.rf.5d8da54e4e2a410517e05f7e429ac4f6.jpg"
+    },
+    {
+      "imported_file": "gc_0035.jpg",
+      "bucket": "organic",
+      "original_zip_path": "valid/Garbage - v4 2024-06-06 7:02pm/64d17bdced0d279f994af4ab0f33f72f_jpg.rf.c6e2617c00e8766727060d565349735b.jpg"
+    },
+    {
+      "imported_file": "gc_0036.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/retail-29_jpg.rf.3bef4c0729d66a5c32cc67ab27038972.jpg"
+    },
+    {
+      "imported_file": "gc_0037.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/000024_jpg.rf.9ae769f2ca8ce56d92c06c9024ad2494.jpg"
+    },
+    {
+      "imported_file": "gc_0038.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/d4e9aae0d199ea7d57cc1b429781da63_jpg.rf.f5f8c8cb2d859282d827ab2b6432a82f.jpg"
+    },
+    {
+      "imported_file": "gc_0039.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/3f7cd751d7dd765f9d6e95281d2cec61_jpg.rf.6fb3ee8b95db9426b147919713705706.jpg"
+    },
+    {
+      "imported_file": "gc_0040.jpg",
+      "bucket": "organic",
+      "original_zip_path": "valid/Garbage - v4 2024-06-06 7:02pm/Dropping-bread-and-butter_jpg.rf.2841f7b02ee92b6ed365d10a65c1ce19.jpg"
+    },
+    {
+      "imported_file": "gc_0041.jpg",
+      "bucket": "organic",
+      "original_zip_path": "valid/Garbage - v4 2024-06-06 7:02pm/0e94be347a3ad81fe5cddcd17b52d957_jpg.rf.d8937537df89838ea0deb658617dd473.jpg"
+    },
+    {
+      "imported_file": "gc_0042.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/83ca7c4f6545491a0ebbd14a5c8f7679_jpg.rf.18838662b412ab6e4a091727a7c8897c.jpg"
+    },
+    {
+      "imported_file": "gc_0044.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/close-up-of-white-bread-on-wet-pavement-floor-dropped-K8GKPD_jpg.rf.5b3606b2bc3026291221ac18221e31c9.jpg"
+    },
+    {
+      "imported_file": "gc_0045.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/123_jpg.rf.875dfbf5b8ad291ba2fa653cb1078539.jpg"
+    },
+    {
+      "imported_file": "gc_0046.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/ad193987a67de8fa5b57aaa8a543386f_jpg.rf.09f5aa77d5a76f7a04a2a91ffaa29249.jpg"
+    },
+    {
+      "imported_file": "gc_0047.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/retail-7_jpg.rf.3345ff4ae47179f325cf0973ec758b99.jpg"
+    },
+    {
+      "imported_file": "gc_0048.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/banana-3875498_1280_jpg.rf.4cfa1fb9400d33d8e5f4c1231961f929.jpg"
+    },
+    {
+      "imported_file": "gc_0049.jpg",
+      "bucket": "organic",
+      "original_zip_path": "train/Garbage - v4 2024-06-06 7:02pm/1_eEKMLY_lSA3kLFy0kDV3qA_jpg.rf.7b1e63c127754ba8138acad872873975.jpg"
+    },
+    {
+      "imported_file": "gc_0050.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/retail-51_jpg.rf.f8b69e0d989db1615d39a56772e021db.jpg"
+    },
+    {
+      "imported_file": "gc_0051.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/000099_jpg.rf.9aa93fbfa8db39d6cc555f2ee048b643.jpg"
+    },
+    {
+      "imported_file": "gc_0052.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail50_jpg.rf.ad75544a014f6650d9d3788f9954966c.jpg"
+    },
+    {
+      "imported_file": "gc_0053.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal_089_jpg.rf.da00e1786eb351ea4e6d6ee0f61e1e05.jpg"
+    },
+    {
+      "imported_file": "gc_0054.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/IMG_4916_JPG_jpg.rf.04ed5d00b56bc950322c81ea130addc1.jpg"
+    },
+    {
+      "imported_file": "gc_0055.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/000114_JPG_jpg.rf.b24928c9a13bd28af5162b79baf617b3.jpg"
+    },
+    {
+      "imported_file": "gc_0056.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-92ffe6ee-4830-4293-b10a-4ffb42ee4095-7030ce2d-5519-33a6-b6d4-89df489422d5_jpg.rf.0c65fd3895de3427e231b5a4e69cbdc8.jpg"
+    },
+    {
+      "imported_file": "gc_0057.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "valid/==============================/metal_288_jpg.rf.112dcf04deb9e237ac32f62e0b37090c.jpg"
+    },
+    {
+      "imported_file": "gc_0058.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-906a6258-91eb-41ff-8023-ee5f7daae997-df6d05c2-ca46-3017-8a35-5a7d66ea3b48_jpg.rf.49629103c7abf5ce951e161a6f549f20.jpg"
+    },
+    {
+      "imported_file": "gc_0059.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal422_jpg.rf.fc1f5f241b2adfb0c08e918a23536c6a.jpg"
+    },
+    {
+      "imported_file": "gc_0060.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/plastic_076_jpg.rf.5ccb1b370f4f14d590a428172ae6c9d3.jpg"
+    },
+    {
+      "imported_file": "gc_0061.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/000041_jpg.rf.53e8308b276efb1b4bcc4bdcc4732307.jpg"
+    },
+    {
+      "imported_file": "gc_0062.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-f347d405-3e6d-4e92-9dc8-d392b949f75f-7cf841bb-4e07-3580-a3c3-bffc3794691b_jpg.rf.6e34cc22146370abb0344877c0ed5d6f.jpg"
+    },
+    {
+      "imported_file": "gc_0063.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-77a3d777-e5d0-4ed8-b85a-5a97bea54b10-26066bfe-588e-3c7f-ad95-1aede550311c_jpg.rf.b9c8b5b0c4b0c082c38d95f28948e523.jpg"
+    },
+    {
+      "imported_file": "gc_0064.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-1b4fda68-8ae5-48ca-85a9-7df3f9f973de-64254ca0-09cd-3733-8f3e-12a5e05aff87_jpg.rf.15cf1666597743bf4c617f57047aaa57.jpg"
+    },
+    {
+      "imported_file": "gc_0065.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-b715ff24-e800-4e6c-a688-7321abf296aa-10f953cb-4579-398d-87b1-576bbbad7c4e_jpg.rf.ff18f5d588f96943737c9ba4f0ff3a09.jpg"
+    },
+    {
+      "imported_file": "gc_0066.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-82e73f51-71f3-440e-bb8e-caf6f9197840-fc83f694-44e1-3293-a938-f331ff578794_jpg.rf.128e17cc94e3f0e704b11c909573b706.jpg"
+    },
+    {
+      "imported_file": "gc_0067.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "test/==============================/bottle38_jpg.rf.ddefed90bd6fb3a4b0a829e18090c801.jpg"
+    },
+    {
+      "imported_file": "gc_0068.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail44_jpg.rf.80449dba1985a6664d8a6668d8436aff.jpg"
+    },
+    {
+      "imported_file": "gc_0069.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/000093_jpg.rf.7d3145ca45df4f9c1e727142aa5c77ab.jpg"
+    },
+    {
+      "imported_file": "gc_0070.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "valid/==============================/114839-39c62f66-b13b-4442-b8eb-093642959d0c-bf17adae-02be-3dc0-8fa3-780d56d87fff_jpg.rf.a651822a46f359385bce24af5a83ea5c.jpg"
+    },
+    {
+      "imported_file": "gc_0071.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal_310_jpg.rf.94b4679343f47a3dbbf570bd15d6f111.jpg"
+    },
+    {
+      "imported_file": "gc_0072.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal_069_jpg.rf.75fa5bb426c0c53b0c4821a758eddf95.jpg"
+    },
+    {
+      "imported_file": "gc_0073.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail22_jpg.rf.3b152f8ebb1f5ef52fa56bce36430738.jpg"
+    },
+    {
+      "imported_file": "gc_0074.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "valid/==============================/metal_197_jpg.rf.82799e208e019806c58bc21c9e787663.jpg"
+    },
+    {
+      "imported_file": "gc_0075.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal_019_jpg.rf.cd3fa91a0b4273df892b0ed9617231cc.jpg"
+    },
+    {
+      "imported_file": "gc_0076.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/retail-9_jpg.rf.ba2b6d7daeab17b5c722b3add759689f.jpg"
+    },
+    {
+      "imported_file": "gc_0077.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/retail-30_jpg.rf.3943440b424c6aeae1d2fb113e6e54d0.jpg"
+    },
+    {
+      "imported_file": "gc_0078.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail37_jpg.rf.44a87aa7c6f81ca87e488b84906a8dea.jpg"
+    },
+    {
+      "imported_file": "gc_0079.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "valid/==============================/114839-6a1ba9a1-af35-4048-986a-0c75eaaea185-018a0e17-ff0f-3bdf-a1da-e62ddee95267_jpg.rf.60b4f24eb3c4b6af281986c08ecb6c0b.jpg"
+    },
+    {
+      "imported_file": "gc_0080.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal414_jpg.rf.17975ad1f20b0e28a4fb2065ee02031f.jpg"
+    },
+    {
+      "imported_file": "gc_0081.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-f5d51043-1fbc-445d-b24c-9cf4b81f5aaa-1a1af311-fd29-3b98-ba2b-096cc290eb39_jpg.rf.d2495c58ddc387ecb576efdebecfdf1f.jpg"
+    },
+    {
+      "imported_file": "gc_0082.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "valid/==============================/metal_021_jpg.rf.5b3b3dc78fe94e130d753b9286b93050.jpg"
+    },
+    {
+      "imported_file": "gc_0083.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-d800b953-9e0c-41ce-8912-e1eeaa62ddb0-7bbaaab4-40d1-384b-967e-ee0f2653c9ee_jpg.rf.0e5aa5036381486d728eef3677c50550.jpg"
+    },
+    {
+      "imported_file": "gc_0084.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail11_jpg.rf.2614970b1148efd4bd1f831bd083d2f9.jpg"
+    },
+    {
+      "imported_file": "gc_0085.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail49_jpg.rf.a871061104e2dedbef2925aa264e20ca.jpg"
+    },
+    {
+      "imported_file": "gc_0086.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal_188_jpg.rf.9e04b69d3aec5152d68d8205ee5c3daf.jpg"
+    },
+    {
+      "imported_file": "gc_0087.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail34_jpg.rf.683963b53bb58731139c10b6f6ccd44f.jpg"
+    },
+    {
+      "imported_file": "gc_0088.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/restaurant_110_jpg.rf.2d9af9ac548ae1c6f5b2f27755a3f779.jpg"
+    },
+    {
+      "imported_file": "gc_0089.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail21_jpg.rf.e2a25d7c65ba901e1a641dbdf6733874.jpg"
+    },
+    {
+      "imported_file": "gc_0090.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail26_jpg.rf.af4597538b60ec1544387e514b8f5983.jpg"
+    },
+    {
+      "imported_file": "gc_0091.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/000017_JPG_jpg.rf.2964480d9c80f7694f899b7f87e3b923.jpg"
+    },
+    {
+      "imported_file": "gc_0092.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-c5e561b7-a399-41ed-9730-b919e0d74308-80396342-bc09-3e32-88cf-120c8d8a4cd1_jpg.rf.8ae58f5b523ef9a6a16193ad72150175.jpg"
+    },
+    {
+      "imported_file": "gc_0093.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "valid/==============================/114839-48d814ad-d6f7-4176-89c5-cdb4945db2e8-7c52107a-308f-3425-966e-23eaf57b55ff_jpg.rf.2fb4aa9dd92ebb5756199021874e8291.jpg"
+    },
+    {
+      "imported_file": "gc_0094.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-287f0cae-98cd-4162-9bd5-a7630a20cdf5-04866d23-4824-3dd7-ab74-0bca5880c2d1_jpg.rf.f727f0883e3c369a20c6612bfa18d3c0.jpg"
+    },
+    {
+      "imported_file": "gc_0095.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-f5dee5f0-6289-451d-aa85-1eabf04e2a1e-dff2ead1-686a-32cc-b4ad-6c4e586e2e45_jpg.rf.3642cc781bb495c2ef766e7daf9df34c.jpg"
+    },
+    {
+      "imported_file": "gc_0096.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-6d3e2f68-c4fb-4cab-a86d-49b7ec0d112b-f922f0ce-7795-3fd5-9958-6f448a58529f_jpg.rf.bb7e25dc75dd3d9f431b260ed4ad1651.jpg"
+    },
+    {
+      "imported_file": "gc_0097.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-f547643d-8bc7-414e-9c18-a5f2935a1cec-2e981eb4-26a8-3084-a686-619fe49b2b16_jpg.rf.23a6a2967376d4a7052effa19f9a79cb.jpg"
+    },
+    {
+      "imported_file": "gc_0098.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/NewRetail30_jpg.rf.38d3fc277925a5aa2a53fe6c7f36aa8e.jpg"
+    },
+    {
+      "imported_file": "gc_0099.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-1b9db0f8-7c66-41a7-8e7b-67430ee5c7d7-85137664-e30c-3b85-8bda-921844bd2071_jpg.rf.797346f4ada675680bcfb664e11ee446.jpg"
+    },
+    {
+      "imported_file": "gc_0100.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "test/==============================/bottle19_jpg.rf.6ee650929c48473eff32384af0dfbc21.jpg"
+    },
+    {
+      "imported_file": "gc_0101.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/metal_206_jpg.rf.dd130afecca2bd61a433ff3347965a92.jpg"
+    },
+    {
+      "imported_file": "gc_0102.jpg",
+      "bucket": "bottles",
+      "original_zip_path": "train/==============================/114839-52761acf-9a70-47b1-aa17-589c84b514e7-5fd12dc1-2c89-3114-8515-bc9e6b0d5740_jpg.rf.ca3ffd4a98df3f5878e3e5d0c0d0c59d.jpg"
+    },
+    {
+      "imported_file": "gc_0103.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-85_jpg.rf.9cd90ea7f28f37deff7633816cc295ae.jpg"
+    },
+    {
+      "imported_file": "gc_0104.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_141_jpg.rf.d9cadd988eef7efc2fa1d44b1a6b0a12.jpg"
+    },
+    {
+      "imported_file": "gc_0105.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_65_jpg.rf.e2c69997e736963afd71f4cc4f6e12bf.jpg"
+    },
+    {
+      "imported_file": "gc_0106.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-25525eb9-55c9-4f32-bba6-3a8af9b62da0-7fd7fab4-d25a-3095-b120-8917ffd989bf_jpg.rf.0c7cfe651a476cf01487484221c77546.jpg"
+    },
+    {
+      "imported_file": "gc_0107.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-dab17267-bff2-42c7-b229-438f47238e65-181649ce-dde3-3772-bc12-b47c9772f3c8_jpg.rf.0b564320edd8dd5731b7ff1442d59f73.jpg"
+    },
+    {
+      "imported_file": "gc_0108.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-64_jpg.rf.33692e3a331795e42b0cd9cc96d4b8d2.jpg"
+    },
+    {
+      "imported_file": "gc_0109.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_134_jpg.rf.ecc5a1e17b7c14eba584bd310cb64ebb.jpg"
+    },
+    {
+      "imported_file": "gc_0110.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_46_jpg.rf.4764c376722d6d299aa6cf8e946dad8a.jpg"
+    },
+    {
+      "imported_file": "gc_0111.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000000-1-_jpg.rf.59eae9be36a39462727b978f77641d30.jpg"
+    },
+    {
+      "imported_file": "gc_0112.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_69_jpg.rf.76665a65eaba90c056d34b539bfbc67b.jpg"
+    },
+    {
+      "imported_file": "gc_0113.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000058-1-_jpg.rf.5b6b2e5612febee468fdaeefbc2625ab.jpg"
+    },
+    {
+      "imported_file": "gc_0114.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ltr_1571574793-07887_FA5A48F7-4A01-48B7-9FD5-7079D76F3661_JPEG_jpg.rf.20c5b46f7bef9c0e9af7045445dd135f.jpg"
+    },
+    {
+      "imported_file": "gc_0115.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-4f0b5ed3-c7ef-4a44-a0db-9348fdfbce0f-905f88db-d184-3b88-8bc0-0f5d87d24ee2_jpg.rf.e85af0f32fed45ab8e1619d8617726ac.jpg"
+    },
+    {
+      "imported_file": "gc_0116.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail10_jpg.rf.c5de64a5a841c0241fe1fa4220e5ff9e.jpg"
+    },
+    {
+      "imported_file": "gc_0117.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-1352d62a-acb9-4085-8dd6-d84335bff861-39ddd822-2cf3-3ad0-b623-449d00120c26_jpg.rf.adb0b41f9c3b12f270fda61a315b5cf4.jpg"
+    },
+    {
+      "imported_file": "gc_0118.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_49_jpg.rf.017dc55ea1fef073cafa446695b8ce00.jpg"
+    },
+    {
+      "imported_file": "gc_0119.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-8114657a-dacc-46f5-90ef-dbbe4ef3d85b-9d5d5761-c6ab-333a-93d0-bd0c9714ace5_jpg.rf.772552f103296b2345e590d0ab015430.jpg"
+    },
+    {
+      "imported_file": "gc_0120.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_107_jpg.rf.35917767feef747db5c0ba6c1d5eb203.jpg"
+    },
+    {
+      "imported_file": "gc_0121.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail5_jpg.rf.2ce52ebd4254d2f64cf2da586c99e23a.jpg"
+    },
+    {
+      "imported_file": "gc_0122.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-15_jpg.rf.0482d9ab5ddb68d4003b9d33a8a8d709.jpg"
+    },
+    {
+      "imported_file": "gc_0123.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_25_jpg.rf.6de837eb11c7e6d9aec1c6e1fc76bae6.jpg"
+    },
+    {
+      "imported_file": "gc_0124.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-57_jpg.rf.d30537de14e9caec5dd700686699c6c8.jpg"
+    },
+    {
+      "imported_file": "gc_0125.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000082-1-_jpg.rf.d3d000e43d74728fcac4dd9efd14a8ec.jpg"
+    },
+    {
+      "imported_file": "gc_0126.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_104_jpg.rf.c1aa1cfb65bec44a17bffda6f3b78f42.jpg"
+    },
+    {
+      "imported_file": "gc_0127.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-21_jpg.rf.fe98f08c94d429c525bed2213828efdb.jpg"
+    },
+    {
+      "imported_file": "gc_0128.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-1eb66129-9b42-4dfc-9c55-05cf4d5beb87-e33878eb-c24b-379d-9b63-050f54f3e335_jpg.rf.12bf4f4ea32904f7712af31061b0a206.jpg"
+    },
+    {
+      "imported_file": "gc_0129.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_121_jpg.rf.f2a3579c94be4f73795648326b0e449b.jpg"
+    },
+    {
+      "imported_file": "gc_0130.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-f34040fc-5bf9-441a-afc5-35a8b9b22910-c3ee60f5-96f1-3b4a-8196-2144ae9c6b75_jpg.rf.2201db1808e4f68d8f07e31df7911488.jpg"
+    },
+    {
+      "imported_file": "gc_0131.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/nr22_JPG_jpg.rf.b0470f409eded0df9022e91b20575fb6.jpg"
+    },
+    {
+      "imported_file": "gc_0132.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-86_jpg.rf.b4a69c65beec3d7d7524250de7c16e89.jpg"
+    },
+    {
+      "imported_file": "gc_0133.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_30_jpg.rf.3f9cccba5d6ed75deb22a705d7d7f6ef.jpg"
+    },
+    {
+      "imported_file": "gc_0134.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-c3d63c7d-fcd8-4b49-87de-86a90b54e4dc-9397d054-68db-334a-9b12-b00eb1fe97bc_jpg.rf.48b8197d47b82e75c3c8bb2ce9d232fe.jpg"
+    },
+    {
+      "imported_file": "gc_0135.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-236adae0-742b-497c-a435-3c8de3eb11cc-561b1f24-134a-340a-a139-ce0a92a9aee8_jpg.rf.7dca1dfa8a64365cc55ef0de5bd5252d.jpg"
+    },
+    {
+      "imported_file": "gc_0136.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-12_jpg.rf.2091f556e1cf37a4f11b46c84aab99a8.jpg"
+    },
+    {
+      "imported_file": "gc_0137.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-4a892732-ffea-4e8a-8508-30b85e1b08ae-bae87b48-c267-365c-83fa-8b87989c074a_jpg.rf.ef3781763354953063d9506f917226ae.jpg"
+    },
+    {
+      "imported_file": "gc_0138.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_111_jpg.rf.c28df642f72e48b77d39023ae4bd73d4.jpg"
+    },
+    {
+      "imported_file": "gc_0139.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ltr_1572085025-759427_C3862114-CCFF-4DC8-B1BC-F7227C115E42_JPEG_jpg.rf.9af011275ffff88325de93ca2f965f22.jpg"
+    },
+    {
+      "imported_file": "gc_0140.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-3_jpg.rf.4442dcfd6ec83bc2618758b965a783f6.jpg"
+    },
+    {
+      "imported_file": "gc_0141.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_88_jpg.rf.62b6cfec645d09c737a358b044ff01ba.jpg"
+    },
+    {
+      "imported_file": "gc_0142.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_90_jpg.rf.1419e7ebc1d87bd41e837a506e926131.jpg"
+    },
+    {
+      "imported_file": "gc_0143.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_114_jpg.rf.0a1319a6351207b78ad43942ee6b105c.jpg"
+    },
+    {
+      "imported_file": "gc_0144.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-52_jpg.rf.86f62a4dcfb3d0cf8ce437f39e6909c2.jpg"
+    },
+    {
+      "imported_file": "gc_0145.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-fc0e8882-b2d2-4749-ab4f-7f46b267094f-d262e07f-b77e-360b-b66f-7ab3f154edf2_jpg.rf.71a0d81505c2b58c1a0462382137379f.jpg"
+    },
+    {
+      "imported_file": "gc_0146.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ltr_1572560411-290014_4FE5DD4F-3210-4A1A-9DA3-0022E91240D1-HEIC_jpg.rf.17b3eeea9baa9ea0214ad998646dea03.jpg"
+    },
+    {
+      "imported_file": "gc_0147.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000035_jpg.rf.b536a284049c57b00c6dfe9c61ec28dd.jpg"
+    },
+    {
+      "imported_file": "gc_0148.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-364b64a7-20c2-45ab-8d4b-2d8e968dd5f3-c8abc7ed-9717-3acc-931f-0ba84c6bb896_jpg.rf.3b18e623a4f0581241bff2d1f6f2df7d.jpg"
+    },
+    {
+      "imported_file": "gc_0149.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-77633fe3-9f52-4e78-be25-bed774eee0ad-5e9c76ca-29e8-3ff7-89e1-37f8df47f35e_jpg.rf.26252142334d85ab834edc8332a7e9f6.jpg"
+    },
+    {
+      "imported_file": "gc_0150.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-61_jpg.rf.2dc2dfef56f79a9bb922f653a60a44a1.jpg"
+    },
+    {
+      "imported_file": "gc_0151.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_129_jpg.rf.5332b701910c831fe0bf24c712ebec2a.jpg"
+    },
+    {
+      "imported_file": "gc_0152.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ltr_1569161003-3841228_78CE9EFC-B100-4FA1-B084-3B91D09E26A7-HEIC_jpg.rf.61a12995a0342c7db140f2a7fe270349.jpg"
+    },
+    {
+      "imported_file": "gc_0153.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-7ed9be5b-bc62-4989-8b65-ff6c2632aec5-08adafb6-21d9-3999-8e8f-91c8b48f4ea2_jpg.rf.79dcac32c6ee7edf7e2954600261097e.jpg"
+    },
+    {
+      "imported_file": "gc_0154.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_22_jpg.rf.08a9bafb7e1d177cbdfb49699bb93294.jpg"
+    },
+    {
+      "imported_file": "gc_0155.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000083_jpg.rf.584f11519f9f4216563bb607ecf60c29.jpg"
+    },
+    {
+      "imported_file": "gc_0156.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_79_jpg.rf.565e5a1741db6c66cf9e30590dc375ab.jpg"
+    },
+    {
+      "imported_file": "gc_0157.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_75_jpg.rf.9dc92c41f28df6f26a8ec51155e7ca2f.jpg"
+    },
+    {
+      "imported_file": "gc_0158.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-36_jpg.rf.6e4cabbc21afadd2aa9b1aef3c88b1e9.jpg"
+    },
+    {
+      "imported_file": "gc_0159.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ltr_1570273789-651479_D0BEA390-42B6-425B-8515-0785E256C739_JPEG_jpg.rf.7353d87810f0923e0f9eb23e4433da05.jpg"
+    },
+    {
+      "imported_file": "gc_0160.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_12_jpg.rf.6f27feb2661f11f108ac801c78f63237.jpg"
+    },
+    {
+      "imported_file": "gc_0161.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_41_jpg.rf.eeeb9b9a8bf8eb83eae40ca51175a616.jpg"
+    },
+    {
+      "imported_file": "gc_0162.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-baf49bcc-dfdb-4c39-bf65-b9a0777a923b-367d6993-b2e0-35aa-8797-201a1a5e2dfd_jpg.rf.3615ae24009018106c8481af03563427.jpg"
+    },
+    {
+      "imported_file": "gc_0163.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000052_jpg.rf.06ae0fa0def50059c159d90c3f276ea5.jpg"
+    },
+    {
+      "imported_file": "gc_0164.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-0e21cafc-a325-4d6b-a679-30e357ed7448-3e0697b0-627c-3b0a-aa63-a5237c9257a4_jpg.rf.a603b231fe1d01f0c7d260ce1278ea79.jpg"
+    },
+    {
+      "imported_file": "gc_0165.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_32_jpg.rf.0fd35ac369df1f47a0acd0ad8e59bca5.jpg"
+    },
+    {
+      "imported_file": "gc_0166.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-4fa2de34-72c8-4650-88b4-fc34bf27c11f-5438cabe-8520-331b-be43-d72a5df0ea0f_jpg.rf.08e7801e59c1a8beac7d45da19c5a2bc.jpg"
+    },
+    {
+      "imported_file": "gc_0167.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail9_jpg.rf.0a453bdb21e03a9d61bc4e6e2371346b.jpg"
+    },
+    {
+      "imported_file": "gc_0168.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail13_jpg.rf.2556ff2ac323a6b681ae02d1e2ca9215.jpg"
+    },
+    {
+      "imported_file": "gc_0169.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_124_jpg.rf.2f37624da5e2c37626a295eb98e71bdd.jpg"
+    },
+    {
+      "imported_file": "gc_0170.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_149_jpg.rf.73f8b243c02d23b8058d1fcc12058d6f.jpg"
+    },
+    {
+      "imported_file": "gc_0171.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_47_jpg.rf.2ba2721aba57ddd9713f6e5deef4a968.jpg"
+    },
+    {
+      "imported_file": "gc_0172.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_82_jpg.rf.c8f930db66262aef7e23cfd735d7606a.jpg"
+    },
+    {
+      "imported_file": "gc_0173.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_0_jpg.rf.2fa4d32b8518c537d440a1a2e43ce5ec.jpg"
+    },
+    {
+      "imported_file": "gc_0174.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-b240ec61-60b7-4022-93e1-86687db891b6-3d8a01d8-9104-3ab0-bba7-ba53aef38c03_jpg.rf.719b9ac53d89f0f8dd629d9c95565412.jpg"
+    },
+    {
+      "imported_file": "gc_0175.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000092_JPG_jpg.rf.670db0a50a7592e7ae4e98e9745b2728.jpg"
+    },
+    {
+      "imported_file": "gc_0176.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-b56710d9-7af1-4104-9983-bb4393cc5ffe-2434612a-ca84-334b-910a-532d06e16a07_jpg.rf.a24a34ee35e0d0bb250e97abab913e06.jpg"
+    },
+    {
+      "imported_file": "gc_0177.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_14_jpg.rf.dbd6540686b90c9d19dba8f6b437cb8a.jpg"
+    },
+    {
+      "imported_file": "gc_0178.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-3afc6a92-de2f-4464-a080-ecf13fecdd7a-40fc964f-0af1-33b4-9f23-68579392a49c_jpg.rf.98867edd386a4ab0f7d38ae33de82c13.jpg"
+    },
+    {
+      "imported_file": "gc_0179.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-3099b1fa-ab05-4061-9a2f-f80be63e95c3-4300b7cb-e36b-3e67-8697-f175f70b241e_jpg.rf.a9e0763fc1f7ac8681e9b50ad07851e9.jpg"
+    },
+    {
+      "imported_file": "gc_0180.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_60_jpg.rf.a58fe04aa72d394a3c92c37bc3858da7.jpg"
+    },
+    {
+      "imported_file": "gc_0181.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_92_jpg.rf.c0b7f77582fd1ca25f0514c5c59e7dc3.jpg"
+    },
+    {
+      "imported_file": "gc_0182.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail45_jpg.rf.2d8bf5b7053631995eae116a86eb4b1b.jpg"
+    },
+    {
+      "imported_file": "gc_0183.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000029_jpg.rf.4ec63cbc0e278444cfd34b340bf54b11.jpg"
+    },
+    {
+      "imported_file": "gc_0184.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000022_jpg.rf.635bc606ffd752d49444acd3e72a1224.jpg"
+    },
+    {
+      "imported_file": "gc_0185.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-a8dac6b1-7d18-49f9-b467-cae8b41c9bab-7111ce47-86ab-37f3-a2e5-c465e35e4625_jpg.rf.75c4ebc79e1fb6fda41c49c856d0d34d.jpg"
+    },
+    {
+      "imported_file": "gc_0186.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-26_jpg.rf.eb5049bb460f8e35feeec643622d2a66.jpg"
+    },
+    {
+      "imported_file": "gc_0187.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_78_jpg.rf.e46da75432717d71d0115536d1a0660c.jpg"
+    },
+    {
+      "imported_file": "gc_0188.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-987b9f7b-4708-4c42-9b92-0f79978e2123-918e9d16-a123-3523-b0d2-c50872ec2910_jpg.rf.01adc8149c0c85fbec098b2fa7b5870f.jpg"
+    },
+    {
+      "imported_file": "gc_0189.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-4ead9400-4392-45ee-b195-de493100d779-802e149b-a638-32bc-b04f-98addb0c03ac_jpg.rf.332bfb717bf62d530c0377218fcb9412.jpg"
+    },
+    {
+      "imported_file": "gc_0190.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-22_jpg.rf.5bd41631d666190fe47718e646b03c4e.jpg"
+    },
+    {
+      "imported_file": "gc_0191.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-03e6b3ae-bcfb-4f7c-9b76-e6d11b3a7e73-e28bc8bb-8c32-326c-a681-db710cb3265f_jpg.rf.b2d7861ea5753e8a62bf0fbbc7d08b5a.jpg"
+    },
+    {
+      "imported_file": "gc_0192.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_101_jpg.rf.aad46ffd39c6cd040de62e31b24ca5ed.jpg"
+    },
+    {
+      "imported_file": "gc_0193.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_86_jpg.rf.262bf93a83c5c0a45f6ad3869c373ff1.jpg"
+    },
+    {
+      "imported_file": "gc_0194.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ec24a755-36e9-412d-b65c-ce418526ca68-03498afc-e7e1-3726-8325-2948e0f785ca_jpg.rf.9f4dd4475c974f820baa23f170b6b053.jpg"
+    },
+    {
+      "imported_file": "gc_0195.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000018-1-_jpg.rf.f391bbc5ee9e6214b00b8d3382e8c8ff.jpg"
+    },
+    {
+      "imported_file": "gc_0196.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-2257cc8b-bc00-425c-aa86-ad6485e5b269-f9e2029a-320a-3ba5-bd5b-1ac3406b57a5_jpg.rf.289f28b39dba08c4c2b2d9bcff76cdb7.jpg"
+    },
+    {
+      "imported_file": "gc_0197.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_19_jpg.rf.d94301a44935e437354f3be1629bf9d6.jpg"
+    },
+    {
+      "imported_file": "gc_0198.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail46_jpg.rf.8d518caaa948de5fbf2512d96de23f38.jpg"
+    },
+    {
+      "imported_file": "gc_0199.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-94a7733d-9c70-418d-b26f-de9b945ff79f-1eb8dac0-ccf3-3cd8-ac35-fb0a525f0da8_jpg.rf.86e9614d43cd5ea4ad0e00f5925ee4ad.jpg"
+    },
+    {
+      "imported_file": "gc_0200.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_118_jpg.rf.be2d05c09fc95c1f07a79702e4136c1f.jpg"
+    },
+    {
+      "imported_file": "gc_0201.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-cff4ab64-1385-4b0a-9492-652cb4eaadbb-346b2164-ec74-3e6b-b08e-86f7ef41ab05_jpg.rf.ac7249053b0064b765b5044fe4395a97.jpg"
+    },
+    {
+      "imported_file": "gc_0202.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_13_jpg.rf.aea6296737a63753ade7e63106d9d26a.jpg"
+    },
+    {
+      "imported_file": "gc_0203.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_63_jpg.rf.7573e10740b29444ad7feff341188328.jpg"
+    },
+    {
+      "imported_file": "gc_0204.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_115_jpg.rf.1fb97c3b4f0d94086a1424d9bf422843.jpg"
+    },
+    {
+      "imported_file": "gc_0205.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_120_jpg.rf.917bfe6565308443a53a9a0d38976124.jpg"
+    },
+    {
+      "imported_file": "gc_0206.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-5fbd7b44-d106-4cee-8dfb-fe1ae92ab996-ad44391d-e92f-3a15-8c9a-8ff7ee110789_jpg.rf.a7b30b55c3511a184a898319e54c7e0f.jpg"
+    },
+    {
+      "imported_file": "gc_0207.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000046-1-_jpg.rf.a75d32037ff9ec2674511336d1d30ffd.jpg"
+    },
+    {
+      "imported_file": "gc_0208.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_11_jpg.rf.1905042b97b400625577b51cfb19b899.jpg"
+    },
+    {
+      "imported_file": "gc_0209.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-cff742aa-aa41-473e-9a79-80ad6936a83b-1eb8dac0-ccf3-3cd8-ac35-fb0a525f0da8_jpg.rf.7cc2eff42dacf0b2d1cd295c3b4d99eb.jpg"
+    },
+    {
+      "imported_file": "gc_0210.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-fbd954ef-9a23-4d1c-bc18-2d2dbd95e802-787f7206-65fd-38e4-a39a-172ce0b36c10_jpg.rf.da2bf6e52c3e52e4a2cccd0d09b36b31.jpg"
+    },
+    {
+      "imported_file": "gc_0211.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-862d6427-31fc-4035-9d2a-69d4761fc4aa-385034cd-1012-391d-9aa3-913b0f9997c3_jpg.rf.2d8f1c74c5f4bc9d89d6a96b3f6984f7.jpg"
+    },
+    {
+      "imported_file": "gc_0212.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail38_jpg.rf.27045e69cca071380591e5580b5e5694.jpg"
+    },
+    {
+      "imported_file": "gc_0213.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000002-1-_jpg.rf.ffde27c78646f36ec88563f915ab04a2.jpg"
+    },
+    {
+      "imported_file": "gc_0214.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-4b9c1294-4b40-4f37-bab5-e97f19d73522-3ccff92f-b158-3094-b24c-523cb64919e8_jpg.rf.3f08fce76f00580e23f51a068d9a94e6.jpg"
+    },
+    {
+      "imported_file": "gc_0215.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000071_jpg.rf.be90b2755e0e214fa7e3962f13a5ece7.jpg"
+    },
+    {
+      "imported_file": "gc_0216.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-69_jpg.rf.57945ad04c5673b188f8985182eee018.jpg"
+    },
+    {
+      "imported_file": "gc_0217.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000097_jpg.rf.3304f59f5c272e2a75af0a810ce0b672.jpg"
+    },
+    {
+      "imported_file": "gc_0218.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-fd6fa012-bdf7-478b-87e7-297be79e5b0f-3dac5f35-afca-3c32-88c2-2dc78f89cb60_jpg.rf.41217a19e2b0a149db6b4733aa8ae79f.jpg"
+    },
+    {
+      "imported_file": "gc_0219.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-c0a467bf-ae2b-486c-9d6b-b14f4b46002d-7afd0666-739c-3870-a137-917a0736a12a_jpg.rf.3c9cfa50b21960a1ba867248e566f1ff.jpg"
+    },
+    {
+      "imported_file": "gc_0220.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-ltr_1571574777-213639_D5506F5F-0ECF-40E4-B4B7-12A940B28424_JPEG_jpg.rf.4bb7e4e57def1047ad355b7f7319ab3e.jpg"
+    },
+    {
+      "imported_file": "gc_0221.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_72_jpg.rf.83de1b1934eaa8e4da8397be9023dab3.jpg"
+    },
+    {
+      "imported_file": "gc_0222.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000063_jpg.rf.0512f281f03de7b09195b6ac04b29002.jpg"
+    },
+    {
+      "imported_file": "gc_0223.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000068-1-_jpg.rf.0c1c09cf243ce28ba1d13a82d0b803eb.jpg"
+    },
+    {
+      "imported_file": "gc_0224.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000069_jpg.rf.c0a6691e43b81c4faa037ac1f73be5ea.jpg"
+    },
+    {
+      "imported_file": "gc_0225.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000058-2-_jpg.rf.6c217f6b3cda401982758b183f434b32.jpg"
+    },
+    {
+      "imported_file": "gc_0226.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-f28dbdb2-da62-45cc-bf0b-3610b005bcb8-b7a95140-7397-396c-a047-8d9b1889d9ea_jpg.rf.a5bc1182e62521b9f7ea77e70955f1cd.jpg"
+    },
+    {
+      "imported_file": "gc_0227.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_128_jpg.rf.f1501662ce04d5c3ee65f1f318d6ae3f.jpg"
+    },
+    {
+      "imported_file": "gc_0228.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000036_jpg.rf.fa600c5758aa16420ca9a696fc1bc295.jpg"
+    },
+    {
+      "imported_file": "gc_0229.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/retail-60_jpg.rf.bc84d526d45613356196d3195b95456a.jpg"
+    },
+    {
+      "imported_file": "gc_0230.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-efebf1f7-c6a6-4b8d-9cbb-b89c76a15e64-fe25e863-7f6f-369b-93ff-a901b109ff9d_jpg.rf.f6589c57f170c8d8914a6031fbd45cc1.jpg"
+    },
+    {
+      "imported_file": "gc_0231.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000059-2-_jpg.rf.747f1eef4b0b37379fc0d244e97bd713.jpg"
+    },
+    {
+      "imported_file": "gc_0232.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_68_jpg.rf.4ab8995083c89a8251fc33886d8a6bd8.jpg"
+    },
+    {
+      "imported_file": "gc_0233.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000038_jpg.rf.9bd91d24e644775ee3119a4911447f32.jpg"
+    },
+    {
+      "imported_file": "gc_0234.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_18_jpg.rf.a8b2c114aff889e218e553a8ba1fa0f0.jpg"
+    },
+    {
+      "imported_file": "gc_0235.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-168c835f-8473-474d-8b7b-3cf4eb8c65e5-6a432e74-e956-3fd0-bf98-52059eb305a6_jpg.rf.e7ea4d8eb6a3bfcbaa20ba7d1d44eab6.jpg"
+    },
+    {
+      "imported_file": "gc_0236.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000058_jpg.rf.b4633671902ee907062dca87dcee2b69.jpg"
+    },
+    {
+      "imported_file": "gc_0237.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/restaurant_113_jpg.rf.61a861287d4dceb0641fb0ff6612ad34.jpg"
+    },
+    {
+      "imported_file": "gc_0238.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail28_jpg.rf.60d333a2ffc7df7c819456818904731f.jpg"
+    },
+    {
+      "imported_file": "gc_0239.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-7c1c40f0-fa83-4757-b322-c21adab6fdcd-611e57d9-1a67-31e5-94a3-9d66abd724de-1-_jpg.rf.2989fc23f0cf6ec6b7f620dc31aa1b0c.jpg"
+    },
+    {
+      "imported_file": "gc_0240.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-1b28ab0a-b925-485c-a8d5-e38459f2bb48-f61bb615-2ce1-3a51-90aa-821c2575719f_jpg.rf.c5c0d8497ac1c28640f766cf2ca41619.jpg"
+    },
+    {
+      "imported_file": "gc_0241.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/NewRetail8_jpg.rf.eaabcf4ed0a8ec64ca46e962a18e854b.jpg"
+    },
+    {
+      "imported_file": "gc_0242.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/000020-1-_jpg.rf.1300e9e3017bc7290a6e0707d99bf9ac.jpg"
+    },
+    {
+      "imported_file": "gc_0243.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "valid/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-c47213d1-ea98-4637-9fda-f6861faf94c1-e2f331a9-da35-320f-9bde-e99fd30f10b1_jpg.rf.73e483bb241ed91da4ecc7749451200f.jpg"
+    },
+    {
+      "imported_file": "gc_0244.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-25d4ef2d-df24-4ad7-8e00-aeb4efef5c4e-1874fc02-4137-3f84-b6f2-55137aab7f93_jpg.rf.b8077aca9c3328d4e8e21bbe578a63dc.jpg"
+    },
+    {
+      "imported_file": "gc_0245.jpg",
+      "bucket": "mixed",
+      "original_zip_path": "train/This dataset was exported via roboflow.com on June 6, 2024 at 11:04 AM GMT/114839-c7798af8-29d8-4fb5-aa50-706af7a0ecad-c55e969c-cf61-3006-b08e-bb8f79af914f_jpg.rf.29f652904fb844310e1f35b2ce2d5ec7.jpg"
+    }
+  ]
+}

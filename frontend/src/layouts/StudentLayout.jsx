@@ -5,5 +5,5 @@ import { studentNav, roleMeta } from "@/routes/navConfig"
 // TopHeader — see Phase 3B. This layout only supplies the role-specific
 // navigation, same as before.
 export default function StudentLayout() {
-  return <AppLayout navItems={studentNav} roleLabel={roleMeta.student.label} />
+  return <AppLayout navItems={studentNav} roleLabel={roleMeta.student.label} variant="student" />
 }

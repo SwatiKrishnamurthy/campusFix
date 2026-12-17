@@ -13,18 +13,19 @@ import TopHeader from "@/components/layout/TopHeader"
  * pageTitle is resolved from the active route's `handle.title` (set per
  * route in AppRoutes.jsx) so each page doesn't need to manage the header.
  */
-export default function AppLayout({ navItems, roleLabel }) {
+export default function AppLayout({ navItems, roleLabel, variant = "default" }) {
   const matches = useMatches()
   const current = [...matches].reverse().find((m) => m.handle?.title)
   const pageTitle = current?.handle?.title ?? roleLabel
+  const isStudent = variant === "student"
 
   return (
-    <div className="flex min-h-screen bg-background">
-      <Sidebar navItems={navItems} roleLabel={roleLabel} />
+    <div className={isStudent ? "flex min-h-screen bg-slate-50/90" : "flex min-h-screen bg-background"}>
+      <Sidebar navItems={navItems} roleLabel={roleLabel} variant={variant} />
 
-      <div className="flex min-w-0 flex-1 flex-col lg:pl-60">
-        <TopHeader pageTitle={pageTitle} navItems={navItems} roleLabel={roleLabel} />
-        <main className="flex-1 p-4 sm:p-6">
+      <div className={isStudent ? "flex min-w-0 flex-1 flex-col" : "flex min-w-0 flex-1 flex-col lg:pl-60"}>
+        <TopHeader pageTitle={pageTitle} navItems={navItems} roleLabel={roleLabel} variant={variant} />
+        <main className={isStudent ? "flex-1 p-5 sm:p-6 lg:p-7" : "flex-1 p-4 sm:p-6"}>
           <Outlet />
         </main>
       </div>
